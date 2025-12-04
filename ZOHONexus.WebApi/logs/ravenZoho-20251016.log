@@ -1,0 +1,26 @@
+2025-10-16 10:51:10.170 -04:00  INF  iniciando ....
+2025-10-16 10:51:10.892 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent, ItemEvent
+2025-10-16 10:51:10.893 -04:00  INF  ✅ Health checks configured
+2025-10-16 10:51:11.599 -04:00  INF  configuraciones iniciales asignadas...
+2025-10-16 10:51:11.751 -04:00  INF  📩 Configurando receive endpoint: BusinessPartnerEvent
+2025-10-16 10:51:11.780 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-10-16 10:51:11.783 -04:00  INF  📩 Configurando receive endpoint: ItemEvent
+2025-10-16 10:51:11.785 -04:00  INF  Configured endpoint ItemEvent, Consumer: Raven.Transit.Consumers.ItemEventConsumer
+2025-10-16 10:51:11.808 -04:00  INF  Configured endpoint SalesOrderEvent, Consumer: Raven.Transit.Consumers.SalesOrderEventConsumer
+2025-10-16 10:51:12.185 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-10-16 10:51:12.186 -04:00  INF  ✅ MassTransit bus started successfully
+2025-10-16 10:51:12.341 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-16 10:51:12.351 -04:00  WRN  StartAsync called, but the bus was already started: "rabbitmq://localhost/MCOS3WINT535_RavenWebApi_bus_sb4oyyrdnowo4npybdxy3o51gm?temporary=true" (Already Started)
+2025-10-16 10:51:12.613 -04:00  INF  Now listening on: https://localhost:7219
+2025-10-16 10:51:12.613 -04:00  INF  Now listening on: http://localhost:5175
+2025-10-16 10:51:12.686 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-10-16 10:51:12.686 -04:00  INF  Hosting environment: Development
+2025-10-16 10:51:12.686 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-10-16 10:51:13.095 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-10-16 10:51:13.415 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 326.7309ms
+2025-10-16 10:51:13.417 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-10-16 10:51:13.418 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-16 10:51:13.422 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.0458ms
+2025-10-16 10:51:13.482 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 65.6592ms
+2025-10-16 10:51:13.525 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-10-16 10:51:13.541 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.5641ms

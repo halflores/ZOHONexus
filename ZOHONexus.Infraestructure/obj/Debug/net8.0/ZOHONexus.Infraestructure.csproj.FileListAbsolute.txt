@@ -1,0 +1,15 @@
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\obj\Debug\net8.0\ZOHONexus.Infraestructure.csproj.AssemblyReference.cache
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\obj\Debug\net8.0\ZOHONexus.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\obj\Debug\net8.0\ZOHONexus.Infraestructure.AssemblyInfoInputs.cache
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\obj\Debug\net8.0\ZOHONexus.Infraestructure.AssemblyInfo.cs
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\obj\Debug\net8.0\ZOHONexus.Infraestructure.csproj.CoreCompileInputs.cache
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\bin\Debug\net8.0\ZOHONexus.Infraestructure.deps.json
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\bin\Debug\net8.0\ZOHONexus.Infraestructure.dll
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\bin\Debug\net8.0\ZOHONexus.Infraestructure.pdb
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\bin\Debug\net8.0\Utils.Helper.dll
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\bin\Debug\net8.0\Utils.Helper.pdb
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\obj\Debug\net8.0\ZOHONexu.EA088D85.Up2Date
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\obj\Debug\net8.0\ZOHONexus.Infraestructure.dll
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\obj\Debug\net8.0\refint\ZOHONexus.Infraestructure.dll
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\obj\Debug\net8.0\ZOHONexus.Infraestructure.pdb
+E:\GITHUB\Raven\ZOHONexus.Infraestructure\obj\Debug\net8.0\ref\ZOHONexus.Infraestructure.dll

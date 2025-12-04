@@ -1,0 +1,672 @@
+2025-07-24 07:34:54.926 -04:00  INF  iniciando ....
+2025-07-24 07:34:55.343 -04:00  INF  background service iniciando....
+2025-07-24 07:34:55.343 -04:00  INF  background service finalizado....
+2025-07-24 07:34:55.856 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 07:34:56.614 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 07:34:56.628 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 07:34:56.630 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 07:34:56.634 -04:00  INF  Consumer started successfully
+2025-07-24 07:34:56.914 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-24 07:34:56.914 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-24 07:34:56.995 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-24 07:34:56.995 -04:00  INF  Hosting environment: Development
+2025-07-24 07:34:56.995 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-24 07:34:57.366 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-24 07:34:57.672 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-24 07:34:57.672 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-24 07:34:57.672 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 313.2788ms
+2025-07-24 07:34:57.692 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 8.9776ms
+2025-07-24 07:34:57.723 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 51.7606ms
+2025-07-24 07:34:57.771 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-24 07:34:57.785 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.8407ms
+2025-07-24 07:43:33.568 -04:00  INF  Processing message: {
+  "CardType": "cCustomer",
+  "CardCode": "CR00012764",
+  "CardName": "JHONIE JJA",
+  "CardForeignName": "JHONIE JJA",
+  "Currency": "BS",
+  "SalesPersonCode": 16,
+  "SubjectToWithholdingTax": "boYES",
+  "WTCode": "IT",
+  "Empleado": {
+    "Id": 27,
+    "Nombre": "ELVIS",
+    "Apellido": "CHOQUE GUTIERREZ",
+    "EmpleadoNombre": "ELVIS CHOQUE GUTIERREZ",
+    "Correo": "",
+    "VendedorId": 16,
+    "VendedorNombre": "ELVIS ELMER CHOQUE GUTIERREZ",
+    "Estado": "Y",
+    "PositionId": 11,
+    "BranchId": 2,
+    "PlantillaId": "001",
+    "Plantilla": {
+      "Code": "001",
+      "Name": "BANZER CAJA 1",
+      "SucursalId": "002",
+      "CuentaCajaId": "110101001",
+      "CuentaCajaNombre": "SCZ - CAJ.CON.  T. Banzer 5to Anillo Caja 1",
+      "Sucursal": {
+        "Code": "002",
+        "Name": "SUCURSAL 1",
+        "Direccion": "AVENIDA CRISTO REDENTOR, NRO: SN BARRIO LUZ UV 0069 MZA 0018, ENTRE 5TO Y 6TO ANILLO",
+        "Telefono": 0,
+        "Correo": "",
+        "Coordenada": "",
+        "CiudadId": 1,
+        "CiudadNombre": "Santa Cruz",
+        "MunicipioId": 10,
+        "MunicipioNombre": "Santa Cruz De La Sierra",
+        "EstadoId": 1,
+        "AlmacenSucursalId": "SC-TIE01",
+        "AlmacenAlternoId": "",
+        "AlmacenDistribucionId": "SC-DIS01",
+        "Almacen05Id": "SC-DES01",
+        "ListaPrecioId": 6,
+        "ClienteGenericoCodigo": "CR00000001",
+        "DocificacionManualId": 0,
+        "DocificacionAutomaticaId": 237,
+        "DocificacionServicioAutomaticaId": 0,
+        "DocificacionServicioManualId": 0,
+        "AlmacenSucursalNombre": "SCZ - Alm.T.Banzer 5to Anillo",
+        "AlmacenAlternoNombre": "",
+        "AlmacenDistribucionNombre": "SCZ - Alm.Central",
+        "Almacen05Nombre": "SCZ - T. Banzer 5to Anillo c/Descto",
+        "ListaPrecioNombre": "Lista de precios Vigente",
+        "ClienteGenericoNombre": "SIN NOMBRE",
+        "PorcentajeDescuentoTienda": 0.0,
+        "SucursalUserName": "T001",
+        "SucursalPassword": "UKKrovCGg25nMrIdTFD6FA==",
+        "UnidadNegocio": "RET",
+        "UnidadRegional": "SC",
+        "UnidadDivision": "T01",
+        "EntregaAutomatica": true,
+        "ImprimeDirecto": true,
+        "BranchId": 2,
+        "SucursalId": 1,
+        "Celular": 0,
+        "DespachoRegional": false,
+        "CajaControlCodigoBs": "110304001",
+        "CajaControlDescripcionBs": "SCZ - CAJA CIERRE M/N T. Banzer 5to Anillo",
+        "CajaControlCodigoSu": "110305001",
+        "CajaControlDescripcionSu": "SCZ - CAJA CIERRE M/E T. Banzer 5to Anillo",
+        "LongTail": 3,
+        "DevolucionGeneral": 0
+      },
+      "TC": 0.0
+    }
+  }
+}
+2025-07-24 07:43:33.660 -04:00  WRN  Unknown event type: null
+2025-07-24 07:43:33.661 -04:00  INF  Message processed successfully
+2025-07-24 07:55:30.601 -04:00  INF  iniciando ....
+2025-07-24 07:55:30.635 -04:00  INF  background service iniciando....
+2025-07-24 07:55:30.635 -04:00  INF  background service finalizado....
+2025-07-24 07:55:30.783 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 07:55:31.036 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 07:55:31.045 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 07:55:31.046 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 07:55:31.049 -04:00  INF  Consumer started successfully
+2025-07-24 07:55:31.137 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-24 07:55:31.137 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-24 07:55:31.196 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-24 07:55:31.196 -04:00  INF  Hosting environment: Development
+2025-07-24 07:55:31.196 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-24 07:55:31.743 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-24 07:55:31.863 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 121.9711ms
+2025-07-24 07:55:31.866 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-24 07:55:31.866 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-24 07:55:31.869 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 2.8333ms
+2025-07-24 07:55:31.891 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 25.2109ms
+2025-07-24 07:55:31.950 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-24 07:55:31.961 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.027ms
+2025-07-24 08:15:48.127 -04:00  INF  iniciando ....
+2025-07-24 08:15:48.443 -04:00  INF  background service iniciando....
+2025-07-24 08:15:48.443 -04:00  INF  background service finalizado....
+2025-07-24 08:15:48.806 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 08:15:49.231 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 08:15:49.241 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 08:16:13.334 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 08:16:32.883 -04:00  INF  Consumer started successfully
+2025-07-24 08:16:33.104 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-24 08:16:33.105 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-24 08:16:33.180 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-24 08:16:33.180 -04:00  INF  Hosting environment: Development
+2025-07-24 08:16:33.180 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-24 08:16:33.517 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-24 08:16:33.772 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-24 08:16:33.772 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-24 08:16:33.774 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 262.2892ms
+2025-07-24 08:16:33.777 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.9084ms
+2025-07-24 08:16:33.811 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 39.2266ms
+2025-07-24 08:16:33.846 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-24 08:16:33.859 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.3412ms
+2025-07-24 08:17:52.800 -04:00  INF  iniciando ....
+2025-07-24 08:17:53.227 -04:00  INF  background service iniciando....
+2025-07-24 08:17:53.227 -04:00  INF  background service finalizado....
+2025-07-24 08:17:53.610 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 08:17:54.056 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 08:17:54.065 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 08:18:49.472 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 08:21:32.145 -04:00  INF  Consumer started successfully
+2025-07-24 08:21:41.495 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-24 08:21:41.495 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-24 08:21:41.559 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-24 08:21:41.559 -04:00  INF  Hosting environment: Development
+2025-07-24 08:21:41.559 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-24 08:21:41.953 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-24 08:21:42.165 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-24 08:21:42.166 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-24 08:21:42.182 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 223.3497ms
+2025-07-24 08:21:42.184 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 18.9526ms
+2025-07-24 08:21:42.215 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 48.5382ms
+2025-07-24 08:21:42.259 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-24 08:21:42.272 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.1725ms
+2025-07-24 08:23:29.470 -04:00  INF  iniciando ....
+2025-07-24 08:23:29.917 -04:00  INF  background service iniciando....
+2025-07-24 08:23:29.917 -04:00  INF  background service finalizado....
+2025-07-24 08:23:30.340 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 08:23:30.769 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 08:23:30.778 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 08:23:32.980 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 08:24:21.417 -04:00  INF  iniciando ....
+2025-07-24 08:24:21.714 -04:00  INF  background service iniciando....
+2025-07-24 08:24:21.714 -04:00  INF  background service finalizado....
+2025-07-24 08:24:22.084 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 08:24:22.493 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 08:24:22.501 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 08:24:24.200 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 08:26:10.977 -04:00  INF  iniciando ....
+2025-07-24 08:26:11.278 -04:00  INF  background service iniciando....
+2025-07-24 08:26:11.278 -04:00  INF  background service finalizado....
+2025-07-24 08:26:11.645 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 08:26:12.055 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 08:26:12.064 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 08:26:13.952 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 08:26:16.994 -04:00  INF  Consumer started successfully
+2025-07-24 08:26:17.180 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-24 08:26:17.180 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-24 08:26:17.249 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-24 08:26:17.249 -04:00  INF  Hosting environment: Development
+2025-07-24 08:26:17.249 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-24 08:26:17.370 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-24 08:26:17.629 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-24 08:26:17.631 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-24 08:26:17.634 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 269.3885ms
+2025-07-24 08:26:17.651 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 7.9895ms
+2025-07-24 08:26:17.696 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 65.4986ms
+2025-07-24 08:26:17.730 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-24 08:26:17.745 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.632ms
+2025-07-24 08:42:06.697 -04:00  INF  iniciando ....
+2025-07-24 08:42:07.118 -04:00  INF  background service iniciando....
+2025-07-24 08:42:07.119 -04:00  INF  background service finalizado....
+2025-07-24 08:42:07.563 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 08:42:08.076 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 08:42:08.087 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 08:42:11.071 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 08:42:12.325 -04:00  INF  Consumer started successfully
+2025-07-24 08:42:12.562 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-24 08:42:12.563 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-24 08:42:12.644 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-24 08:42:12.644 -04:00  INF  Hosting environment: Development
+2025-07-24 08:42:12.644 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-24 08:42:13.146 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-24 08:42:13.436 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 297.2047ms
+2025-07-24 08:42:13.443 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-24 08:42:13.443 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-24 08:42:13.448 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.8271ms
+2025-07-24 08:42:13.500 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 57.1407ms
+2025-07-24 08:42:13.542 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-24 08:42:13.562 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.0321ms
+2025-07-24 09:25:10.732 -04:00  INF  iniciando ....
+2025-07-24 09:25:11.511 -04:00  INF  background service iniciando....
+2025-07-24 09:25:11.511 -04:00  INF  background service finalizado....
+2025-07-24 09:25:11.926 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 09:25:12.399 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 09:25:12.408 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 09:25:14.831 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 09:25:23.938 -04:00  INF  Consumer started successfully
+2025-07-24 09:25:32.231 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-24 09:25:32.231 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-24 09:25:32.297 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-24 09:25:32.298 -04:00  INF  Hosting environment: Development
+2025-07-24 09:25:32.298 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-24 09:25:32.541 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-24 09:25:32.807 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 273.2354ms
+2025-07-24 09:25:32.812 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-24 09:25:32.812 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-24 09:25:32.833 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 18.46ms
+2025-07-24 09:25:32.870 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 58.0371ms
+2025-07-24 09:25:32.909 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-24 09:25:32.929 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 20.9058ms
+2025-07-24 09:38:03.400 -04:00  INF  iniciando ....
+2025-07-24 09:38:03.752 -04:00  INF  background service iniciando....
+2025-07-24 09:38:03.752 -04:00  INF  background service finalizado....
+2025-07-24 09:38:04.190 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 09:38:04.688 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 09:38:04.699 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 09:38:07.491 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 09:38:11.545 -04:00  INF  Consumer started successfully
+2025-07-24 09:38:23.280 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-24 09:38:23.281 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-24 09:38:23.368 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-24 09:38:23.368 -04:00  INF  Hosting environment: Development
+2025-07-24 09:38:23.368 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-24 09:38:23.829 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-24 09:38:24.137 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 317.3076ms
+2025-07-24 09:38:24.141 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-24 09:38:24.141 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-24 09:38:24.147 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.7097ms
+2025-07-24 09:38:24.197 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 55.8347ms
+2025-07-24 09:38:24.239 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-24 09:38:24.255 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.1747ms
+2025-07-24 09:39:37.892 -04:00  INF  iniciando ....
+2025-07-24 09:39:38.262 -04:00  INF  background service iniciando....
+2025-07-24 09:39:38.262 -04:00  INF  background service finalizado....
+2025-07-24 09:39:38.764 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 09:39:39.318 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 09:39:39.334 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 09:39:41.653 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 09:39:44.344 -04:00  INF  Consumer started successfully
+2025-07-24 09:40:37.103 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-24 09:40:37.104 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-24 09:40:37.191 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-24 09:40:37.192 -04:00  INF  Hosting environment: Development
+2025-07-24 09:40:37.192 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-24 09:40:37.605 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-24 09:40:37.916 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 321.8734ms
+2025-07-24 09:40:37.922 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-24 09:40:37.922 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-24 09:40:37.930 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 7.4982ms
+2025-07-24 09:40:37.978 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 55.7192ms
+2025-07-24 09:40:38.028 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-24 09:40:38.046 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.149ms
+2025-07-24 09:42:52.722 -04:00  INF  iniciando ....
+2025-07-24 09:42:53.098 -04:00  INF  background service iniciando....
+2025-07-24 09:42:53.098 -04:00  INF  background service finalizado....
+2025-07-24 09:42:53.563 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 09:42:54.091 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 09:42:54.102 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 09:43:05.940 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 09:43:08.034 -04:00  INF  Consumer started successfully
+2025-07-24 09:43:12.533 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-24 09:43:12.534 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-24 09:43:12.654 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-24 09:43:12.654 -04:00  INF  Hosting environment: Development
+2025-07-24 09:43:12.654 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-24 09:43:12.781 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-24 09:43:13.081 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-24 09:43:13.081 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-24 09:43:13.086 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 311.5583ms
+2025-07-24 09:43:13.090 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 9.6632ms
+2025-07-24 09:43:13.125 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.8525ms
+2025-07-24 09:43:13.173 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-24 09:43:13.192 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.7779ms
+2025-07-24 09:43:34.641 -04:00  INF  iniciando ....
+2025-07-24 09:43:35.018 -04:00  INF  background service iniciando....
+2025-07-24 09:43:35.018 -04:00  INF  background service finalizado....
+2025-07-24 09:43:35.497 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 09:43:36.022 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 09:43:36.033 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 09:43:37.948 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 09:43:39.318 -04:00  INF  Consumer started successfully
+2025-07-24 09:43:50.960 -04:00  INF  Processing message: {
+  "EventType": "BusinessPartnerUpdated",
+  "BusinessPartner": {
+    "CardType": "cCustomer",
+    "CardCode": "CR00012764",
+    "CardName": "JHONIE JJA",
+    "CardForeignName": "JHONIE JJA",
+    "Currency": "BS",
+    "SalesPersonCode": 16,
+    "SubjectToWithholdingTax": "boYES",
+    "WTCode": "IT",
+    "Empleado": {
+      "Id": 27,
+      "Nombre": "ELVIS",
+      "Apellido": "CHOQUE GUTIERREZ",
+      "EmpleadoNombre": "ELVIS CHOQUE GUTIERREZ",
+      "Correo": "",
+      "VendedorId": 16,
+      "VendedorNombre": "ELVIS ELMER CHOQUE GUTIERREZ",
+      "Estado": "Y",
+      "PositionId": 11,
+      "BranchId": 2,
+      "PlantillaId": "001",
+      "Plantilla": {
+        "Code": "001",
+        "Name": "BANZER CAJA 1",
+        "SucursalId": "002",
+        "CuentaCajaId": "110101001",
+        "CuentaCajaNombre": "SCZ - CAJ.CON.  T. Banzer 5to Anillo Caja 1",
+        "Sucursal": {
+          "Code": "002",
+          "Name": "SUCURSAL 1",
+          "Direccion": "AVENIDA CRISTO REDENTOR, NRO: SN BARRIO LUZ UV 0069 MZA 0018, ENTRE 5TO Y 6TO ANILLO",
+          "Telefono": 0,
+          "Correo": "",
+          "Coordenada": "",
+          "CiudadId": 1,
+          "CiudadNombre": "Santa Cruz",
+          "MunicipioId": 10,
+          "MunicipioNombre": "Santa Cruz De La Sierra",
+          "EstadoId": 1,
+          "AlmacenSucursalId": "SC-TIE01",
+          "AlmacenAlternoId": "",
+          "AlmacenDistribucionId": "SC-DIS01",
+          "Almacen05Id": "SC-DES01",
+          "ListaPrecioId": 6,
+          "ClienteGenericoCodigo": "CR00000001",
+          "DocificacionManualId": 0,
+          "DocificacionAutomaticaId": 237,
+          "DocificacionServicioAutomaticaId": 0,
+          "DocificacionServicioManualId": 0,
+          "AlmacenSucursalNombre": "SCZ - Alm.T.Banzer 5to Anillo",
+          "AlmacenAlternoNombre": "",
+          "AlmacenDistribucionNombre": "SCZ - Alm.Central",
+          "Almacen05Nombre": "SCZ - T. Banzer 5to Anillo c/Descto",
+          "ListaPrecioNombre": "Lista de precios Vigente",
+          "ClienteGenericoNombre": "SIN NOMBRE",
+          "PorcentajeDescuentoTienda": 0.0,
+          "SucursalUserName": "T001",
+          "SucursalPassword": "UKKrovCGg25nMrIdTFD6FA==",
+          "UnidadNegocio": "RET",
+          "UnidadRegional": "SC",
+          "UnidadDivision": "T01",
+          "EntregaAutomatica": true,
+          "ImprimeDirecto": true,
+          "BranchId": 2,
+          "SucursalId": 1,
+          "Celular": 0,
+          "DespachoRegional": false,
+          "CajaControlCodigoBs": "110304001",
+          "CajaControlDescripcionBs": "SCZ - CAJA CIERRE M/N T. Banzer 5to Anillo",
+          "CajaControlCodigoSu": "110305001",
+          "CajaControlDescripcionSu": "SCZ - CAJA CIERRE M/E T. Banzer 5to Anillo",
+          "LongTail": 3,
+          "DevolucionGeneral": 0
+        },
+        "TC": 0.0
+      }
+    }
+  },
+  "Timestamp": "2023-10-05T12:00:00Z",
+  "source": "BusinessPartnerService"
+}
+2025-07-24 09:43:59.219 -04:00  INF  Handling BusinessPartnerUpdated event for: CR00012764
+2025-07-24 09:44:01.377 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-24 09:44:01.378 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-24 09:44:01.670 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-24 09:44:01.678 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-24 09:44:01.679 -04:00  INF  Hosting environment: Development
+2025-07-24 09:44:01.679 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-24 09:44:02.055 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-24 09:44:02.056 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-24 09:44:02.056 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 395.4185ms
+2025-07-24 09:44:02.062 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.7542ms
+2025-07-24 09:44:02.119 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 63.6351ms
+2025-07-24 09:44:02.162 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-24 09:44:02.180 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.2166ms
+2025-07-24 09:44:02.626 -04:00  INF  Successfully obtained Zoho access token
+2025-07-24 09:44:03.730 -04:00  INF  Found account in Zoho for BP: CR00012764
+2025-07-24 09:44:15.993 -04:00  INF  Updating business partner in Zoho: CR00012764
+2025-07-24 09:44:31.810 -04:00  INF  Account updated successfully in Zoho: 6366508000001080001
+2025-07-24 09:44:35.395 -04:00  INF  Business partner updated successfully: CR00012764
+2025-07-24 09:44:39.281 -04:00  INF  Business partner updated successfully: CR00012764
+2025-07-24 09:44:47.562 -04:00  INF  Message processed successfully
+2025-07-24 09:45:02.013 -04:00  INF  Processing message: {
+  "EventType": "BusinessPartnerUpdated",
+  "BusinessPartner": {
+    "CardType": "cCustomer",
+    "CardCode": "CR00012764",
+    "CardName": "JHONIE JJA",
+    "CardForeignName": "JHONIE JJA",
+    "Currency": "BS",
+    "SalesPersonCode": 16,
+    "SubjectToWithholdingTax": "boYES",
+    "WTCode": "IT",
+    "Empleado": {
+      "Id": 27,
+      "Nombre": "ELVIS",
+      "Apellido": "CHOQUE GUTIERREZ",
+      "EmpleadoNombre": "ELVIS CHOQUE GUTIERREZ",
+      "Correo": "",
+      "VendedorId": 16,
+      "VendedorNombre": "ELVIS ELMER CHOQUE GUTIERREZ",
+      "Estado": "Y",
+      "PositionId": 11,
+      "BranchId": 2,
+      "PlantillaId": "001",
+      "Plantilla": {
+        "Code": "001",
+        "Name": "BANZER CAJA 1",
+        "SucursalId": "002",
+        "CuentaCajaId": "110101001",
+        "CuentaCajaNombre": "SCZ - CAJ.CON.  T. Banzer 5to Anillo Caja 1",
+        "Sucursal": {
+          "Code": "002",
+          "Name": "SUCURSAL 1",
+          "Direccion": "AVENIDA CRISTO REDENTOR, NRO: SN BARRIO LUZ UV 0069 MZA 0018, ENTRE 5TO Y 6TO ANILLO",
+          "Telefono": 0,
+          "Correo": "",
+          "Coordenada": "",
+          "CiudadId": 1,
+          "CiudadNombre": "Santa Cruz",
+          "MunicipioId": 10,
+          "MunicipioNombre": "Santa Cruz De La Sierra",
+          "EstadoId": 1,
+          "AlmacenSucursalId": "SC-TIE01",
+          "AlmacenAlternoId": "",
+          "AlmacenDistribucionId": "SC-DIS01",
+          "Almacen05Id": "SC-DES01",
+          "ListaPrecioId": 6,
+          "ClienteGenericoCodigo": "CR00000001",
+          "DocificacionManualId": 0,
+          "DocificacionAutomaticaId": 237,
+          "DocificacionServicioAutomaticaId": 0,
+          "DocificacionServicioManualId": 0,
+          "AlmacenSucursalNombre": "SCZ - Alm.T.Banzer 5to Anillo",
+          "AlmacenAlternoNombre": "",
+          "AlmacenDistribucionNombre": "SCZ - Alm.Central",
+          "Almacen05Nombre": "SCZ - T. Banzer 5to Anillo c/Descto",
+          "ListaPrecioNombre": "Lista de precios Vigente",
+          "ClienteGenericoNombre": "SIN NOMBRE",
+          "PorcentajeDescuentoTienda": 0.0,
+          "SucursalUserName": "T001",
+          "SucursalPassword": "UKKrovCGg25nMrIdTFD6FA==",
+          "UnidadNegocio": "RET",
+          "UnidadRegional": "SC",
+          "UnidadDivision": "T01",
+          "EntregaAutomatica": true,
+          "ImprimeDirecto": true,
+          "BranchId": 2,
+          "SucursalId": 1,
+          "Celular": 0,
+          "DespachoRegional": false,
+          "CajaControlCodigoBs": "110304001",
+          "CajaControlDescripcionBs": "SCZ - CAJA CIERRE M/N T. Banzer 5to Anillo",
+          "CajaControlCodigoSu": "110305001",
+          "CajaControlDescripcionSu": "SCZ - CAJA CIERRE M/E T. Banzer 5to Anillo",
+          "LongTail": 3,
+          "DevolucionGeneral": 0
+        },
+        "TC": 0.0
+      }
+    }
+  },
+  "Timestamp": "2023-10-05T12:00:00Z",
+  "source": "BusinessPartnerService"
+}
+2025-07-24 09:45:06.150 -04:00  INF  Handling BusinessPartnerUpdated event for: CR00012764
+2025-07-24 09:45:06.957 -04:00  INF  Found account in Zoho for BP: CR00012764
+2025-07-24 09:45:08.399 -04:00  INF  Updating business partner in Zoho: CR00012764
+2025-07-24 09:45:14.880 -04:00  INF  Account updated successfully in Zoho: 6366508000001080001
+2025-07-24 09:45:14.880 -04:00  INF  Business partner updated successfully: CR00012764
+2025-07-24 09:45:14.880 -04:00  INF  Business partner updated successfully: CR00012764
+2025-07-24 09:45:14.880 -04:00  INF  Message processed successfully
+2025-07-24 09:45:33.664 -04:00  INF  Processing message: {
+  "EventType": "BusinessPartnerUpdated",
+  "BusinessPartner": {
+    "CardType": "cCustomer",
+    "CardCode": "CR00012764",
+    "CardName": "JHONIE JJA",
+    "CardForeignName": "JHONIE JJA",
+    "Currency": "BS",
+    "SalesPersonCode": 16,
+    "SubjectToWithholdingTax": "boYES",
+    "WTCode": "IT",
+    "Empleado": {
+      "Id": 27,
+      "Nombre": "ELVIS",
+      "Apellido": "CHOQUE GUTIERREZ",
+      "EmpleadoNombre": "ELVIS CHOQUE GUTIERREZ",
+      "Correo": "",
+      "VendedorId": 16,
+      "VendedorNombre": "ELVIS ELMER CHOQUE GUTIERREZ",
+      "Estado": "Y",
+      "PositionId": 11,
+      "BranchId": 2,
+      "PlantillaId": "001",
+      "Plantilla": {
+        "Code": "001",
+        "Name": "BANZER CAJA 1",
+        "SucursalId": "002",
+        "CuentaCajaId": "110101001",
+        "CuentaCajaNombre": "SCZ - CAJ.CON.  T. Banzer 5to Anillo Caja 1",
+        "Sucursal": {
+          "Code": "002",
+          "Name": "SUCURSAL 1",
+          "Direccion": "AVENIDA CRISTO REDENTOR, NRO: SN BARRIO LUZ UV 0069 MZA 0018, ENTRE 5TO Y 6TO ANILLO",
+          "Telefono": 0,
+          "Correo": "",
+          "Coordenada": "",
+          "CiudadId": 1,
+          "CiudadNombre": "Santa Cruz",
+          "MunicipioId": 10,
+          "MunicipioNombre": "Santa Cruz De La Sierra",
+          "EstadoId": 1,
+          "AlmacenSucursalId": "SC-TIE01",
+          "AlmacenAlternoId": "",
+          "AlmacenDistribucionId": "SC-DIS01",
+          "Almacen05Id": "SC-DES01",
+          "ListaPrecioId": 6,
+          "ClienteGenericoCodigo": "CR00000001",
+          "DocificacionManualId": 0,
+          "DocificacionAutomaticaId": 237,
+          "DocificacionServicioAutomaticaId": 0,
+          "DocificacionServicioManualId": 0,
+          "AlmacenSucursalNombre": "SCZ - Alm.T.Banzer 5to Anillo",
+          "AlmacenAlternoNombre": "",
+          "AlmacenDistribucionNombre": "SCZ - Alm.Central",
+          "Almacen05Nombre": "SCZ - T. Banzer 5to Anillo c/Descto",
+          "ListaPrecioNombre": "Lista de precios Vigente",
+          "ClienteGenericoNombre": "SIN NOMBRE",
+          "PorcentajeDescuentoTienda": 0.0,
+          "SucursalUserName": "T001",
+          "SucursalPassword": "UKKrovCGg25nMrIdTFD6FA==",
+          "UnidadNegocio": "RET",
+          "UnidadRegional": "SC",
+          "UnidadDivision": "T01",
+          "EntregaAutomatica": true,
+          "ImprimeDirecto": true,
+          "BranchId": 2,
+          "SucursalId": 1,
+          "Celular": 0,
+          "DespachoRegional": false,
+          "CajaControlCodigoBs": "110304001",
+          "CajaControlDescripcionBs": "SCZ - CAJA CIERRE M/N T. Banzer 5to Anillo",
+          "CajaControlCodigoSu": "110305001",
+          "CajaControlDescripcionSu": "SCZ - CAJA CIERRE M/E T. Banzer 5to Anillo",
+          "LongTail": 3,
+          "DevolucionGeneral": 0
+        },
+        "TC": 0.0
+      }
+    }
+  },
+  "Timestamp": "2023-10-05T12:00:00Z",
+  "source": "BusinessPartnerService"
+}
+2025-07-24 09:45:33.668 -04:00  INF  Handling BusinessPartnerUpdated event for: CR00012764
+2025-07-24 09:45:33.946 -04:00  INF  Found account in Zoho for BP: CR00012764
+2025-07-24 09:45:33.947 -04:00  INF  Updating business partner in Zoho: CR00012764
+2025-07-24 09:45:34.528 -04:00  INF  Account updated successfully in Zoho: 6366508000001080001
+2025-07-24 09:45:34.528 -04:00  INF  Business partner updated successfully: CR00012764
+2025-07-24 09:45:34.528 -04:00  INF  Business partner updated successfully: CR00012764
+2025-07-24 09:45:34.528 -04:00  INF  Message processed successfully
+2025-07-24 10:06:36.751 -04:00  INF  Processing message: {"EventType":"BusinessPartnerUpdated","BusinessPartner":{"CardType":"cCustomer","CardCode":"CR00012764","CardName":"JANE TEST JJA","CardForeignName":"JANE TEST JJA","GroupCode":null,"Series":null,"Currency":"BS","FederalTaxID":null,"Cellular":null,"EmailAddress":null,"Territory":null,"ContactPerson":null,"SalesPersonCode":16,"SubjectToWithholdingTax":"boYES","WTCode":"IT","U_Tipo_Documento":null,"U_COMPLEFE":null,"U_TIPDOC":null,"Empleado":{"Id":27,"Nombre":"ELVIS","Apellido":"CHOQUE GUTIERREZ","EmpleadoNombre":"ELVIS CHOQUE GUTIERREZ","Correo":"","VendedorId":16,"VendedorNombre":"ELVIS ELMER CHOQUE GUTIERREZ","Estado":"Y","PositionId":11,"BranchId":2,"PlantillaId":"001","Plantilla":{"Code":"001","Name":"BANZER CAJA 1","SucursalId":"002","CuentaCajaId":"110101001","CuentaCajaNombre":"SCZ - CAJ.CON.  T. Banzer 5to Anillo Caja 1","Sucursal":{"Code":"002","Name":"SUCURSAL 1","Direccion":"AVENIDA CRISTO REDENTOR, NRO: SN BARRIO LUZ UV 0069 MZA 0018, ENTRE 5TO Y 6TO ANILLO","Telefono":0,"Correo":"","Coordenada":"","CiudadId":1,"CiudadNombre":"Santa Cruz","MunicipioId":10,"MunicipioNombre":"Santa Cruz De La Sierra","EstadoId":1,"AlmacenSucursalId":"SC-TIE01","AlmacenAlternoId":"","AlmacenDistribucionId":"SC-DIS01","Almacen05Id":"SC-DES01","ListaPrecioId":6,"ClienteGenericoCodigo":"CR00000001","DocificacionManualId":0,"DocificacionAutomaticaId":237,"DocificacionServicioAutomaticaId":0,"DocificacionServicioManualId":0,"AlmacenSucursalNombre":"SCZ - Alm.T.Banzer 5to Anillo","AlmacenAlternoNombre":"","AlmacenDistribucionNombre":"SCZ - Alm.Central","Almacen05Nombre":"SCZ - T. Banzer 5to Anillo c/Descto","ListaPrecioNombre":"Lista de precios Vigente","ClienteGenericoNombre":"SIN NOMBRE","PorcentajeDescuentoTienda":0,"SucursalUserName":"T001","SucursalPassword":"UKKrovCGg25nMrIdTFD6FA==","UnidadNegocio":"RET","UnidadRegional":"SC","UnidadDivision":"T01","EntregaAutomatica":true,"ImprimeDirecto":true,"BranchId":2,"SucursalId":1,"Celular":0,"DespachoRegional":false,"CajaControlCodigoBs":"110304001","CajaControlDescripcionBs":"SCZ - CAJA CIERRE M/N T. Banzer 5to Anillo","CajaControlCodigoSu":"110305001","CajaControlDescripcionSu":"SCZ - CAJA CIERRE M/E T. Banzer 5to Anillo","LongTail":3,"DevolucionGeneral":0},"TC":0},"PositionName":null,"DocumentoNro":null,"DocumentoTipo":null,"DocumentoExtension":null},"TipoDocumento":null,"ContactEmployees":null,"BPAddresses":null},"Timestamp":"2025-07-24T14:06:36.6884545Z","Source":"SAP"}
+2025-07-24 10:06:36.764 -04:00  INF  Handling BusinessPartnerUpdated event for: CR00012764
+2025-07-24 10:06:38.837 -04:00  INF  Found account in Zoho for BP: CR00012764
+2025-07-24 10:06:38.837 -04:00  INF  Updating business partner in Zoho: CR00012764
+2025-07-24 10:06:39.419 -04:00  INF  Account updated successfully in Zoho: 6366508000001080001
+2025-07-24 10:06:39.419 -04:00  INF  Business partner updated successfully: CR00012764
+2025-07-24 10:06:39.419 -04:00  INF  Business partner updated successfully: CR00012764
+2025-07-24 10:06:39.419 -04:00  INF  Message processed successfully
+2025-07-24 17:57:12.993 -04:00  INF  iniciando ....
+2025-07-24 17:57:13.302 -04:00  INF  background service iniciando....
+2025-07-24 17:57:13.302 -04:00  INF  background service finalizado....
+2025-07-24 17:57:13.667 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 17:57:14.093 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 17:57:14.102 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 17:57:14.103 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 17:57:14.106 -04:00  INF  Consumer started successfully
+2025-07-24 17:57:14.293 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-24 17:57:14.293 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-24 17:57:14.366 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-24 17:57:14.367 -04:00  INF  Hosting environment: Development
+2025-07-24 17:57:14.367 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-24 17:57:14.658 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-24 17:57:14.927 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-24 17:57:14.927 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-24 17:57:14.929 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 276.204ms
+2025-07-24 17:57:14.933 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.4419ms
+2025-07-24 17:57:14.963 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 35.3957ms
+2025-07-24 17:57:14.991 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-24 17:57:15.004 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.6199ms
+2025-07-24 17:59:13.958 -04:00  INF  Processing message: 
+2025-07-24 17:59:14.111 -04:00  ERR  Error processing message: System.ArgumentException: Invalid message format
+   at Raven.Kernel.Repository.Implementation.BusinessPartnerEventConsumer.ProcessMessageAsync(String message) in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.Kernel\Repository\Implementation\BusinessPartnerEventConsumer.cs:line 131
+   at Raven.Kernel.Repository.Implementation.BusinessPartnerEventConsumer.<StartConsumingAsync>b__10_0(Object model, BasicDeliverEventArgs ea) in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.Kernel\Repository\Implementation\BusinessPartnerEventConsumer.cs:line 96
+
+2025-07-24 17:59:47.593 -04:00  INF  iniciando ....
+2025-07-24 17:59:47.935 -04:00  INF  background service iniciando....
+2025-07-24 17:59:47.935 -04:00  INF  background service finalizado....
+2025-07-24 17:59:48.346 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 17:59:48.791 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 17:59:48.800 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 17:59:48.801 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 17:59:48.804 -04:00  INF  Consumer started successfully
+2025-07-24 17:59:48.988 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-24 17:59:48.988 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-24 17:59:49.106 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-24 17:59:49.106 -04:00  INF  Hosting environment: Development
+2025-07-24 17:59:49.107 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-24 17:59:49.275 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-24 17:59:49.545 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 278.9328ms
+2025-07-24 17:59:49.550 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-24 17:59:49.550 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-24 17:59:49.554 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 4.2817ms
+2025-07-24 17:59:49.603 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 53.0618ms
+2025-07-24 17:59:49.637 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-24 17:59:49.656 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 18.9766ms
+2025-07-24 18:00:09.566 -04:00  INF  iniciando ....
+2025-07-24 18:00:09.892 -04:00  INF  background service iniciando....
+2025-07-24 18:00:09.892 -04:00  INF  background service finalizado....
+2025-07-24 18:00:10.268 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-24 18:00:10.696 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-24 18:00:10.706 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-24 18:00:17.193 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-24 18:00:28.518 -04:00  INF  Consumer started successfully
+2025-07-24 18:00:28.709 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-24 18:00:28.709 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-24 18:00:28.779 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-24 18:00:28.780 -04:00  INF  Hosting environment: Development
+2025-07-24 18:00:28.780 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-24 18:00:29.101 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-24 18:00:29.344 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 249.343ms
+2025-07-24 18:00:29.346 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-24 18:00:29.346 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-24 18:00:29.353 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.2437ms
+2025-07-24 18:00:29.397 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 50.859ms
+2025-07-24 18:00:29.443 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-24 18:00:29.457 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.32ms

@@ -1,0 +1,1287 @@
+2025-07-10 08:56:17.958 -04:00  INF  iniciando ....
+2025-07-10 08:56:43.088 -04:00  INF  iniciando ....
+2025-07-10 08:58:31.322 -04:00  INF  iniciando ....
+2025-07-10 09:06:33.556 -04:00  INF  iniciando ....
+2025-07-10 09:08:13.972 -04:00  INF  iniciando ....
+2025-07-10 09:08:26.372 -04:00  INF  iniciando ....
+2025-07-10 09:10:36.206 -04:00  INF  iniciando ....
+2025-07-10 09:32:08.100 -04:00  INF  iniciando ....
+2025-07-10 09:39:37.609 -04:00  INF  iniciando ....
+2025-07-10 09:41:55.884 -04:00  INF  iniciando ....
+2025-07-10 09:47:04.536 -04:00  INF  iniciando ....
+2025-07-10 09:50:23.830 -04:00  INF  iniciando ....
+2025-07-10 10:04:01.624 -04:00  INF  iniciando ....
+2025-07-10 10:07:50.080 -04:00  INF  iniciando ....
+2025-07-10 10:08:51.871 -04:00  INF  iniciando ....
+2025-07-10 10:08:52.824 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-10 10:08:52.826 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-10 10:08:52.887 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-10 10:08:52.887 -04:00  INF  Hosting environment: Development
+2025-07-10 10:08:52.887 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-10 10:08:56.344 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger - null null
+2025-07-10 10:08:56.911 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger - 301 0 null 585.2694ms
+2025-07-10 10:08:56.920 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-10 10:08:57.067 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 146.4669ms
+2025-07-10 10:08:57.082 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - null null
+2025-07-10 10:08:57.086 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - null null
+2025-07-10 10:08:57.091 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - null null
+2025-07-10 10:08:57.096 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-10 10:08:57.103 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 7.4428ms
+2025-07-10 10:08:57.104 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-10 10:08:57.146 -04:00  INF  Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-07-10 10:08:57.146 -04:00  INF  Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-07-10 10:08:57.148 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - 200 152034 text/css 65.7755ms
+2025-07-10 10:08:57.148 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 57.2387ms
+2025-07-10 10:08:57.169 -04:00  INF  Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-07-10 10:08:57.169 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 83.3819ms
+2025-07-10 10:08:57.234 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 129.7196ms
+2025-07-10 10:08:57.281 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-10 10:08:57.289 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.804ms
+2025-07-10 10:08:57.295 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - null null
+2025-07-10 10:08:57.296 -04:00  INF  Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-07-10 10:08:57.296 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - 200 628 image/png 1.5681ms
+2025-07-10 10:09:02.264 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:09:02.274 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:09:02.305 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:09:02.630 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:09:03.736 -04:00  ERR  Failed to get access token: {"code":"INVALID_REQUEST","details":{},"message":"unable to process your request. please verify whether you have entered proper method name, parameter and parameter values.","status":"error"}
+Flurl.Http.FlurlHttpException: Call failed with status code 400 (): POST https://www.zohoapis.com/crm/v2/
+   at Flurl.Http.FlurlClient.HandleExceptionAsync(FlurlCall call, Exception ex, CancellationToken token)
+   at Flurl.Http.FlurlClient.SendAsync(IFlurlRequest request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at Flurl.Http.FlurlClient.SendAsync(IFlurlRequest request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at Flurl.Http.ResponseExtensions.ReceiveJson[T](Task`1 response)
+   at Raven.Infraestructure.Repository.Implementation.ZohoAuthenticateHandler.GetAccessTokenAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\ZohoAuthenticateHandler.cs:line 37
+
+2025-07-10 10:09:03.848 -04:00  ERR  GetAllAccountsAsyncSystem.Exception: Failed to get Zoho access token: {"code":"INVALID_REQUEST","details":{},"message":"unable to process your request. please verify whether you have entered proper method name, parameter and parameter values.","status":"error"}
+
+   at Raven.Infraestructure.Repository.Implementation.ZohoAuthenticateHandler.GetAccessTokenAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\ZohoAuthenticateHandler.cs:line 58
+   at Raven.Infraestructure.Repository.Implementation.AccountHandler.GetAllAccountAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\AccountHandler.cs:line 62
+   at Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.WebApi\Controllers\AccountController.cs:line 34
+
+2025-07-10 10:09:04.041 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 1731.1915ms
+2025-07-10 10:09:04.100 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:09:04.276 -04:00  ERR  An unhandled exception has occurred while executing the request.System.Exception: —Bien, Houston, hemos tenido un problema aquí.
+   at Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.WebApi\Controllers\AccountController.cs:line 41
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+
+2025-07-10 10:09:04.282 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - 500 null text/plain; charset=utf-8 2018.0208ms
+2025-07-10 10:09:44.299 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:09:44.304 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:09:44.305 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:09:44.317 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:09:48.351 -04:00  ERR  Failed to get access token: {"code":"INVALID_REQUEST","details":{},"message":"unable to process your request. please verify whether you have entered proper method name, parameter and parameter values.","status":"error"}
+Flurl.Http.FlurlHttpException: Call failed with status code 400 (): POST https://www.zohoapis.com/crm/v2/
+   at Flurl.Http.FlurlClient.HandleExceptionAsync(FlurlCall call, Exception ex, CancellationToken token)
+   at Flurl.Http.FlurlClient.SendAsync(IFlurlRequest request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at Flurl.Http.FlurlClient.SendAsync(IFlurlRequest request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at Flurl.Http.ResponseExtensions.ReceiveJson[T](Task`1 response)
+   at Raven.Infraestructure.Repository.Implementation.ZohoAuthenticateHandler.GetAccessTokenAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\ZohoAuthenticateHandler.cs:line 37
+
+2025-07-10 10:09:48.457 -04:00  ERR  GetAllAccountsAsyncSystem.Exception: Failed to get Zoho access token: {"code":"INVALID_REQUEST","details":{},"message":"unable to process your request. please verify whether you have entered proper method name, parameter and parameter values.","status":"error"}
+
+   at Raven.Infraestructure.Repository.Implementation.ZohoAuthenticateHandler.GetAccessTokenAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\ZohoAuthenticateHandler.cs:line 58
+   at Raven.Infraestructure.Repository.Implementation.AccountHandler.GetAllAccountAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\AccountHandler.cs:line 62
+   at Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.WebApi\Controllers\AccountController.cs:line 34
+
+2025-07-10 10:09:48.626 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 4321.1691ms
+2025-07-10 10:09:48.690 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:09:48.849 -04:00  ERR  An unhandled exception has occurred while executing the request.System.Exception: —Bien, Houston, hemos tenido un problema aquí.
+   at Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.WebApi\Controllers\AccountController.cs:line 41
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+
+2025-07-10 10:09:48.851 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - 500 null text/plain; charset=utf-8 4552.0006ms
+2025-07-10 10:10:10.923 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:10:10.924 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:10:10.924 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:10:10.936 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:10:13.912 -04:00  ERR  Failed to get access token: {"code":"INVALID_REQUEST","details":{},"message":"unable to process your request. please verify whether you have entered proper method name, parameter and parameter values.","status":"error"}
+Flurl.Http.FlurlHttpException: Call failed with status code 400 (): POST https://www.zohoapis.com/crm/v2/
+   at Flurl.Http.FlurlClient.HandleExceptionAsync(FlurlCall call, Exception ex, CancellationToken token)
+   at Flurl.Http.FlurlClient.SendAsync(IFlurlRequest request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at Flurl.Http.FlurlClient.SendAsync(IFlurlRequest request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at Flurl.Http.ResponseExtensions.ReceiveJson[T](Task`1 response)
+   at Raven.Infraestructure.Repository.Implementation.ZohoAuthenticateHandler.GetAccessTokenAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\ZohoAuthenticateHandler.cs:line 37
+
+2025-07-10 10:10:13.983 -04:00  ERR  GetAllAccountsAsyncSystem.Exception: Failed to get Zoho access token: {"code":"INVALID_REQUEST","details":{},"message":"unable to process your request. please verify whether you have entered proper method name, parameter and parameter values.","status":"error"}
+
+   at Raven.Infraestructure.Repository.Implementation.ZohoAuthenticateHandler.GetAccessTokenAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\ZohoAuthenticateHandler.cs:line 58
+   at Raven.Infraestructure.Repository.Implementation.AccountHandler.GetAllAccountAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\AccountHandler.cs:line 62
+   at Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.WebApi\Controllers\AccountController.cs:line 34
+
+2025-07-10 10:10:14.147 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 3223.4415ms
+2025-07-10 10:10:14.200 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:10:14.351 -04:00  ERR  An unhandled exception has occurred while executing the request.System.Exception: —Bien, Houston, hemos tenido un problema aquí.
+   at Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.WebApi\Controllers\AccountController.cs:line 41
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+
+2025-07-10 10:10:14.353 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - 500 null text/plain; charset=utf-8 3429.8364ms
+2025-07-10 10:10:25.490 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:10:25.490 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:10:25.490 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:10:25.499 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:13:37.788 -04:00  INF  iniciando ....
+2025-07-10 10:13:39.172 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-10 10:13:39.174 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-10 10:13:39.231 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-10 10:13:39.231 -04:00  INF  Hosting environment: Development
+2025-07-10 10:13:39.231 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-10 10:13:40.225 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-10 10:13:40.757 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 542.8189ms
+2025-07-10 10:13:40.789 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-10 10:13:40.793 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-10 10:13:40.796 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 7.1971ms
+2025-07-10 10:13:40.843 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 49.8399ms
+2025-07-10 10:13:40.877 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-10 10:13:40.887 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.0707ms
+2025-07-10 10:13:44.542 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:13:44.550 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:13:44.581 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:13:44.856 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:15:10.324 -04:00  INF  iniciando ....
+2025-07-10 10:15:11.257 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-10 10:15:11.259 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-10 10:15:11.325 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-10 10:15:11.325 -04:00  INF  Hosting environment: Development
+2025-07-10 10:15:11.325 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-10 10:15:12.677 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-10 10:15:12.969 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 298.3324ms
+2025-07-10 10:15:12.980 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-10 10:15:12.986 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.7248ms
+2025-07-10 10:15:12.996 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-10 10:15:13.036 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 39.6388ms
+2025-07-10 10:15:13.064 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-10 10:15:13.072 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.5222ms
+2025-07-10 10:15:36.406 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:15:36.415 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:15:36.444 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:15:36.717 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:22:39.081 -04:00  INF  iniciando ....
+2025-07-10 10:22:40.055 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-10 10:22:40.058 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-10 10:22:40.113 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-10 10:22:40.113 -04:00  INF  Hosting environment: Development
+2025-07-10 10:22:40.113 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-10 10:22:41.237 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-10 10:22:41.482 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 250.4701ms
+2025-07-10 10:22:41.630 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-10 10:22:41.635 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 4.7297ms
+2025-07-10 10:22:41.649 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-10 10:22:41.681 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 32.1426ms
+2025-07-10 10:22:41.720 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-10 10:22:41.726 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.4551ms
+2025-07-10 10:22:44.891 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:22:44.898 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:22:44.926 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:22:45.147 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:25:22.952 -04:00  INF  iniciando ....
+2025-07-10 10:25:23.784 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-10 10:25:23.786 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-10 10:25:23.844 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-10 10:25:23.844 -04:00  INF  Hosting environment: Development
+2025-07-10 10:25:23.844 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-10 10:25:25.012 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-10 10:25:25.290 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 285.6769ms
+2025-07-10 10:25:25.296 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-10 10:25:25.301 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.1654ms
+2025-07-10 10:25:25.320 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-10 10:25:25.349 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 28.3154ms
+2025-07-10 10:25:25.388 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-10 10:25:25.394 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.2151ms
+2025-07-10 10:25:29.525 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:25:29.534 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:25:29.560 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:25:29.810 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:25:44.384 -04:00  INF  Successfully obtained Zoho access token
+2025-07-10 10:25:49.370 -04:00  ERR  GetAllAccountAsync - HTTP error 400: <html><head><title>Zoho CRM - Error</title><link rel="SHORTCUT ICON" href="https&#x3a;&#x2f;&#x2f;static.zohocdn.com&#x2f;crm&#x2f;images&#x2f;favicon_cbfca4856ba4bfb37be615b152f95251_.ico" /><link href="https://static.zohocdn.com/crm/CRMClient/css/default_theme_3d0f7e4dc46b3ddc315e17ca5ef2afdd_.css" rel="stylesheet" type="text/css"/><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta http-equiv="Pragma" content="no-cache"><style>
+:root{
+--paragraphColor: #434D5F;
+--linkColor: #338cf0;
+--bg_white: #fff;
+--headingColor: #202123;
+--primaryColor: #fff;
+--primaryShadow: #0061CA;
+--primaryBackground: transparent linear-gradient(0deg, #0279FF 0%, #00A3F3 100%);
+--primaryBackgroundHover: transparent linear-gradient(0deg, #006BE4 0%, #02ACFF 100%);
+--primaryBackgroundActive: #2385EF;
+--primaryShadowActive: none; 
+--primaryBackgroundDisabled: #91CBFF;
+--primaryShadowDisabled: #6AAFEB;
+}
+/******new error page style******/
+.crmErrorPgCont {
+background-color: var(--bg_white);
+text-align: center;
+display: flex;
+align-items: center;
+flex-flow: column;
+justify-content: space-between;
+}
+.crmErrorHeight{
+min-height:100vh;
+}
+.crmErrorPgBody {
+background-color: var(--bg_white);
+padding: 50px 0;
+margin-top: 100px;
+margin-bottom: 100px;
+width: 700px;
+display: flex;
+align-items: center;
+flex-flow: column;
+}
+.crmErrorPgImgContr {
+max-width: 300px;
+height: 170px;
+margin-bottom:40px;
+margin-left:45px;
+}
+.crmErrorPgImg {
+max-width: 100%;
+display: block; 
+}
+.crmErrorInfoSection {
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.crmErrorPgErrText1 {
+color: var(--headingColor);
+font-size: var(--crm-large-font-size);
+font-family: var(--crm-font-bold);
+margin: 0 0 8px 0;
+}
+.crmErrorPgErrText2 {
+color: var(--paragraphColor);
+font-size: var(--crm-base-font-size);
+font-family: var(--crm-font-regular);
+margin: 0 0 40px 0;
+line-height: 22px;
+}
+.crmErrorUrl {
+font-size: var(--crm-base-font-size);
+font-family: var(--crm-font-bold);
+}
+.primarybtn{
+color: var(--primaryColor);
+border-radius: 6px;
+font-family: var(--crm-font-semibold);
+box-sizing: border-box;
+padding: 8px 20px;
+box-shadow: inset 0px -2px 0px var(--primaryShadow);
+background: var(--primaryBackground);
+font-size: var(--crm-base-font-size);
+position: relative;
+border: 0;
+outline: none;
+cursor: pointer;
+text-align: center;
+white-space: nowrap;
+}
+.primarybtn:hover{
+background: var(--primaryBackgroundHover);
+box-shadow: inset 0px -2px 0px var(--primaryShadow);
+border: 0;
+color: var(--primaryColor);
+outline: none;
+}
+.primarybtn:active {
+top: 1px;
+box-shadow: var(--primaryShadowActive);
+background: var(--primaryBackgroundActive);
+position: relative;
+}
+.primarybtn[disabled], .primarybtn.disabled{
+background: var(--primaryBackgroundDisabled);
+box-shadow: inset 0px -2px 0px var(--primaryShadowDisabled);
+border: 0;
+opacity: 1;
+cursor: not-allowed;
+pointer-events: none !important;
+top: 0px !important;
+color: var(--primaryColorDisabled);
+}
+.crmErrorPgfooter {
+margin-bottom: 30px;
+}
+.crmErrorPgfooterTxt {
+font-family: var(--crm-font-regular);
+font-size: var(--crm-base-font-size);
+color: var(--paragraphColor);
+font-style: normal;
+line-height: 22px;
+}
+.crmErrorPgfooterCont {
+height: 30px;
+margin-bottom: 5px;
+}
+.crmLogoImg {
+min-width: 20px;
+max-width: 100px;
+min-height: 20px;
+max-height: 25px;
+}
+/******new error page style End******/
+html{
+font-size:1.4rem;
+/* font-size: calc(.775rem - -.25 * (100vw - 20rem) / 100); */
+font-size: 62.5%;
+font-variant-ligatures: no-contextual;
+}
+</style></head><body leftmargin="0" topmargin="0" class="bodyBg" marginheight="0"
+marginwidth="0">
+<link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.woff2" rel="preload" as="font" type="font/woff" crossorigin><style type="text/css">
+:root{
+--crm-font-regular: Zoho_Puvi_Regular, sans-serif;
+--crm-font-regularlight: Zoho_Puvi_Regular, sans-serif;
+--crm-font-medium: Zoho_Puvi_Regular, sans-serif;
+--crm-font-mediumitalic: Zoho_Puvi_RegularItalic, sans-serif;
+--crm-font-semibold: Zoho_Puvi_Medium, sans-serif;
+--crm-font-semibolditalic: Zoho_Puvi_MediumItalic, sans-serif;
+--crm-font-bold: Zoho_Puvi_SemiBold, sans-serif;
+--crm-font-bolditalic: Zoho_Puvi_SemiBoldItalic, sans-serif;
+--crm-font-black: Zoho_Puvi_Bold, sans-serif;
+--crm-font-blackitalic: Zoho_Puvi_BoldItalic, sans-serif;
+--crm-font-light: Zoho_Puvi_Regular, sans-serif;
+--crm-font-italic: Zoho_Puvi_RegularItalic, sans-serif;
+--crm-font-thin: Zoho_Puvi_Regular, sans-serif;
+--crm-font-thinitalic: Zoho_Puvi_Regular, sans-serif;
+--crm-font-heavy: Zoho_Puvi_Bold, sans-serif;
+--crux-primary-font: Zoho_Puvi_Regular, sans-serif;
+--crux-bold-font: Zoho_Puvi_SemiBold, sans-serif;
+--crux-light-font: Zoho_Puvi_Regular, sans-serif;
+--crux-thin-font: Zoho_Puvi_Regular, sans-serif;
+}
+@font-face {
+font-family:"Zoho_Puvi_Thin";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_ThinItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.otf") format("opentype");
+}
+@font-face {    
+font-family:"Zoho_Puvi_Light";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_LightItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Regular";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_RegularItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Medium";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_MediumItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_SemiBold";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_SemiBoldItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Bold";
+font-weight:normal;
+font-style:normal;
+font-display:block;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_BoldItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Black";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Extrablack";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_BlackItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_ExtraBold";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_ExtraBoldItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.otf") format("opentype");
+}
+.fontbold {
+font-weight: bold;
+}
+.crm-font-regular,.CanvasFontRegular,select, input, form, textarea, pre{
+font-family: var(--crm-font-regular);
+}
+.crm-font-bold, .CanvasFontBold{
+font-family: var(--crm-font-bold);
+font-weight: var(--font-weight-bold);
+}
+.crm-font-xbold,.CanvasFontXbold {
+font-family: var(--crm-font-black);
+}
+.crm-font-regular-italic ,.CanvasFontRegularItalic{
+font-family: var(--crm-font-italic);
+}
+.crm-font-bold-italic,.CanvasFontBoldItalic{
+font-family:var(--crm-font-bolditalic);
+}
+.crm-font-xbold-italic,.CanvasFontXboldItalic {
+font-family: var(--crm-font-blackitalic);
+}
+.crm-font-thin,.CanvasFontThin{
+font-family: var(--crm-font-thin);
+}
+.crm-font-light,.CanvasFontLight{
+font-family: @lightFont;
+}
+.crm-font-medium{
+font-family:var(--crm-font-medium);
+}
+.crm-font-semibold , .CanvasFontSemibold{
+font-family: var(--crm-font-semibold);
+}
+.crm-font-thin-italic , .CanvasFontThinItalic{
+font-family: var(--crm-font-thinitalic);
+}
+.crm-font-light-italic , .CanvasFontLightItalic{
+font-family: var(--crm-font-lightitalic);
+}
+.crm-font-medium-italic{
+font-family: var(--crm-font-mediumitalic);
+}
+.crm-font-semibold-italic , .CanvasFontSemiboldItalic{
+font-family: var(--crm-font-semibolditalic);
+}
+:root{
+--crm-base-font-size: calc((14 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-medium-font-size: calc((15 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-extra-medium-font-size: calc((14 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-small-font-size: calc((13 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-extra-small-font-size: calc((11 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-medium-large-font-size: calc((18 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-large-font-size: calc((20 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm_baseFontSize: 16;
+--crm_baseFontUnit: 16px;
+--crm-medium-small-font-size: 1.2rem;
+}
+[data-size="small"]{
+--crm-base-font-size: 1.3rem;
+--crm-medium-font-size: 1.4rem;
+--crm-extra-medium-font-size: 1.3rem;
+--crm-small-font-size: 1.2rem;
+--crm-extra-small-font-size: 1.1rem;
+--crm-medium-large-font-size: 1.7rem;
+--crm-large-font-size: 1.9rem;
+}
+[data-size="large"]{
+--crm-base-font-size: 1.5rem;
+--crm-medium-font-size: 1.6rem;
+--crm-extra-medium-font-size: 1.5rem;
+--crm-small-font-size: 1.4rem;
+--crm-extra-small-font-size: 1.3rem;
+--crm-medium-large-font-size: 1.9rem;
+--crm-large-font-size: 2.1rem;
+}
+[data-size="largest"]{
+--crm-base-font-size: 1.6rem;
+--crm-medium-font-size: 1.7rem;
+--crm-extra-medium-font-size: 1.6rem;
+--crm-small-font-size: 1.5rem;
+--crm-extra-small-font-size: 1.4rem;
+--crm-medium-large-font-size: 2rem;
+--crm-large-font-size: 2.2rem;
+}
+[data-letterspacing="condensed"]{
+letter-spacing: -.5px;
+}
+[data-letterspacing="normal"]{
+letter-spacing: 0px;
+}
+[data-letterspacing="expanded"]{
+letter-spacing: .05px;	
+}
+[data-letterspacing="widen"]{
+letter-spacing: 1px;	
+}
+</style>
+<div class="crmErrorPgCont crmErrorHeight" data-zcqa="crm_error_page" data-errormessage="Sorry the page you have requested was not found"><div class="crmErrorPgBody"><div class="crmErrorPgImgContr"><!-- <span class="crmErrorPgImg"></span> -->
+<img class="crmErrorPgImg" data-image-mode='true' src='https://static.zohocdn.com/crm/images/crm-iam-errorPage_lightmode_2eb563c9ea6d989a69e2be6276245761_.png'/></div><div class="crmErrorInfoSection"><p class="crmErrorPgErrText1">Invalid URL</p> 
+<p class="crmErrorPgErrText2">Unable to process your request as the URL <span class='crmErrorUrl'>&#x2f;accounts</span> is invalid.</p> <!-- No I18N -->
+<a class="crmErrorPgHomeLink" href="/crm/ShowHomePage.do">
+<button data-zcqa="home_errorPage" class = "primarybtn" >Go to Home page</button>
+</a></div></div><div class="crmErrorPgfooter"><div class="crmErrorPgfooterCont"><img src="https&#x3a;&#x2f;&#x2f;static.zohocdn.com&#x2f;crm&#x2f;CRMClient&#x2f;images&#x2f;crm_logo_04536e35e8162d631b95cf42593491cd_.svg"  alt="CRM" class="crmLogoImg"></div><span class="crmErrorPgfooterTxt">© 2025 Zoho Corp.All rights reserved.</span></div></div></body></html>
+2025-07-10 10:25:49.420 -04:00  ERR  GetAllAccountsAsyncSystem.Exception: GetAllAccountAsync - API error: <html><head><title>Zoho CRM - Error</title><link rel="SHORTCUT ICON" href="https&#x3a;&#x2f;&#x2f;static.zohocdn.com&#x2f;crm&#x2f;images&#x2f;favicon_cbfca4856ba4bfb37be615b152f95251_.ico" /><link href="https://static.zohocdn.com/crm/CRMClient/css/default_theme_3d0f7e4dc46b3ddc315e17ca5ef2afdd_.css" rel="stylesheet" type="text/css"/><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta http-equiv="Pragma" content="no-cache"><style>
+:root{
+--paragraphColor: #434D5F;
+--linkColor: #338cf0;
+--bg_white: #fff;
+--headingColor: #202123;
+--primaryColor: #fff;
+--primaryShadow: #0061CA;
+--primaryBackground: transparent linear-gradient(0deg, #0279FF 0%, #00A3F3 100%);
+--primaryBackgroundHover: transparent linear-gradient(0deg, #006BE4 0%, #02ACFF 100%);
+--primaryBackgroundActive: #2385EF;
+--primaryShadowActive: none; 
+--primaryBackgroundDisabled: #91CBFF;
+--primaryShadowDisabled: #6AAFEB;
+}
+/******new error page style******/
+.crmErrorPgCont {
+background-color: var(--bg_white);
+text-align: center;
+display: flex;
+align-items: center;
+flex-flow: column;
+justify-content: space-between;
+}
+.crmErrorHeight{
+min-height:100vh;
+}
+.crmErrorPgBody {
+background-color: var(--bg_white);
+padding: 50px 0;
+margin-top: 100px;
+margin-bottom: 100px;
+width: 700px;
+display: flex;
+align-items: center;
+flex-flow: column;
+}
+.crmErrorPgImgContr {
+max-width: 300px;
+height: 170px;
+margin-bottom:40px;
+margin-left:45px;
+}
+.crmErrorPgImg {
+max-width: 100%;
+display: block; 
+}
+.crmErrorInfoSection {
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.crmErrorPgErrText1 {
+color: var(--headingColor);
+font-size: var(--crm-large-font-size);
+font-family: var(--crm-font-bold);
+margin: 0 0 8px 0;
+}
+.crmErrorPgErrText2 {
+color: var(--paragraphColor);
+font-size: var(--crm-base-font-size);
+font-family: var(--crm-font-regular);
+margin: 0 0 40px 0;
+line-height: 22px;
+}
+.crmErrorUrl {
+font-size: var(--crm-base-font-size);
+font-family: var(--crm-font-bold);
+}
+.primarybtn{
+color: var(--primaryColor);
+border-radius: 6px;
+font-family: var(--crm-font-semibold);
+box-sizing: border-box;
+padding: 8px 20px;
+box-shadow: inset 0px -2px 0px var(--primaryShadow);
+background: var(--primaryBackground);
+font-size: var(--crm-base-font-size);
+position: relative;
+border: 0;
+outline: none;
+cursor: pointer;
+text-align: center;
+white-space: nowrap;
+}
+.primarybtn:hover{
+background: var(--primaryBackgroundHover);
+box-shadow: inset 0px -2px 0px var(--primaryShadow);
+border: 0;
+color: var(--primaryColor);
+outline: none;
+}
+.primarybtn:active {
+top: 1px;
+box-shadow: var(--primaryShadowActive);
+background: var(--primaryBackgroundActive);
+position: relative;
+}
+.primarybtn[disabled], .primarybtn.disabled{
+background: var(--primaryBackgroundDisabled);
+box-shadow: inset 0px -2px 0px var(--primaryShadowDisabled);
+border: 0;
+opacity: 1;
+cursor: not-allowed;
+pointer-events: none !important;
+top: 0px !important;
+color: var(--primaryColorDisabled);
+}
+.crmErrorPgfooter {
+margin-bottom: 30px;
+}
+.crmErrorPgfooterTxt {
+font-family: var(--crm-font-regular);
+font-size: var(--crm-base-font-size);
+color: var(--paragraphColor);
+font-style: normal;
+line-height: 22px;
+}
+.crmErrorPgfooterCont {
+height: 30px;
+margin-bottom: 5px;
+}
+.crmLogoImg {
+min-width: 20px;
+max-width: 100px;
+min-height: 20px;
+max-height: 25px;
+}
+/******new error page style End******/
+html{
+font-size:1.4rem;
+/* font-size: calc(.775rem - -.25 * (100vw - 20rem) / 100); */
+font-size: 62.5%;
+font-variant-ligatures: no-contextual;
+}
+</style></head><body leftmargin="0" topmargin="0" class="bodyBg" marginheight="0"
+marginwidth="0">
+<link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.woff2" rel="preload" as="font" type="font/woff" crossorigin><style type="text/css">
+:root{
+--crm-font-regular: Zoho_Puvi_Regular, sans-serif;
+--crm-font-regularlight: Zoho_Puvi_Regular, sans-serif;
+--crm-font-medium: Zoho_Puvi_Regular, sans-serif;
+--crm-font-mediumitalic: Zoho_Puvi_RegularItalic, sans-serif;
+--crm-font-semibold: Zoho_Puvi_Medium, sans-serif;
+--crm-font-semibolditalic: Zoho_Puvi_MediumItalic, sans-serif;
+--crm-font-bold: Zoho_Puvi_SemiBold, sans-serif;
+--crm-font-bolditalic: Zoho_Puvi_SemiBoldItalic, sans-serif;
+--crm-font-black: Zoho_Puvi_Bold, sans-serif;
+--crm-font-blackitalic: Zoho_Puvi_BoldItalic, sans-serif;
+--crm-font-light: Zoho_Puvi_Regular, sans-serif;
+--crm-font-italic: Zoho_Puvi_RegularItalic, sans-serif;
+--crm-font-thin: Zoho_Puvi_Regular, sans-serif;
+--crm-font-thinitalic: Zoho_Puvi_Regular, sans-serif;
+--crm-font-heavy: Zoho_Puvi_Bold, sans-serif;
+--crux-primary-font: Zoho_Puvi_Regular, sans-serif;
+--crux-bold-font: Zoho_Puvi_SemiBold, sans-serif;
+--crux-light-font: Zoho_Puvi_Regular, sans-serif;
+--crux-thin-font: Zoho_Puvi_Regular, sans-serif;
+}
+@font-face {
+font-family:"Zoho_Puvi_Thin";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_ThinItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.otf") format("opentype");
+}
+@font-face {    
+font-family:"Zoho_Puvi_Light";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_LightItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Regular";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_RegularItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Medium";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_MediumItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_SemiBold";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_SemiBoldItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Bold";
+font-weight:normal;
+font-style:normal;
+font-display:block;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_BoldItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Black";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Extrablack";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_BlackItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_ExtraBold";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_ExtraBoldItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.otf") format("opentype");
+}
+.fontbold {
+font-weight: bold;
+}
+.crm-font-regular,.CanvasFontRegular,select, input, form, textarea, pre{
+font-family: var(--crm-font-regular);
+}
+.crm-font-bold, .CanvasFontBold{
+font-family: var(--crm-font-bold);
+font-weight: var(--font-weight-bold);
+}
+.crm-font-xbold,.CanvasFontXbold {
+font-family: var(--crm-font-black);
+}
+.crm-font-regular-italic ,.CanvasFontRegularItalic{
+font-family: var(--crm-font-italic);
+}
+.crm-font-bold-italic,.CanvasFontBoldItalic{
+font-family:var(--crm-font-bolditalic);
+}
+.crm-font-xbold-italic,.CanvasFontXboldItalic {
+font-family: var(--crm-font-blackitalic);
+}
+.crm-font-thin,.CanvasFontThin{
+font-family: var(--crm-font-thin);
+}
+.crm-font-light,.CanvasFontLight{
+font-family: @lightFont;
+}
+.crm-font-medium{
+font-family:var(--crm-font-medium);
+}
+.crm-font-semibold , .CanvasFontSemibold{
+font-family: var(--crm-font-semibold);
+}
+.crm-font-thin-italic , .CanvasFontThinItalic{
+font-family: var(--crm-font-thinitalic);
+}
+.crm-font-light-italic , .CanvasFontLightItalic{
+font-family: var(--crm-font-lightitalic);
+}
+.crm-font-medium-italic{
+font-family: var(--crm-font-mediumitalic);
+}
+.crm-font-semibold-italic , .CanvasFontSemiboldItalic{
+font-family: var(--crm-font-semibolditalic);
+}
+:root{
+--crm-base-font-size: calc((14 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-medium-font-size: calc((15 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-extra-medium-font-size: calc((14 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-small-font-size: calc((13 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-extra-small-font-size: calc((11 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-medium-large-font-size: calc((18 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-large-font-size: calc((20 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm_baseFontSize: 16;
+--crm_baseFontUnit: 16px;
+--crm-medium-small-font-size: 1.2rem;
+}
+[data-size="small"]{
+--crm-base-font-size: 1.3rem;
+--crm-medium-font-size: 1.4rem;
+--crm-extra-medium-font-size: 1.3rem;
+--crm-small-font-size: 1.2rem;
+--crm-extra-small-font-size: 1.1rem;
+--crm-medium-large-font-size: 1.7rem;
+--crm-large-font-size: 1.9rem;
+}
+[data-size="large"]{
+--crm-base-font-size: 1.5rem;
+--crm-medium-font-size: 1.6rem;
+--crm-extra-medium-font-size: 1.5rem;
+--crm-small-font-size: 1.4rem;
+--crm-extra-small-font-size: 1.3rem;
+--crm-medium-large-font-size: 1.9rem;
+--crm-large-font-size: 2.1rem;
+}
+[data-size="largest"]{
+--crm-base-font-size: 1.6rem;
+--crm-medium-font-size: 1.7rem;
+--crm-extra-medium-font-size: 1.6rem;
+--crm-small-font-size: 1.5rem;
+--crm-extra-small-font-size: 1.4rem;
+--crm-medium-large-font-size: 2rem;
+--crm-large-font-size: 2.2rem;
+}
+[data-letterspacing="condensed"]{
+letter-spacing: -.5px;
+}
+[data-letterspacing="normal"]{
+letter-spacing: 0px;
+}
+[data-letterspacing="expanded"]{
+letter-spacing: .05px;	
+}
+[data-letterspacing="widen"]{
+letter-spacing: 1px;	
+}
+</style>
+<div class="crmErrorPgCont crmErrorHeight" data-zcqa="crm_error_page" data-errormessage="Sorry the page you have requested was not found"><div class="crmErrorPgBody"><div class="crmErrorPgImgContr"><!-- <span class="crmErrorPgImg"></span> -->
+<img class="crmErrorPgImg" data-image-mode='true' src='https://static.zohocdn.com/crm/images/crm-iam-errorPage_lightmode_2eb563c9ea6d989a69e2be6276245761_.png'/></div><div class="crmErrorInfoSection"><p class="crmErrorPgErrText1">Invalid URL</p> 
+<p class="crmErrorPgErrText2">Unable to process your request as the URL <span class='crmErrorUrl'>&#x2f;accounts</span> is invalid.</p> <!-- No I18N -->
+<a class="crmErrorPgHomeLink" href="/crm/ShowHomePage.do">
+<button data-zcqa="home_errorPage" class = "primarybtn" >Go to Home page</button>
+</a></div></div><div class="crmErrorPgfooter"><div class="crmErrorPgfooterCont"><img src="https&#x3a;&#x2f;&#x2f;static.zohocdn.com&#x2f;crm&#x2f;CRMClient&#x2f;images&#x2f;crm_logo_04536e35e8162d631b95cf42593491cd_.svg"  alt="CRM" class="crmLogoImg"></div><span class="crmErrorPgfooterTxt">© 2025 Zoho Corp.All rights reserved.</span></div></div></body></html>
+   at Raven.Infraestructure.Repository.Implementation.AccountHandler.GetAllAccountAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\AccountHandler.cs:line 85
+   at Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.WebApi\Controllers\AccountController.cs:line 34
+
+2025-07-10 10:25:49.632 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 20064.2128ms
+2025-07-10 10:25:49.691 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:25:49.863 -04:00  ERR  An unhandled exception has occurred while executing the request.System.Exception: —Bien, Houston, hemos tenido un problema aquí.
+   at Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.WebApi\Controllers\AccountController.cs:line 41
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+
+2025-07-10 10:25:49.869 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - 500 null text/plain; charset=utf-8 20342.6845ms
+2025-07-10 10:26:04.138 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:26:04.139 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:26:04.139 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:26:04.152 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:26:07.463 -04:00  INF  Successfully obtained Zoho access token
+2025-07-10 10:27:44.255 -04:00  INF  iniciando ....
+2025-07-10 10:27:45.103 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-10 10:27:45.105 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-10 10:27:45.160 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-10 10:27:45.160 -04:00  INF  Hosting environment: Development
+2025-07-10 10:27:45.160 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-10 10:27:46.309 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-10 10:27:46.614 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 339.0714ms
+2025-07-10 10:27:46.680 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-10 10:27:46.680 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-10 10:27:46.686 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.4977ms
+2025-07-10 10:27:46.710 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.089ms
+2025-07-10 10:27:46.737 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-10 10:27:46.743 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.7206ms
+2025-07-10 10:27:52.117 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:27:52.124 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:27:52.151 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:27:52.409 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:28:00.871 -04:00  INF  Successfully obtained Zoho access token
+2025-07-10 10:28:05.088 -04:00  ERR  GetAllAccountAsync - HTTP error 200: {"data":[{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Vendor","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:34-04:00","Industry":"Manufacturing","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490143","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"228 Runamuck Pl #2808","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"21224","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Baltimore","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":850000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Partnership","Description":"King is a multinational electronics contract manufacturing company with its headquarters in Baltimore, United States.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://kingmanufacturing.com","Employees":445,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"84e5cb3de4848b8dd7ab96b9288804ca3149ab427616a450c533c4597d353005a1b947528484c5d26cdf9d32335e250a1c3ffff566ec4f419de750d1410e659d107a4b87114d237aa9f883526b880cb2","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"King (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:33-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"MD","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Supplier","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:34-04:00","Industry":"Technology","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490142","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"5 Boston Ave #88","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"57105","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Sioux Falls","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":200000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Privately Held","Description":"Truhlar and Truhlar is a technology supplier of noise reduction systems and audio encoding / compression.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://truhlarandtruhlartech.com/","Employees":23,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"9713e78411fe50c3984125bf0005bf7acbb232b44da96a02dae93f98adc463e8384cf9f5c8818fe352a13710970ac2eb9654aec62e05a07209374b082d2ed1ff30def51421a59e8caa7242d123edc512","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Truhlar And Truhlar (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:33-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"SD","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Reseller","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:34-04:00","Industry":"Education","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490141","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"7 W Jackson Blvd","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"95111","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"San Jose","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":650000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Privately Held","Description":"Commercial Press is an American owned reseller of renowned authors across the education sector.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://commercialpress.com/","Employees":456,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"cffd878da70c14b16ec6ec289b12e0403e46f0ceae03889ff0850a8d4b9e4e33c870cc79a5ded63b8d21176f5d31054aca6fc1686b301046e8dac272b473245eed7f5556a078918fab70c1111adf5a7f","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Commercial Press (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:33-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"CA","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Partner","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:34-04:00","Industry":"Financial Services","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490140","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"7 Eads St","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"60632","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Chicago","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":190000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Privately Held","Description":"Morlong Associates is an American investment management firm founded in 1995.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://morlongassociates.com/","Employees":300,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"8e5c97df64b35759bfdf3ae2b4ada9465eb29814efe98299479bfd99b30ca4958e87a7ceec391262351cb5b0ffa951e5bc7613024e8682d20d55ed169eb46ad315cb8ecca25dbf2e51a097b2a560ef50","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Morlong Associates (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:32-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"IL","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Other","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:34-04:00","Industry":"Consulting","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490139","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"3 Mcauley Dr","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"44805","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Ashland","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":230000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Privately Held","Description":"Founded in 1996 and headquartered in Ashland, Ohio. They operate from 10 locations across the country.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://chapmanus.com/","Employees":2000,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"5335c6fd9284b278b0be55b8870e428a55d88dac9a8bb564c893805ced58ee07897edd8ac0a0b8aa89f599428ec7d1ef2e4cdbd42a9fb2dea4701b5e9075c114a49bc31fd9f11c398ece89a4e54fff91","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Chapman (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:32-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"OH","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Investor","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:34-04:00","Industry":"Real Estate","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490138","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"34 Center St","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"45011","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Hamilton","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":270000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Privately Held","Description":"Printing Dimensions is a privately-held real estate developer based in Hamilton, Ohio.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://printingdimensions.com","Employees":80,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"6c0d7a8384b71731fa2c7db71f8d9d46a60edc64c8ebd81d8e6237452c4d974c96a53d6ed6615b1b33992212928d381eadbef2f8f3c9433105fbaaa20d195c441104e4061ddfaab26fc8de932652235e","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Printing Dimensions (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:32-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"OH","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Integrator","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:33-04:00","Industry":"Manufacturing","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490137","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"639 Main St","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"99501","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Anchorage","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":170000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Privately Held","Description":"Feltz Printing Service is a privately-held manufacturing company based out of Anchorage, Alaska.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://feltzprinting.com/","Employees":3500,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"b35be128aa1e049eb369e2743744c33fc2b8fabbce05a8111b274f5f54b994fbe2e8a06dfd8ab7a999854c041744a5594fa45920dc91687d121e28b34b7def8ea9418b03d92eae1d9909fec1bfc805fd","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Feltz Printing Service (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:32-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"AK","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Distributor","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:33-04:00","Industry":"Communications","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490136","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"8 W Cerritos Ave #54","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"8014","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Bridgeport","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":830000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Public Company","Description":"Chemel is a public owned communications company with an annual revenue of 830000 USD and about 1200 employees.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://chemelus.com/","Employees":1200,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"8015d119155f5442ba4827e7caa749d10f0480c9d8a794a1855e8191a7400b3943dd256c54bf2b2122ca91f6d641feb51ccbb53f49a4fa2462d9f8aae4685a92ae14b0571d9e8933a8f7ee66a6720a8b","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Chemel (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:32-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"NJ","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Competitor","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:33-04:00","Industry":"Government/Military","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490135","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"4 B Blue Ridge Blvd","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"48116","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Brighton","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":200000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Government","Description":"Chanay is a government owned organisation with 2500 employees. It consists of the Navy and Coast Guard units.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://chanayus.com/","Employees":2500,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"1cb293e53ecb447328aa667021f67da9f059a27557055ac1447be8cd2302bbf392e2662e26b4cbf85b4b58a8273e5cc82f18cc86e0cbde15b09572434441d39f19d2b768feefd05d534d654de598b4f7","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Chanay (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:32-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"MI","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Analyst","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:33-04:00","Industry":"Technology","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490134","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"6649 N Blue Gum St","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"70116","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"New Orleans","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":100000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Privately Held","Description":"Benton is a privately held technology company with 50 employees with an annual revenue of 100000 USD.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://bentonus.com/","Employees":50,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"ca0bc5585c83088056c9dff7a1bf9eac6a37315d5cc151a2b8580d6b1fd3834304f3859c4a113537152f38053185815f54fd4e3d2d0fa84d82214dc1ee6da67ff00af6775668c2d8a7196f29e16bb5b1","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Benton (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:32-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"LA","Fax":null,"$approval_state":"approved"}],"info":{"per_page":200,"count":10,"page":1,"sort_by":"id","sort_order":"desc","more_records":false}}
+2025-07-10 10:28:05.135 -04:00  ERR  GetAllAccountsAsyncSystem.Exception: GetAllAccountAsync - API error: {"data":[{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Vendor","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:34-04:00","Industry":"Manufacturing","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490143","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"228 Runamuck Pl #2808","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"21224","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Baltimore","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":850000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Partnership","Description":"King is a multinational electronics contract manufacturing company with its headquarters in Baltimore, United States.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://kingmanufacturing.com","Employees":445,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"84e5cb3de4848b8dd7ab96b9288804ca3149ab427616a450c533c4597d353005a1b947528484c5d26cdf9d32335e250a1c3ffff566ec4f419de750d1410e659d107a4b87114d237aa9f883526b880cb2","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"King (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:33-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"MD","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Supplier","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:34-04:00","Industry":"Technology","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490142","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"5 Boston Ave #88","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"57105","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Sioux Falls","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":200000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Privately Held","Description":"Truhlar and Truhlar is a technology supplier of noise reduction systems and audio encoding / compression.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://truhlarandtruhlartech.com/","Employees":23,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"9713e78411fe50c3984125bf0005bf7acbb232b44da96a02dae93f98adc463e8384cf9f5c8818fe352a13710970ac2eb9654aec62e05a07209374b082d2ed1ff30def51421a59e8caa7242d123edc512","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Truhlar And Truhlar (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:33-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"SD","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Reseller","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:34-04:00","Industry":"Education","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490141","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"7 W Jackson Blvd","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"95111","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"San Jose","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":650000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Privately Held","Description":"Commercial Press is an American owned reseller of renowned authors across the education sector.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://commercialpress.com/","Employees":456,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"cffd878da70c14b16ec6ec289b12e0403e46f0ceae03889ff0850a8d4b9e4e33c870cc79a5ded63b8d21176f5d31054aca6fc1686b301046e8dac272b473245eed7f5556a078918fab70c1111adf5a7f","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Commercial Press (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:33-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"CA","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Partner","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:34-04:00","Industry":"Financial Services","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490140","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"7 Eads St","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"60632","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Chicago","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":190000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Privately Held","Description":"Morlong Associates is an American investment management firm founded in 1995.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://morlongassociates.com/","Employees":300,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"8e5c97df64b35759bfdf3ae2b4ada9465eb29814efe98299479bfd99b30ca4958e87a7ceec391262351cb5b0ffa951e5bc7613024e8682d20d55ed169eb46ad315cb8ecca25dbf2e51a097b2a560ef50","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Morlong Associates (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:32-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"IL","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Other","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:34-04:00","Industry":"Consulting","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490139","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"3 Mcauley Dr","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"44805","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Ashland","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":230000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Privately Held","Description":"Founded in 1996 and headquartered in Ashland, Ohio. They operate from 10 locations across the country.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://chapmanus.com/","Employees":2000,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"5335c6fd9284b278b0be55b8870e428a55d88dac9a8bb564c893805ced58ee07897edd8ac0a0b8aa89f599428ec7d1ef2e4cdbd42a9fb2dea4701b5e9075c114a49bc31fd9f11c398ece89a4e54fff91","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Chapman (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:32-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"OH","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Investor","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:34-04:00","Industry":"Real Estate","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490138","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"34 Center St","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"45011","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Hamilton","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":270000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Privately Held","Description":"Printing Dimensions is a privately-held real estate developer based in Hamilton, Ohio.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://printingdimensions.com","Employees":80,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"6c0d7a8384b71731fa2c7db71f8d9d46a60edc64c8ebd81d8e6237452c4d974c96a53d6ed6615b1b33992212928d381eadbef2f8f3c9433105fbaaa20d195c441104e4061ddfaab26fc8de932652235e","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Printing Dimensions (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:32-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"OH","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Integrator","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:33-04:00","Industry":"Manufacturing","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490137","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"639 Main St","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"99501","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Anchorage","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":170000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Privately Held","Description":"Feltz Printing Service is a privately-held manufacturing company based out of Anchorage, Alaska.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://feltzprinting.com/","Employees":3500,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"b35be128aa1e049eb369e2743744c33fc2b8fabbce05a8111b274f5f54b994fbe2e8a06dfd8ab7a999854c041744a5594fa45920dc91687d121e28b34b7def8ea9418b03d92eae1d9909fec1bfc805fd","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Feltz Printing Service (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:32-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"AK","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Distributor","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:33-04:00","Industry":"Communications","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490136","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"8 W Cerritos Ave #54","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"8014","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Bridgeport","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":830000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Public Company","Description":"Chemel is a public owned communications company with an annual revenue of 830000 USD and about 1200 employees.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://chemelus.com/","Employees":1200,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"8015d119155f5442ba4827e7caa749d10f0480c9d8a794a1855e8191a7400b3943dd256c54bf2b2122ca91f6d641feb51ccbb53f49a4fa2462d9f8aae4685a92ae14b0571d9e8933a8f7ee66a6720a8b","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Chemel (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:32-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"NJ","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Competitor","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:33-04:00","Industry":"Government/Military","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490135","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"4 B Blue Ridge Blvd","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"48116","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"Brighton","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":200000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Government","Description":"Chanay is a government owned organisation with 2500 employees. It consists of the Navy and Coast Guard units.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://chanayus.com/","Employees":2500,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"1cb293e53ecb447328aa667021f67da9f059a27557055ac1447be8cd2302bbf392e2662e26b4cbf85b4b58a8273e5cc82f18cc86e0cbde15b09572434441d39f19d2b768feefd05d534d654de598b4f7","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Chanay (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:32-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"MI","Fax":null,"$approval_state":"approved"},{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Analyst","SIC_Code":null,"Last_Activity_Time":"2024-07-30T10:00:33-04:00","Industry":"Technology","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":"United States","$locked_for_me":false,"id":"6366508000000490134","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":"6649 N Blue Gum St","Created_Time":"2024-07-30T10:00:21-04:00","$editable":true,"Billing_Code":"70116","Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":"New Orleans","Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":100000,"$is_duplicate":false,"Shipping_Street":null,"Ownership":"Privately Held","Description":"Benton is a privately held technology company with 50 employees with an annual revenue of 100000 USD.","Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":"http://bentonus.com/","Employees":50,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":"ca0bc5585c83088056c9dff7a1bf9eac6a37315d5cc151a2b8580d6b1fd3834304f3859c4a113537152f38053185815f54fd4e3d2d0fa84d82214dc1ee6da67ff00af6775668c2d8a7196f29e16bb5b1","Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":"555-555-5555","Account_Name":"Benton (Sample)","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2024-07-30T10:00:32-04:00","$orchestration":null,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":"LA","Fax":null,"$approval_state":"approved"}],"info":{"per_page":200,"count":10,"page":1,"sort_by":"id","sort_order":"desc","more_records":false}}
+   at Raven.Infraestructure.Repository.Implementation.AccountHandler.GetAllAccountAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\AccountHandler.cs:line 85
+   at Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.WebApi\Controllers\AccountController.cs:line 34
+
+2025-07-10 10:28:05.333 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 13177.2542ms
+2025-07-10 10:28:05.388 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:28:05.547 -04:00  ERR  An unhandled exception has occurred while executing the request.System.Exception: —Bien, Houston, hemos tenido un problema aquí.
+   at Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync() in D:\HECTOR\sixty\Raven\Raven\Raven.WebApi\Controllers\AccountController.cs:line 41
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+
+2025-07-10 10:28:05.554 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - 500 null text/plain; charset=utf-8 13437.2624ms
+2025-07-10 10:28:20.402 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:28:20.403 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:28:20.403 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:28:20.417 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:28:23.927 -04:00  INF  Successfully obtained Zoho access token
+2025-07-10 10:37:31.699 -04:00  INF  iniciando ....
+2025-07-10 10:37:33.895 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-10 10:37:33.898 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-10 10:37:34.019 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-10 10:37:34.019 -04:00  INF  Hosting environment: Development
+2025-07-10 10:37:34.020 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-10 10:37:35.737 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-10 10:37:36.393 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 717.6557ms
+2025-07-10 10:37:36.555 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-10 10:37:36.555 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-10 10:37:36.564 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 9.4724ms
+2025-07-10 10:37:36.610 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 54.724ms
+2025-07-10 10:37:36.640 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-10 10:37:36.649 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.357ms
+2025-07-10 10:37:40.899 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:37:40.908 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:37:40.937 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:37:41.252 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:37:52.226 -04:00  INF  Successfully obtained Zoho access token
+2025-07-10 10:38:43.984 -04:00  INF  iniciando ....
+2025-07-10 10:38:45.490 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-10 10:38:45.491 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-10 10:38:45.580 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-10 10:38:45.581 -04:00  INF  Hosting environment: Development
+2025-07-10 10:38:45.581 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-10 10:38:46.500 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-10 10:38:46.776 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 286.7098ms
+2025-07-10 10:38:46.827 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-10 10:38:46.828 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-10 10:38:46.832 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.0627ms
+2025-07-10 10:38:46.862 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.4455ms
+2025-07-10 10:38:46.888 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-10 10:38:46.895 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.6617ms
+2025-07-10 10:38:55.739 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:38:55.747 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:38:55.778 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:38:56.031 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:39:05.090 -04:00  INF  Successfully obtained Zoho access token
+2025-07-10 10:48:09.972 -04:00  INF  iniciando ....
+2025-07-10 10:48:10.828 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-10 10:48:10.829 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-10 10:48:10.904 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-10 10:48:10.905 -04:00  INF  Hosting environment: Development
+2025-07-10 10:48:10.905 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-10 10:48:12.270 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-10 10:48:12.538 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 325.3701ms
+2025-07-10 10:48:12.582 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-10 10:48:12.583 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-10 10:48:12.587 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.153ms
+2025-07-10 10:48:12.613 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.678ms
+2025-07-10 10:48:12.640 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-10 10:48:12.649 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.2212ms
+2025-07-10 10:48:16.088 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:48:16.096 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:48:16.124 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:48:16.367 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:48:17.475 -04:00  INF  Successfully obtained Zoho access token
+2025-07-10 10:48:18.827 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2454.8333ms.
+2025-07-10 10:48:18.837 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-10 10:48:18.848 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 2718.5046ms
+2025-07-10 10:48:18.848 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:48:18.849 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - 200 null application/json; charset=utf-8 2761.3381ms
+2025-07-10 10:48:54.310 -04:00  INF  iniciando ....
+2025-07-10 10:48:55.152 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-10 10:48:55.154 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-10 10:48:55.215 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-10 10:48:55.215 -04:00  INF  Hosting environment: Development
+2025-07-10 10:48:55.215 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-10 10:48:56.464 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-10 10:48:56.690 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 232.5361ms
+2025-07-10 10:48:56.697 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-10 10:48:56.706 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 8.5076ms
+2025-07-10 10:48:56.719 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-10 10:48:56.749 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 31.3101ms
+2025-07-10 10:48:56.785 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-10 10:48:56.789 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 5.037ms
+2025-07-10 10:49:03.851 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:49:03.861 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:49:03.897 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:49:04.184 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:49:05.322 -04:00  INF  Successfully obtained Zoho access token
+2025-07-10 10:49:06.308 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2118.3131ms.
+2025-07-10 10:49:06.319 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-10 10:49:06.333 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 2429.5294ms
+2025-07-10 10:49:06.334 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:49:06.334 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - 200 null application/json; charset=utf-8 2483.7369ms
+2025-07-10 10:53:12.646 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:53:12.652 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:53:12.652 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:53:12.674 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:53:13.233 -04:00  INF  Successfully obtained Zoho access token
+2025-07-10 10:53:13.974 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1299.7351ms.
+2025-07-10 10:53:13.974 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-10 10:53:13.975 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 1322.5544ms
+2025-07-10 10:53:13.975 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:53:13.975 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - 200 null application/json; charset=utf-8 1329.266ms
+2025-07-10 10:53:19.598 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - null null
+2025-07-10 10:53:19.598 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:53:19.598 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-10 10:53:19.610 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-10 10:53:19.824 -04:00  INF  Successfully obtained Zoho access token
+2025-07-10 10:53:20.285 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 675.3766ms.
+2025-07-10 10:53:20.285 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-10 10:53:20.286 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 687.369ms
+2025-07-10 10:53:20.286 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-10 10:53:20.286 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/GetAllAccountsAsync - 200 null application/json; charset=utf-8 688.2255ms

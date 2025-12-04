@@ -1,0 +1,12 @@
+E:\GITHUB\Raven\Utils.Helper\bin\Release\net8.0\Utils.Helper.deps.json
+E:\GITHUB\Raven\Utils.Helper\bin\Release\net8.0\Utils.Helper.dll
+E:\GITHUB\Raven\Utils.Helper\bin\Release\net8.0\Utils.Helper.pdb
+E:\GITHUB\Raven\Utils.Helper\obj\Release\net8.0\Utils.Helper.csproj.AssemblyReference.cache
+E:\GITHUB\Raven\Utils.Helper\obj\Release\net8.0\Utils.Helper.GeneratedMSBuildEditorConfig.editorconfig
+E:\GITHUB\Raven\Utils.Helper\obj\Release\net8.0\Utils.Helper.AssemblyInfoInputs.cache
+E:\GITHUB\Raven\Utils.Helper\obj\Release\net8.0\Utils.Helper.AssemblyInfo.cs
+E:\GITHUB\Raven\Utils.Helper\obj\Release\net8.0\Utils.Helper.csproj.CoreCompileInputs.cache
+E:\GITHUB\Raven\Utils.Helper\obj\Release\net8.0\Utils.Helper.dll
+E:\GITHUB\Raven\Utils.Helper\obj\Release\net8.0\refint\Utils.Helper.dll
+E:\GITHUB\Raven\Utils.Helper\obj\Release\net8.0\Utils.Helper.pdb
+E:\GITHUB\Raven\Utils.Helper\obj\Release\net8.0\ref\Utils.Helper.dll

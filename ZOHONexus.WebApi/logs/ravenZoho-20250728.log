@@ -1,0 +1,246 @@
+2025-07-28 08:59:57.252 -04:00  INF  iniciando ....
+2025-07-28 08:59:57.645 -04:00  INF  background service iniciando....
+2025-07-28 08:59:57.645 -04:00  INF  background service finalizado....
+2025-07-28 08:59:58.656 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-28 08:59:58.962 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Kernel.Repository.Implementation.BusinessPartnerEventConsumer
+2025-07-28 08:59:59.106 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-28 08:59:59.445 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-28 08:59:59.445 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-28 08:59:59.455 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-07-28 08:59:59.526 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-28 08:59:59.527 -04:00  INF  Hosting environment: Development
+2025-07-28 08:59:59.527 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-28 08:59:59.819 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-07-28 08:59:59.820 -04:00  INF  MessageId: "5c480000-8314-290d-5124-08ddcdd5b056"
+2025-07-28 08:59:59.820 -04:00 232838f0-812c-4a13-b426-f6f2a8565271 INF  CorrelationId: "232838f0-812c-4a13-b426-f6f2a8565271"
+2025-07-28 08:59:59.821 -04:00  INF  ConversationId: null
+2025-07-28 08:59:59.821 -04:00  INF  InitiatorId: null
+2025-07-28 08:59:59.822 -04:00  INF  RequestId: null
+2025-07-28 08:59:59.822 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 08:59:59.822 -04:00  INF  SourceAddress: null
+2025-07-28 08:59:59.823 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 08:59:59.829 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":1,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag-vGalHTj55MIZHcEE5D2gNQ","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":1,"$type":"KeyValuePair`2"}]
+2025-07-28 08:59:59.831 -04:00  INF  === END DEBUG INFO ===
+2025-07-28 08:59:59.831 -04:00  INF  Processing BusinessPartner event. MessageId: 5c480000-8314-290d-5124-08ddcdd5b056, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00012846
+2025-07-28 08:59:59.832 -04:00  INF  Processing message: Raven.Infraestructure.Model.Event.BusinessPartnerEvent
+2025-07-28 08:59:59.833 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012846
+2025-07-28 09:00:00.029 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-28 09:00:00.541 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 522.292ms
+2025-07-28 09:00:00.544 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-28 09:00:00.546 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-28 09:00:00.551 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 7.4433ms
+2025-07-28 09:00:00.623 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 76.4087ms
+2025-07-28 09:00:00.658 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-28 09:00:00.684 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 26.1104ms
+2025-07-28 09:00:01.538 -04:00  INF  Successfully obtained Zoho access token
+2025-07-28 09:00:02.891 -04:00  WRN  No account found in Zoho for BP: CR00012846
+2025-07-28 09:00:02.892 -04:00  INF  Creating business partner in Zoho: CR00012846
+2025-07-28 09:00:03.494 -04:00  INF  Account created successfully in Zoho: 6366508000001137001
+2025-07-28 09:00:03.494 -04:00  INF  Business partner created successfully: CR00012846
+2025-07-28 09:00:03.494 -04:00  INF  Business partner created successfully: CR00012846
+2025-07-28 09:00:03.495 -04:00  INF  BusinessPartner event processed successfully. MessageId: 5c480000-8314-290d-5124-08ddcdd5b056
+2025-07-28 09:41:03.576 -04:00  INF  iniciando ....
+2025-07-28 09:41:03.877 -04:00  INF  background service iniciando....
+2025-07-28 09:41:03.877 -04:00  INF  background service finalizado....
+2025-07-28 09:41:04.005 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-07-28 09:41:04.554 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-28 09:41:04.783 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Kernel.Repository.Implementation.BusinessPartnerEventConsumer
+2025-07-28 09:41:04.885 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-28 09:41:05.156 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-28 09:41:05.156 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-28 09:41:05.163 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-07-28 09:41:05.219 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-28 09:41:05.219 -04:00  INF  Hosting environment: Development
+2025-07-28 09:41:05.219 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-28 09:41:05.527 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-28 09:41:05.750 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-28 09:41:05.750 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-28 09:41:05.753 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 233.5039ms
+2025-07-28 09:41:05.755 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.2995ms
+2025-07-28 09:41:05.792 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.2951ms
+2025-07-28 09:41:05.842 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-28 09:41:05.857 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.7547ms
+2025-07-28 13:07:06.474 -04:00  INF  iniciando ....
+2025-07-28 13:07:07.057 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-07-28 13:07:07.618 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-28 13:07:07.860 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-07-28 13:07:07.976 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-28 13:07:08.282 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-28 13:07:08.283 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-28 13:07:08.309 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-07-28 13:07:08.356 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-28 13:07:08.356 -04:00  INF  Hosting environment: Development
+2025-07-28 13:07:08.356 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-28 13:07:08.590 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-07-28 13:07:08.595 -04:00  INF  MessageId: "e8440000-8314-290d-1374-08ddcddd8321"
+2025-07-28 13:07:08.595 -04:00 1b9a3f69-f683-4ec4-b39b-5964ac564bda INF  CorrelationId: "1b9a3f69-f683-4ec4-b39b-5964ac564bda"
+2025-07-28 13:07:08.596 -04:00  INF  ConversationId: null
+2025-07-28 13:07:08.596 -04:00  INF  InitiatorId: null
+2025-07-28 13:07:08.597 -04:00  INF  RequestId: null
+2025-07-28 13:07:08.597 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 13:07:08.597 -04:00  INF  SourceAddress: null
+2025-07-28 13:07:08.597 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 13:07:08.605 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":1,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag-XJdR2aLhkQ9oc0O2ORlpjQ","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":1,"$type":"KeyValuePair`2"}]
+2025-07-28 13:07:08.606 -04:00  INF  === END DEBUG INFO ===
+2025-07-28 13:07:08.607 -04:00  INF  Processing BusinessPartner event. MessageId: e8440000-8314-290d-1374-08ddcddd8321, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00012847
+2025-07-28 13:07:08.607 -04:00  INF  Processing message: Raven.Transit.Contracts.Events.BusinessPartnerEvent
+2025-07-28 13:07:08.608 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012847
+2025-07-28 13:07:09.041 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-28 13:07:09.282 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 248.3527ms
+2025-07-28 13:07:09.285 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-28 13:07:09.286 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-28 13:07:09.295 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 10.2021ms
+2025-07-28 13:07:09.367 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 81.1873ms
+2025-07-28 13:07:09.396 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-28 13:07:09.409 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.2858ms
+2025-07-28 13:07:09.808 -04:00  INF  Successfully obtained Zoho access token
+2025-07-28 13:07:10.770 -04:00  WRN  No account found in Zoho for BP: CR00012847
+2025-07-28 13:07:10.772 -04:00  INF  Creating business partner in Zoho: CR00012847
+2025-07-28 13:07:11.271 -04:00  INF  Account created successfully in Zoho: 6366508000001140001
+2025-07-28 13:07:11.272 -04:00  INF  Business partner created successfully: CR00012847
+2025-07-28 13:07:11.272 -04:00  INF  Business partner created successfully: CR00012847
+2025-07-28 13:07:11.272 -04:00  INF  BusinessPartner event processed successfully. MessageId: e8440000-8314-290d-1374-08ddcddd8321
+2025-07-28 13:07:11.292 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-07-28 13:07:11.292 -04:00  INF  MessageId: "e8440000-8314-290d-bf17-08ddcddddb69"
+2025-07-28 13:07:11.292 -04:00 d95b5132-db86-48c9-9174-e7184f6302c1 INF  CorrelationId: "d95b5132-db86-48c9-9174-e7184f6302c1"
+2025-07-28 13:07:11.292 -04:00  INF  ConversationId: null
+2025-07-28 13:07:11.292 -04:00  INF  InitiatorId: null
+2025-07-28 13:07:11.292 -04:00  INF  RequestId: null
+2025-07-28 13:07:11.292 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 13:07:11.292 -04:00  INF  SourceAddress: null
+2025-07-28 13:07:11.292 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 13:07:11.293 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":2,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag-XJdR2aLhkQ9oc0O2ORlpjQ","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":2,"$type":"KeyValuePair`2"}]
+2025-07-28 13:07:11.293 -04:00  INF  === END DEBUG INFO ===
+2025-07-28 13:07:11.293 -04:00  INF  Processing BusinessPartner event. MessageId: e8440000-8314-290d-bf17-08ddcddddb69, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00012848
+2025-07-28 13:07:11.293 -04:00  INF  Processing message: Raven.Transit.Contracts.Events.BusinessPartnerEvent
+2025-07-28 13:07:11.293 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012848
+2025-07-28 13:07:11.604 -04:00  INF  Successfully obtained Zoho access token
+2025-07-28 13:07:12.013 -04:00  WRN  No account found in Zoho for BP: CR00012848
+2025-07-28 13:07:12.013 -04:00  INF  Creating business partner in Zoho: CR00012848
+2025-07-28 13:07:12.550 -04:00  INF  Account created successfully in Zoho: 6366508000001136002
+2025-07-28 13:07:12.550 -04:00  INF  Business partner created successfully: CR00012848
+2025-07-28 13:07:12.550 -04:00  INF  Business partner created successfully: CR00012848
+2025-07-28 13:07:12.550 -04:00  INF  BusinessPartner event processed successfully. MessageId: e8440000-8314-290d-bf17-08ddcddddb69
+2025-07-28 14:38:22.658 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-07-28 14:38:22.658 -04:00  INF  MessageId: "9c810000-8314-290d-cba6-08ddce05ee58"
+2025-07-28 14:38:22.658 -04:00 2e00674f-0c3e-4820-acfd-2dbd41417f01 INF  CorrelationId: "2e00674f-0c3e-4820-acfd-2dbd41417f01"
+2025-07-28 14:38:22.658 -04:00  INF  ConversationId: null
+2025-07-28 14:38:22.658 -04:00  INF  InitiatorId: null
+2025-07-28 14:38:22.658 -04:00  INF  RequestId: null
+2025-07-28 14:38:22.658 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 14:38:22.658 -04:00  INF  SourceAddress: null
+2025-07-28 14:38:22.658 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 14:38:22.659 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":3,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag-XJdR2aLhkQ9oc0O2ORlpjQ","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":1,"$type":"KeyValuePair`2"}]
+2025-07-28 14:38:22.659 -04:00  INF  === END DEBUG INFO ===
+2025-07-28 14:38:22.659 -04:00  INF  Processing BusinessPartner event. MessageId: 9c810000-8314-290d-cba6-08ddce05ee58, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00012851
+2025-07-28 14:38:22.659 -04:00  INF  Processing message: Raven.Transit.Contracts.Events.BusinessPartnerEvent
+2025-07-28 14:38:22.659 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012851
+2025-07-28 14:38:23.274 -04:00  INF  Successfully obtained Zoho access token
+2025-07-28 14:38:24.086 -04:00  WRN  No account found in Zoho for BP: CR00012851
+2025-07-28 14:38:24.086 -04:00  INF  Creating business partner in Zoho: CR00012851
+2025-07-28 14:38:24.608 -04:00  INF  Account created successfully in Zoho: 6366508000001143001
+2025-07-28 14:38:24.608 -04:00  INF  Business partner created successfully: CR00012851
+2025-07-28 14:38:24.608 -04:00  INF  Business partner created successfully: CR00012851
+2025-07-28 14:38:24.608 -04:00  INF  BusinessPartner event processed successfully. MessageId: 9c810000-8314-290d-cba6-08ddce05ee58
+2025-07-28 15:14:46.271 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-07-28 15:14:46.271 -04:00  INF  MessageId: "408f0000-8314-290d-74e0-08ddce0b03e4"
+2025-07-28 15:14:46.271 -04:00 231e92c0-a1f1-4ee1-bb9a-5d33a179f077 INF  CorrelationId: "231e92c0-a1f1-4ee1-bb9a-5d33a179f077"
+2025-07-28 15:14:46.271 -04:00  INF  ConversationId: null
+2025-07-28 15:14:46.271 -04:00  INF  InitiatorId: null
+2025-07-28 15:14:46.271 -04:00  INF  RequestId: null
+2025-07-28 15:14:46.271 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 15:14:46.271 -04:00  INF  SourceAddress: null
+2025-07-28 15:14:46.271 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 15:14:46.272 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":4,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag-XJdR2aLhkQ9oc0O2ORlpjQ","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":1,"$type":"KeyValuePair`2"}]
+2025-07-28 15:14:46.272 -04:00  INF  === END DEBUG INFO ===
+2025-07-28 15:14:46.272 -04:00  INF  Processing BusinessPartner event. MessageId: 408f0000-8314-290d-74e0-08ddce0b03e4, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00012851
+2025-07-28 15:14:46.272 -04:00  INF  Processing message: Raven.Transit.Contracts.Events.BusinessPartnerEvent
+2025-07-28 15:14:46.272 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012851
+2025-07-28 15:14:47.005 -04:00  INF  Successfully obtained Zoho access token
+2025-07-28 15:14:47.926 -04:00  WRN  No account found in Zoho for BP: CR00012851
+2025-07-28 15:14:47.926 -04:00  INF  Creating business partner in Zoho: CR00012851
+2025-07-28 15:14:48.438 -04:00  INF  Account created successfully in Zoho: 6366508000001147001
+2025-07-28 15:14:48.438 -04:00  INF  Business partner created successfully: CR00012851
+2025-07-28 15:14:48.438 -04:00  INF  Business partner created successfully: CR00012851
+2025-07-28 15:14:48.438 -04:00  INF  BusinessPartner event processed successfully. MessageId: 408f0000-8314-290d-74e0-08ddce0b03e4
+2025-07-28 15:25:50.690 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-07-28 15:25:50.690 -04:00  INF  MessageId: "408f0000-8314-290d-dd0a-08ddce0c8ff8"
+2025-07-28 15:25:50.690 -04:00 e1b6f673-13eb-49f7-b115-aa2dfd71243d INF  CorrelationId: "e1b6f673-13eb-49f7-b115-aa2dfd71243d"
+2025-07-28 15:25:50.690 -04:00  INF  ConversationId: null
+2025-07-28 15:25:50.690 -04:00  INF  InitiatorId: null
+2025-07-28 15:25:50.690 -04:00  INF  RequestId: null
+2025-07-28 15:25:50.690 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 15:25:50.690 -04:00  INF  SourceAddress: null
+2025-07-28 15:25:50.690 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 15:25:50.690 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":5,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag-XJdR2aLhkQ9oc0O2ORlpjQ","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":2,"$type":"KeyValuePair`2"}]
+2025-07-28 15:25:50.690 -04:00  INF  === END DEBUG INFO ===
+2025-07-28 15:25:50.690 -04:00  INF  Processing BusinessPartner event. MessageId: 408f0000-8314-290d-dd0a-08ddce0c8ff8, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00012851
+2025-07-28 15:25:50.690 -04:00  INF  Processing message: Raven.Transit.Contracts.Events.BusinessPartnerEvent
+2025-07-28 15:25:50.690 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012851
+2025-07-28 15:25:51.249 -04:00  INF  Successfully obtained Zoho access token
+2025-07-28 15:25:52.021 -04:00  WRN  No account found in Zoho for BP: CR00012851
+2025-07-28 15:25:52.021 -04:00  INF  Creating business partner in Zoho: CR00012851
+2025-07-28 15:25:52.566 -04:00  INF  Account created successfully in Zoho: 6366508000001148001
+2025-07-28 15:25:52.566 -04:00  INF  Business partner created successfully: CR00012851
+2025-07-28 15:25:52.566 -04:00  INF  Business partner created successfully: CR00012851
+2025-07-28 15:25:52.566 -04:00  INF  BusinessPartner event processed successfully. MessageId: 408f0000-8314-290d-dd0a-08ddce0c8ff8
+2025-07-28 15:43:40.885 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-07-28 15:43:40.885 -04:00  INF  MessageId: "c4870000-8314-290d-6308-08ddce0f0dcd"
+2025-07-28 15:43:40.885 -04:00 cf9143ad-1eef-40c1-8e71-e99e7a6caa7a INF  CorrelationId: "cf9143ad-1eef-40c1-8e71-e99e7a6caa7a"
+2025-07-28 15:43:40.885 -04:00  INF  ConversationId: null
+2025-07-28 15:43:40.885 -04:00  INF  InitiatorId: null
+2025-07-28 15:43:40.885 -04:00  INF  RequestId: null
+2025-07-28 15:43:40.885 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 15:43:40.885 -04:00  INF  SourceAddress: null
+2025-07-28 15:43:40.885 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 15:43:40.885 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":6,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag-XJdR2aLhkQ9oc0O2ORlpjQ","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":1,"$type":"KeyValuePair`2"}]
+2025-07-28 15:43:40.885 -04:00  INF  === END DEBUG INFO ===
+2025-07-28 15:43:40.885 -04:00  INF  Processing BusinessPartner event. MessageId: c4870000-8314-290d-6308-08ddce0f0dcd, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00012851
+2025-07-28 15:43:40.885 -04:00  INF  Processing message: Raven.Transit.Contracts.Events.BusinessPartnerEvent
+2025-07-28 15:43:40.885 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012851
+2025-07-28 15:43:41.481 -04:00  INF  Successfully obtained Zoho access token
+2025-07-28 15:43:42.219 -04:00  WRN  No account found in Zoho for BP: CR00012851
+2025-07-28 15:43:42.219 -04:00  INF  Creating business partner in Zoho: CR00012851
+2025-07-28 15:43:42.739 -04:00  INF  Account created successfully in Zoho: 6366508000001149001
+2025-07-28 15:43:42.739 -04:00  INF  Business partner created successfully: CR00012851
+2025-07-28 15:43:42.739 -04:00  INF  Business partner created successfully: CR00012851
+2025-07-28 15:43:42.739 -04:00  INF  BusinessPartner event processed successfully. MessageId: c4870000-8314-290d-6308-08ddce0f0dcd
+2025-07-28 16:13:27.953 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-07-28 16:13:27.953 -04:00  INF  MessageId: "3ca30000-8314-290d-dede-08ddce1336f0"
+2025-07-28 16:13:27.953 -04:00 b458682f-2b7b-49e6-b910-5d24bd4529e0 INF  CorrelationId: "b458682f-2b7b-49e6-b910-5d24bd4529e0"
+2025-07-28 16:13:27.953 -04:00  INF  ConversationId: null
+2025-07-28 16:13:27.954 -04:00  INF  InitiatorId: null
+2025-07-28 16:13:27.954 -04:00  INF  RequestId: null
+2025-07-28 16:13:27.954 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 16:13:27.954 -04:00  INF  SourceAddress: null
+2025-07-28 16:13:27.954 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 16:13:27.954 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":7,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag-XJdR2aLhkQ9oc0O2ORlpjQ","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":1,"$type":"KeyValuePair`2"}]
+2025-07-28 16:13:27.954 -04:00  INF  === END DEBUG INFO ===
+2025-07-28 16:13:27.954 -04:00  INF  Processing BusinessPartner event. MessageId: 3ca30000-8314-290d-dede-08ddce1336f0, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00012851
+2025-07-28 16:13:27.954 -04:00  INF  Processing message: Raven.Transit.Contracts.Events.BusinessPartnerEvent
+2025-07-28 16:13:27.954 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012851
+2025-07-28 16:13:28.560 -04:00  INF  Successfully obtained Zoho access token
+2025-07-28 16:13:29.397 -04:00  INF  Found account in Zoho for BP: CR00012851
+2025-07-28 16:13:29.397 -04:00  WRN  Business partner already exists: CR00012851 - accountId: 6366508000001149001
+2025-07-28 16:13:29.397 -04:00  INF  BusinessPartner event processed successfully. MessageId: 3ca30000-8314-290d-dede-08ddce1336f0
+2025-07-28 16:18:04.435 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-07-28 16:18:04.435 -04:00  INF  MessageId: "3ca30000-8314-290d-3e2d-08ddce13dbd1"
+2025-07-28 16:18:04.435 -04:00 0a14a319-6a2e-4c07-8e4b-ce16b6e89cad INF  CorrelationId: "0a14a319-6a2e-4c07-8e4b-ce16b6e89cad"
+2025-07-28 16:18:04.435 -04:00  INF  ConversationId: null
+2025-07-28 16:18:04.436 -04:00  INF  InitiatorId: null
+2025-07-28 16:18:04.436 -04:00  INF  RequestId: null
+2025-07-28 16:18:04.436 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 16:18:04.436 -04:00  INF  SourceAddress: null
+2025-07-28 16:18:04.436 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-28 16:18:04.436 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":8,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag-XJdR2aLhkQ9oc0O2ORlpjQ","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":2,"$type":"KeyValuePair`2"}]
+2025-07-28 16:18:04.436 -04:00  INF  === END DEBUG INFO ===
+2025-07-28 16:18:04.436 -04:00  INF  Processing BusinessPartner event. MessageId: 3ca30000-8314-290d-3e2d-08ddce13dbd1, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00012852
+2025-07-28 16:18:04.436 -04:00  INF  Processing message: Raven.Transit.Contracts.Events.BusinessPartnerEvent
+2025-07-28 16:18:04.436 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012852
+2025-07-28 16:18:05.053 -04:00  INF  Successfully obtained Zoho access token
+2025-07-28 16:18:05.811 -04:00  WRN  No account found in Zoho for BP: CR00012852
+2025-07-28 16:18:05.811 -04:00  INF  Creating business partner in Zoho: CR00012852
+2025-07-28 16:18:06.286 -04:00  INF  Account created successfully in Zoho: 6366508000001152001
+2025-07-28 16:18:06.286 -04:00  INF  Business partner created successfully: CR00012852
+2025-07-28 16:18:06.286 -04:00  INF  Business partner created successfully: CR00012852
+2025-07-28 16:18:06.286 -04:00  INF  BusinessPartner event processed successfully. MessageId: 3ca30000-8314-290d-3e2d-08ddce13dbd1

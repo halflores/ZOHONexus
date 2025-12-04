@@ -1,0 +1,42 @@
+2025-07-26 13:27:40.336 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-07-26 13:27:40.354 -04:00  INF  MessageId: "9ca20000-8314-290d-e8a8-08ddcc69b8f2"
+2025-07-26 13:27:40.354 -04:00 73299e88-829b-4379-a9ec-e58d911adc3a INF  CorrelationId: "73299e88-829b-4379-a9ec-e58d911adc3a"
+2025-07-26 13:27:40.354 -04:00  INF  ConversationId: null
+2025-07-26 13:27:40.354 -04:00  INF  InitiatorId: null
+2025-07-26 13:27:40.354 -04:00  INF  RequestId: null
+2025-07-26 13:27:40.354 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-26 13:27:40.354 -04:00  INF  SourceAddress: null
+2025-07-26 13:27:40.355 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-26 13:27:40.355 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":3,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag-Woq31xg1sVTbGqjj-e9bVA","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":3,"$type":"KeyValuePair`2"}]
+2025-07-26 13:27:40.355 -04:00  INF  === END DEBUG INFO ===
+2025-07-26 13:27:40.355 -04:00  INF  Processing BusinessPartner event. MessageId: 9ca20000-8314-290d-e8a8-08ddcc69b8f2, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00012844
+2025-07-26 13:27:40.355 -04:00  INF  Processing message: Raven.Infraestructure.Model.Event.BusinessPartnerEvent
+2025-07-26 13:27:40.355 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012844
+2025-07-26 13:27:41.105 -04:00  INF  Successfully obtained Zoho access token
+2025-07-26 13:27:42.081 -04:00  WRN  No account found in Zoho for BP: CR00012844
+2025-07-26 13:27:42.082 -04:00  INF  Creating business partner in Zoho: CR00012844
+2025-07-26 13:27:42.676 -04:00  INF  Account created successfully in Zoho: 6366508000001119016
+2025-07-26 13:27:42.676 -04:00  INF  Business partner created successfully: CR00012844
+2025-07-26 13:27:42.676 -04:00  INF  Business partner created successfully: CR00012844
+2025-07-26 13:27:42.676 -04:00  INF  BusinessPartner event processed successfully. MessageId: 9ca20000-8314-290d-e8a8-08ddcc69b8f2
+2025-07-26 13:35:05.939 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-07-26 13:35:05.939 -04:00  INF  MessageId: "30810000-8314-290d-87c9-08ddcc6ac27f"
+2025-07-26 13:35:05.943 -04:00 496e3193-6535-47fc-b017-0f8c16f3fc3d INF  CorrelationId: "496e3193-6535-47fc-b017-0f8c16f3fc3d"
+2025-07-26 13:35:05.943 -04:00  INF  ConversationId: null
+2025-07-26 13:35:05.943 -04:00  INF  InitiatorId: null
+2025-07-26 13:35:05.943 -04:00  INF  RequestId: null
+2025-07-26 13:35:05.943 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-26 13:35:05.943 -04:00  INF  SourceAddress: null
+2025-07-26 13:35:05.943 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-26 13:35:05.943 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":4,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag-Woq31xg1sVTbGqjj-e9bVA","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":1,"$type":"KeyValuePair`2"}]
+2025-07-26 13:35:05.943 -04:00  INF  === END DEBUG INFO ===
+2025-07-26 13:35:05.943 -04:00  INF  Processing BusinessPartner event. MessageId: 30810000-8314-290d-87c9-08ddcc6ac27f, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00012845
+2025-07-26 13:35:05.943 -04:00  INF  Processing message: Raven.Infraestructure.Model.Event.BusinessPartnerEvent
+2025-07-26 13:35:05.943 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012845
+2025-07-26 13:35:06.588 -04:00  INF  Successfully obtained Zoho access token
+2025-07-26 13:35:07.582 -04:00  WRN  No account found in Zoho for BP: CR00012845
+2025-07-26 13:35:07.582 -04:00  INF  Creating business partner in Zoho: CR00012845
+2025-07-26 13:35:08.065 -04:00  INF  Account created successfully in Zoho: 6366508000001125006
+2025-07-26 13:35:08.065 -04:00  INF  Business partner created successfully: CR00012845
+2025-07-26 13:35:08.065 -04:00  INF  Business partner created successfully: CR00012845
+2025-07-26 13:35:08.065 -04:00  INF  BusinessPartner event processed successfully. MessageId: 30810000-8314-290d-87c9-08ddcc6ac27f

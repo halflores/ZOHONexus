@@ -1,0 +1,397 @@
+2025-08-11 16:09:29.407 -04:00  INF  iniciando ....
+2025-08-11 16:09:30.046 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-11 16:09:30.811 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-11 16:09:31.079 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-11 16:09:31.226 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-11 16:09:31.505 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-11 16:09:31.525 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-11 16:09:31.526 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-11 16:09:31.593 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-11 16:09:31.593 -04:00  INF  Hosting environment: Development
+2025-08-11 16:09:31.593 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-11 16:09:31.995 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-11 16:09:32.304 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 317.7338ms
+2025-08-11 16:09:32.311 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-11 16:09:32.308 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-11 16:09:32.316 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 8.1665ms
+2025-08-11 16:09:32.357 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 46.5779ms
+2025-08-11 16:09:32.406 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-11 16:09:32.428 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.9266ms
+2025-08-11 16:09:54.163 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Product/GetAllProductsAsync - null null
+2025-08-11 16:09:54.172 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi)'
+2025-08-11 16:09:54.194 -04:00  INF  Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProductsAsync() on controller Raven.WebApi.Controllers.ProductController (Raven.WebApi).
+2025-08-11 16:09:54.385 -04:00  INF  Executing action method Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-11 16:10:15.402 -04:00  INF  Successfully obtained Zoho access token
+2025-08-11 16:11:36.583 -04:00  INF  GetAccountAsyncRaw Response: {"data":[{"Product_Category":null,"Qty_in_Demand":1,"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"Description":null,"$currency_symbol":"$","Vendor_Name":{"name":"REPRESENTACIONESBAUMANN SRL","id":"6366508000000475697"},"$field_states":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Sales_Start_Date":null,"Tax":[],"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091009"},"Product_Active":true,"Last_Activity_Time":"2025-08-11T15:28:00-04:00","Record_Image":null,"Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Product_Code":"HER000045","$state":"save","$process_flow":false,"Manufacturer":null,"$locked_for_me":false,"id":"6366508000000475752","Support_Expiry_Date":null,"$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Modified_Time":"2025-08-11T15:28:00-04:00","Created_Time":"2024-07-30T11:04:22-04:00","Commission_Rate":15,"Product_Name":"TALADRO PERCUTOR 13MM 18V + SET ACCES + MALETA EINHELL","Handler":null,"$taxable":true,"$editable":true,"Support_Start_Date":null,"$orchestration":false,"Usage_Unit":"Carton","Qty_Ordered":0,"$in_merge":false,"Locked__s":false,"Qty_in_Stock":0,"Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"Tag":[],"$approval_state":"approved","Sales_End_Date":null,"Unit_Price":999,"Reorder_Level":0,"Taxable":true}],"info":{"per_page":200,"count":1,"page":1,"sort_by":"id","sort_order":"desc","more_records":false}}
+2025-08-11 16:12:11.223 -04:00  ERR  GetAllProductsAsyncNewtonsoft.Json.JsonReaderException: Unexpected character encountered while parsing value: [. Path 'data[0].Tax', line 1, position 385.
+   at Newtonsoft.Json.JsonTextReader.ReadStringValue(ReadType readType)
+   at Newtonsoft.Json.JsonTextReader.ReadAsString()
+   at Newtonsoft.Json.JsonReader.ReadForType(JsonContract contract, Boolean hasConverter)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateObject(Object newObject, JsonReader reader, JsonObjectContract contract, JsonProperty member, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateList(IList list, JsonReader reader, JsonArrayContract contract, JsonProperty containerProperty, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateList(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, Object existingValue, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.SetPropertyValue(JsonProperty property, JsonConverter propertyConverter, JsonContainerContract containerContract, JsonProperty containerProperty, JsonReader reader, Object target)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateObject(Object newObject, JsonReader reader, JsonObjectContract contract, JsonProperty member, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.Deserialize(JsonReader reader, Type objectType, Boolean checkAdditionalContent)
+   at Newtonsoft.Json.JsonSerializer.DeserializeInternal(JsonReader reader, Type objectType)
+   at Newtonsoft.Json.JsonSerializer.Deserialize(JsonReader reader, Type objectType)
+   at Newtonsoft.Json.JsonConvert.DeserializeObject(String value, Type type, JsonSerializerSettings settings)
+   at Newtonsoft.Json.JsonConvert.DeserializeObject[T](String value, JsonSerializerSettings settings)
+   at Utils.Helper.JsonUtils.ToObject[TTarget](String strSource) in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Utils.Helper\JsonUtils.cs:line 79
+   at Raven.Infraestructure.Repository.Implementation.ProductsHandler.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\ProductsHandler.cs:line 49
+   at Raven.WebApi.Controllers.ProductController.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi\Controllers\ProductController.cs:line 39
+
+2025-08-11 16:12:11.331 -04:00  INF  Executed action Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi) in 137134.8204ms
+2025-08-11 16:12:11.332 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi)'
+2025-08-11 16:12:11.336 -04:00  ERR  An unhandled exception has occurred while executing the request.System.Exception: —Bien, Houston, hemos tenido un problema aquí.
+   at Raven.WebApi.Controllers.ProductController.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi\Controllers\ProductController.cs:line 46
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+
+2025-08-11 16:12:11.341 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Product/GetAllProductsAsync - 500 null text/plain; charset=utf-8 137178.2662ms
+2025-08-11 16:13:04.562 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Product/GetAllProductsAsync - null null
+2025-08-11 16:13:04.577 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi)'
+2025-08-11 16:13:04.581 -04:00  INF  Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProductsAsync() on controller Raven.WebApi.Controllers.ProductController (Raven.WebApi).
+2025-08-11 16:13:04.608 -04:00  INF  Executing action method Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-11 16:13:07.850 -04:00  INF  Successfully obtained Zoho access token
+2025-08-11 16:13:08.721 -04:00  INF  GetAccountAsyncRaw Response: {"data":[{"Product_Category":null,"Qty_in_Demand":1,"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"Description":null,"$currency_symbol":"$","Vendor_Name":{"name":"REPRESENTACIONESBAUMANN SRL","id":"6366508000000475697"},"$field_states":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Sales_Start_Date":null,"Tax":[],"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091009"},"Product_Active":true,"Last_Activity_Time":"2025-08-11T15:28:00-04:00","Record_Image":null,"Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Product_Code":"HER000045","$state":"save","$process_flow":false,"Manufacturer":null,"$locked_for_me":false,"id":"6366508000000475752","Support_Expiry_Date":null,"$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Modified_Time":"2025-08-11T15:28:00-04:00","Created_Time":"2024-07-30T11:04:22-04:00","Commission_Rate":15,"Product_Name":"TALADRO PERCUTOR 13MM 18V + SET ACCES + MALETA EINHELL","Handler":null,"$taxable":true,"$editable":true,"Support_Start_Date":null,"$orchestration":false,"Usage_Unit":"Carton","Qty_Ordered":0,"$in_merge":false,"Locked__s":false,"Qty_in_Stock":0,"Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"Tag":[],"$approval_state":"approved","Sales_End_Date":null,"Unit_Price":999,"Reorder_Level":0,"Taxable":true}],"info":{"per_page":200,"count":1,"page":1,"sort_by":"id","sort_order":"desc","more_records":false}}
+2025-08-11 16:13:14.960 -04:00  ERR  GetAllProductsAsyncNewtonsoft.Json.JsonReaderException: Unexpected character encountered while parsing value: [. Path 'data[0].Tax', line 1, position 385.
+   at Newtonsoft.Json.JsonTextReader.ReadStringValue(ReadType readType)
+   at Newtonsoft.Json.JsonTextReader.ReadAsString()
+   at Newtonsoft.Json.JsonReader.ReadForType(JsonContract contract, Boolean hasConverter)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateObject(Object newObject, JsonReader reader, JsonObjectContract contract, JsonProperty member, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateList(IList list, JsonReader reader, JsonArrayContract contract, JsonProperty containerProperty, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateList(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, Object existingValue, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.SetPropertyValue(JsonProperty property, JsonConverter propertyConverter, JsonContainerContract containerContract, JsonProperty containerProperty, JsonReader reader, Object target)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateObject(Object newObject, JsonReader reader, JsonObjectContract contract, JsonProperty member, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.Deserialize(JsonReader reader, Type objectType, Boolean checkAdditionalContent)
+   at Newtonsoft.Json.JsonSerializer.DeserializeInternal(JsonReader reader, Type objectType)
+   at Newtonsoft.Json.JsonSerializer.Deserialize(JsonReader reader, Type objectType)
+   at Newtonsoft.Json.JsonConvert.DeserializeObject(String value, Type type, JsonSerializerSettings settings)
+   at Newtonsoft.Json.JsonConvert.DeserializeObject[T](String value, JsonSerializerSettings settings)
+   at Utils.Helper.JsonUtils.ToObject[TTarget](String strSource) in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Utils.Helper\JsonUtils.cs:line 79
+   at Raven.Infraestructure.Repository.Implementation.ProductsHandler.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\ProductsHandler.cs:line 49
+   at Raven.WebApi.Controllers.ProductController.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi\Controllers\ProductController.cs:line 39
+
+2025-08-11 16:13:15.019 -04:00  INF  Executed action Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi) in 10438.1626ms
+2025-08-11 16:13:15.019 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi)'
+2025-08-11 16:13:15.020 -04:00  ERR  An unhandled exception has occurred while executing the request.System.Exception: —Bien, Houston, hemos tenido un problema aquí.
+   at Raven.WebApi.Controllers.ProductController.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi\Controllers\ProductController.cs:line 46
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+
+2025-08-11 16:13:15.022 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Product/GetAllProductsAsync - 500 null text/plain; charset=utf-8 10460.6291ms
+2025-08-11 16:52:53.026 -04:00  INF  iniciando ....
+2025-08-11 16:52:53.471 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-11 16:52:54.082 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-11 16:52:54.329 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-11 16:52:54.457 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-11 16:52:54.787 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-11 16:52:54.787 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-11 16:52:54.793 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-11 16:52:54.866 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-11 16:52:54.866 -04:00  INF  Hosting environment: Development
+2025-08-11 16:52:54.866 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-11 16:52:55.141 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-11 16:52:55.410 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 276.6377ms
+2025-08-11 16:52:55.413 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-11 16:52:55.415 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-11 16:52:55.421 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 8.2999ms
+2025-08-11 16:52:55.467 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 52.08ms
+2025-08-11 16:52:55.517 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-11 16:52:55.531 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.5727ms
+2025-08-11 16:53:02.444 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Product/GetAllProductsAsync - null null
+2025-08-11 16:53:02.454 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi)'
+2025-08-11 16:53:02.487 -04:00  INF  Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProductsAsync() on controller Raven.WebApi.Controllers.ProductController (Raven.WebApi).
+2025-08-11 16:53:02.613 -04:00  INF  Executing action method Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-11 16:53:07.201 -04:00  INF  Successfully obtained Zoho access token
+2025-08-11 16:53:08.220 -04:00  INF  GetAccountAsyncRaw Response: {"data":[{"Product_Category":null,"Qty_in_Demand":1,"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"Description":null,"$currency_symbol":"$","Vendor_Name":{"name":"REPRESENTACIONESBAUMANN SRL","id":"6366508000000475697"},"$field_states":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Sales_Start_Date":null,"Tax":[],"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091009"},"Product_Active":true,"Last_Activity_Time":"2025-08-11T15:28:00-04:00","Record_Image":null,"Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Product_Code":"HER000045","$state":"save","$process_flow":false,"Manufacturer":null,"$locked_for_me":false,"id":"6366508000000475752","Support_Expiry_Date":null,"$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Modified_Time":"2025-08-11T15:28:00-04:00","Created_Time":"2024-07-30T11:04:22-04:00","Commission_Rate":15,"Product_Name":"TALADRO PERCUTOR 13MM 18V + SET ACCES + MALETA EINHELL","Handler":null,"$taxable":true,"$editable":true,"Support_Start_Date":null,"$orchestration":false,"Usage_Unit":"Carton","Qty_Ordered":0,"$in_merge":false,"Locked__s":false,"Qty_in_Stock":0,"Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"Tag":[],"$approval_state":"approved","Sales_End_Date":null,"Unit_Price":999,"Reorder_Level":0,"Taxable":true}],"info":{"per_page":200,"count":1,"page":1,"sort_by":"id","sort_order":"desc","more_records":false}}
+2025-08-11 16:53:12.553 -04:00  ERR  GetAllProductsAsyncNewtonsoft.Json.JsonReaderException: Unexpected character encountered while parsing value: [. Path 'data[0].Tax', line 1, position 385.
+   at Newtonsoft.Json.JsonTextReader.ReadStringValue(ReadType readType)
+   at Newtonsoft.Json.JsonTextReader.ReadAsString()
+   at Newtonsoft.Json.JsonReader.ReadForType(JsonContract contract, Boolean hasConverter)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateObject(Object newObject, JsonReader reader, JsonObjectContract contract, JsonProperty member, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateList(IList list, JsonReader reader, JsonArrayContract contract, JsonProperty containerProperty, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateList(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, Object existingValue, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.SetPropertyValue(JsonProperty property, JsonConverter propertyConverter, JsonContainerContract containerContract, JsonProperty containerProperty, JsonReader reader, Object target)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateObject(Object newObject, JsonReader reader, JsonObjectContract contract, JsonProperty member, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.Deserialize(JsonReader reader, Type objectType, Boolean checkAdditionalContent)
+   at Newtonsoft.Json.JsonSerializer.DeserializeInternal(JsonReader reader, Type objectType)
+   at Newtonsoft.Json.JsonSerializer.Deserialize(JsonReader reader, Type objectType)
+   at Newtonsoft.Json.JsonConvert.DeserializeObject(String value, Type type, JsonSerializerSettings settings)
+   at Newtonsoft.Json.JsonConvert.DeserializeObject[T](String value, JsonSerializerSettings settings)
+   at Utils.Helper.JsonUtils.ToObject[TTarget](String strSource) in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Utils.Helper\JsonUtils.cs:line 79
+   at Raven.Infraestructure.Repository.Implementation.ProductsHandler.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\ProductsHandler.cs:line 49
+   at Raven.WebApi.Controllers.ProductController.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi\Controllers\ProductController.cs:line 39
+
+2025-08-11 16:53:12.647 -04:00  INF  Executed action Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi) in 10156.7899ms
+2025-08-11 16:53:12.648 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi)'
+2025-08-11 16:53:12.653 -04:00  ERR  An unhandled exception has occurred while executing the request.System.Exception: —Bien, Houston, hemos tenido un problema aquí.
+   at Raven.WebApi.Controllers.ProductController.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi\Controllers\ProductController.cs:line 46
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+
+2025-08-11 16:53:12.658 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Product/GetAllProductsAsync - 500 null text/plain; charset=utf-8 10213.9417ms
+2025-08-11 17:03:13.246 -04:00  INF  iniciando ....
+2025-08-11 17:03:13.776 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-11 17:03:14.445 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-11 17:03:14.747 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-11 17:03:14.895 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-11 17:03:15.269 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-11 17:03:15.270 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-11 17:03:15.296 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-11 17:03:15.349 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-11 17:03:15.349 -04:00  INF  Hosting environment: Development
+2025-08-11 17:03:15.350 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-11 17:03:15.796 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-11 17:03:16.084 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 301.1569ms
+2025-08-11 17:03:16.090 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-11 17:03:16.090 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-11 17:03:16.114 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 23.9465ms
+2025-08-11 17:03:16.152 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 61.78ms
+2025-08-11 17:03:16.208 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-11 17:03:16.228 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 20.8511ms
+2025-08-11 17:03:22.939 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Product/GetAllProductsAsync - null null
+2025-08-11 17:03:22.948 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi)'
+2025-08-11 17:03:22.979 -04:00  INF  Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProductsAsync() on controller Raven.WebApi.Controllers.ProductController (Raven.WebApi).
+2025-08-11 17:03:23.108 -04:00  INF  Executing action method Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-11 17:03:24.009 -04:00  INF  Successfully obtained Zoho access token
+2025-08-11 17:03:25.007 -04:00  INF  GetAccountAsyncRaw Response: {"data":[{"Product_Category":null,"Qty_in_Demand":1,"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"Description":null,"$currency_symbol":"$","Vendor_Name":{"name":"REPRESENTACIONESBAUMANN SRL","id":"6366508000000475697"},"$field_states":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Sales_Start_Date":null,"Tax":[],"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091009"},"Product_Active":true,"Last_Activity_Time":"2025-08-11T15:28:00-04:00","Record_Image":null,"Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Product_Code":"HER000045","$state":"save","$process_flow":false,"Manufacturer":null,"$locked_for_me":false,"id":"6366508000000475752","Support_Expiry_Date":null,"$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Modified_Time":"2025-08-11T15:28:00-04:00","Created_Time":"2024-07-30T11:04:22-04:00","Commission_Rate":15,"Product_Name":"TALADRO PERCUTOR 13MM 18V + SET ACCES + MALETA EINHELL","Handler":null,"$taxable":true,"$editable":true,"Support_Start_Date":null,"$orchestration":false,"Usage_Unit":"Carton","Qty_Ordered":0,"$in_merge":false,"Locked__s":false,"Qty_in_Stock":0,"Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"Tag":[],"$approval_state":"approved","Sales_End_Date":null,"Unit_Price":999,"Reorder_Level":0,"Taxable":true}],"info":{"per_page":200,"count":1,"page":1,"sort_by":"id","sort_order":"desc","more_records":false}}
+2025-08-11 17:03:27.998 -04:00  ERR  GetAllProductsAsyncNewtonsoft.Json.JsonReaderException: Unexpected character encountered while parsing value: [. Path 'data[0].Tax', line 1, position 385.
+   at Newtonsoft.Json.JsonTextReader.ReadStringValue(ReadType readType)
+   at Newtonsoft.Json.JsonTextReader.ReadAsString()
+   at Newtonsoft.Json.JsonReader.ReadForType(JsonContract contract, Boolean hasConverter)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateObject(Object newObject, JsonReader reader, JsonObjectContract contract, JsonProperty member, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateList(IList list, JsonReader reader, JsonArrayContract contract, JsonProperty containerProperty, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateList(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, Object existingValue, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.SetPropertyValue(JsonProperty property, JsonConverter propertyConverter, JsonContainerContract containerContract, JsonProperty containerProperty, JsonReader reader, Object target)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateObject(Object newObject, JsonReader reader, JsonObjectContract contract, JsonProperty member, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.Deserialize(JsonReader reader, Type objectType, Boolean checkAdditionalContent)
+   at Newtonsoft.Json.JsonSerializer.DeserializeInternal(JsonReader reader, Type objectType)
+   at Newtonsoft.Json.JsonSerializer.Deserialize(JsonReader reader, Type objectType)
+   at Newtonsoft.Json.JsonConvert.DeserializeObject(String value, Type type, JsonSerializerSettings settings)
+   at Newtonsoft.Json.JsonConvert.DeserializeObject[T](String value, JsonSerializerSettings settings)
+   at Newtonsoft.Json.JsonConvert.DeserializeObject[T](String value)
+   at Raven.Infraestructure.Repository.Implementation.ProductsHandler.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\ProductsHandler.cs:line 49
+   at Raven.WebApi.Controllers.ProductController.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi\Controllers\ProductController.cs:line 39
+
+2025-08-11 17:03:28.230 -04:00  INF  Executed action Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi) in 5247.0657ms
+2025-08-11 17:03:28.231 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi)'
+2025-08-11 17:03:28.236 -04:00  ERR  An unhandled exception has occurred while executing the request.System.Exception: —Bien, Houston, hemos tenido un problema aquí.
+   at Raven.WebApi.Controllers.ProductController.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi\Controllers\ProductController.cs:line 46
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+
+2025-08-11 17:03:28.241 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Product/GetAllProductsAsync - 500 null text/plain; charset=utf-8 5303.7497ms
+2025-08-11 17:11:03.048 -04:00  INF  iniciando ....
+2025-08-11 17:11:03.559 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-11 17:11:04.277 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-11 17:11:04.610 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-11 17:11:04.779 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-11 17:11:05.141 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-11 17:11:05.142 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-11 17:11:05.142 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-11 17:11:05.220 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-11 17:11:05.220 -04:00  INF  Hosting environment: Development
+2025-08-11 17:11:05.220 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-11 17:11:05.845 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-11 17:11:06.143 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-11 17:11:06.144 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-11 17:11:06.151 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 316.2706ms
+2025-08-11 17:11:06.174 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 30.9822ms
+2025-08-11 17:11:06.212 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 68.616ms
+2025-08-11 17:11:06.263 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-11 17:11:06.282 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 18.9959ms
+2025-08-11 17:11:14.804 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Product/GetAllProductsAsync - null null
+2025-08-11 17:11:14.814 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi)'
+2025-08-11 17:11:14.849 -04:00  INF  Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProductsAsync() on controller Raven.WebApi.Controllers.ProductController (Raven.WebApi).
+2025-08-11 17:11:14.973 -04:00  INF  Executing action method Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-11 17:11:15.878 -04:00  INF  Successfully obtained Zoho access token
+2025-08-11 17:11:16.876 -04:00  INF  GetAccountAsyncRaw Response: {"data":[{"Product_Category":null,"Qty_in_Demand":1,"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"Description":null,"$currency_symbol":"$","Vendor_Name":{"name":"REPRESENTACIONESBAUMANN SRL","id":"6366508000000475697"},"$field_states":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Sales_Start_Date":null,"Tax":[],"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091009"},"Product_Active":true,"Last_Activity_Time":"2025-08-11T15:28:00-04:00","Record_Image":null,"Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Product_Code":"HER000045","$state":"save","$process_flow":false,"Manufacturer":null,"$locked_for_me":false,"id":"6366508000000475752","Support_Expiry_Date":null,"$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Modified_Time":"2025-08-11T15:28:00-04:00","Created_Time":"2024-07-30T11:04:22-04:00","Commission_Rate":15,"Product_Name":"TALADRO PERCUTOR 13MM 18V + SET ACCES + MALETA EINHELL","Handler":null,"$taxable":true,"$editable":true,"Support_Start_Date":null,"$orchestration":false,"Usage_Unit":"Carton","Qty_Ordered":0,"$in_merge":false,"Locked__s":false,"Qty_in_Stock":0,"Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"Tag":[],"$approval_state":"approved","Sales_End_Date":null,"Unit_Price":999,"Reorder_Level":0,"Taxable":true}],"info":{"per_page":200,"count":1,"page":1,"sort_by":"id","sort_order":"desc","more_records":false}}
+2025-08-11 17:11:17.236 -04:00  ERR  GetAllProductsAsyncNewtonsoft.Json.JsonReaderException: Unexpected character encountered while parsing value: [. Path 'data[0].Tax', line 1, position 385.
+   at Newtonsoft.Json.JsonTextReader.ReadStringValue(ReadType readType)
+   at Newtonsoft.Json.JsonTextReader.ReadAsString()
+   at Newtonsoft.Json.JsonReader.ReadForType(JsonContract contract, Boolean hasConverter)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateObject(Object newObject, JsonReader reader, JsonObjectContract contract, JsonProperty member, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateList(IList list, JsonReader reader, JsonArrayContract contract, JsonProperty containerProperty, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateList(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, Object existingValue, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.SetPropertyValue(JsonProperty property, JsonConverter propertyConverter, JsonContainerContract containerContract, JsonProperty containerProperty, JsonReader reader, Object target)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateObject(Object newObject, JsonReader reader, JsonObjectContract contract, JsonProperty member, String id)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(JsonReader reader, Type objectType, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerMember, Object existingValue)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.Deserialize(JsonReader reader, Type objectType, Boolean checkAdditionalContent)
+   at Newtonsoft.Json.JsonSerializer.DeserializeInternal(JsonReader reader, Type objectType)
+   at Newtonsoft.Json.JsonSerializer.Deserialize(JsonReader reader, Type objectType)
+   at Newtonsoft.Json.JsonConvert.DeserializeObject(String value, Type type, JsonSerializerSettings settings)
+   at Newtonsoft.Json.JsonConvert.DeserializeObject[T](String value, JsonSerializerSettings settings)
+   at Utils.Helper.JsonUtils.ToObject[TTarget](String strSource) in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Utils.Helper\JsonUtils.cs:line 79
+   at Raven.Infraestructure.Repository.Implementation.ProductsHandler.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\ProductsHandler.cs:line 50
+   at Raven.WebApi.Controllers.ProductController.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi\Controllers\ProductController.cs:line 39
+
+2025-08-11 17:11:17.345 -04:00  INF  Executed action Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi) in 2492.1216ms
+2025-08-11 17:11:17.347 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi)'
+2025-08-11 17:11:17.352 -04:00  ERR  An unhandled exception has occurred while executing the request.System.Exception: —Bien, Houston, hemos tenido un problema aquí.
+   at Raven.WebApi.Controllers.ProductController.GetAllProductsAsync() in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi\Controllers\ProductController.cs:line 46
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+
+2025-08-11 17:11:17.357 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Product/GetAllProductsAsync - 500 null text/plain; charset=utf-8 2554.5123ms
+2025-08-11 17:12:20.100 -04:00  INF  iniciando ....
+2025-08-11 17:12:20.625 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-11 17:12:21.314 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-11 17:12:21.638 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-11 17:12:21.804 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-11 17:12:22.165 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-11 17:12:22.166 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-11 17:12:22.184 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-11 17:12:22.262 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-11 17:12:22.262 -04:00  INF  Hosting environment: Development
+2025-08-11 17:12:22.262 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-11 17:12:22.552 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-11 17:12:22.859 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-11 17:12:22.860 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 315.3147ms
+2025-08-11 17:12:22.862 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-11 17:12:22.874 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 10.7207ms
+2025-08-11 17:12:22.913 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 53.9695ms
+2025-08-11 17:12:22.978 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-11 17:12:22.998 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.593ms
+2025-08-11 17:12:32.143 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Product/GetAllProductsAsync - null null
+2025-08-11 17:12:32.152 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi)'
+2025-08-11 17:12:32.186 -04:00  INF  Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProductsAsync() on controller Raven.WebApi.Controllers.ProductController (Raven.WebApi).
+2025-08-11 17:12:32.314 -04:00  INF  Executing action method Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-11 17:12:33.232 -04:00  INF  Successfully obtained Zoho access token
+2025-08-11 17:12:34.243 -04:00  INF  GetAccountAsyncRaw Response: {"data":[{"Product_Category":null,"Qty_in_Demand":1,"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"Description":null,"$currency_symbol":"$","Vendor_Name":{"name":"REPRESENTACIONESBAUMANN SRL","id":"6366508000000475697"},"$field_states":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Sales_Start_Date":null,"Tax":[],"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091009"},"Product_Active":true,"Last_Activity_Time":"2025-08-11T15:28:00-04:00","Record_Image":null,"Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Product_Code":"HER000045","$state":"save","$process_flow":false,"Manufacturer":null,"$locked_for_me":false,"id":"6366508000000475752","Support_Expiry_Date":null,"$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Modified_Time":"2025-08-11T15:28:00-04:00","Created_Time":"2024-07-30T11:04:22-04:00","Commission_Rate":15,"Product_Name":"TALADRO PERCUTOR 13MM 18V + SET ACCES + MALETA EINHELL","Handler":null,"$taxable":true,"$editable":true,"Support_Start_Date":null,"$orchestration":false,"Usage_Unit":"Carton","Qty_Ordered":0,"$in_merge":false,"Locked__s":false,"Qty_in_Stock":0,"Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"Tag":[],"$approval_state":"approved","Sales_End_Date":null,"Unit_Price":999,"Reorder_Level":0,"Taxable":true}],"info":{"per_page":200,"count":1,"page":1,"sort_by":"id","sort_order":"desc","more_records":false}}
+2025-08-11 17:14:21.308 -04:00  INF  iniciando ....
+2025-08-11 17:14:21.933 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-11 17:14:22.721 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-11 17:14:23.044 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-11 17:14:23.193 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-11 17:14:23.602 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-11 17:14:23.603 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-11 17:14:23.621 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-11 17:14:23.691 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-11 17:14:23.691 -04:00  INF  Hosting environment: Development
+2025-08-11 17:14:23.691 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-11 17:14:24.122 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-11 17:14:24.434 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-11 17:14:24.435 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-11 17:14:24.442 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 8.0943ms
+2025-08-11 17:14:24.442 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 329.0457ms
+2025-08-11 17:14:24.484 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 49.4507ms
+2025-08-11 17:14:24.536 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-11 17:14:24.552 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.2261ms
+2025-08-11 17:15:25.491 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Product/GetAllProductsAsync - null null
+2025-08-11 17:15:25.522 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi)'
+2025-08-11 17:15:25.549 -04:00  INF  Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProductsAsync() on controller Raven.WebApi.Controllers.ProductController (Raven.WebApi).
+2025-08-11 17:15:25.674 -04:00  INF  Executing action method Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-11 17:15:26.600 -04:00  INF  Successfully obtained Zoho access token
+2025-08-11 17:15:27.613 -04:00  INF  GetAccountAsyncRaw Response: {"data":[{"Product_Category":null,"Qty_in_Demand":1,"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"Description":null,"$currency_symbol":"$","Vendor_Name":{"name":"REPRESENTACIONESBAUMANN SRL","id":"6366508000000475697"},"$field_states":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Sales_Start_Date":null,"Tax":["Sales Tax - 0.0 %","Vat - 0.0 %"],"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091009"},"Product_Active":true,"Last_Activity_Time":"2025-08-11T17:14:40-04:00","Record_Image":null,"Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Product_Code":"HER000045","$state":"save","$process_flow":false,"Manufacturer":null,"$locked_for_me":false,"id":"6366508000000475752","Support_Expiry_Date":null,"$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Modified_Time":"2025-08-11T17:14:40-04:00","Created_Time":"2024-07-30T11:04:22-04:00","Commission_Rate":15,"Product_Name":"TALADRO PERCUTOR 13MM 18V + SET ACCES + MALETA EINHELL","Handler":null,"$taxable":true,"$editable":true,"Support_Start_Date":null,"$orchestration":false,"Usage_Unit":"Carton","Qty_Ordered":0,"$in_merge":false,"Locked__s":false,"Qty_in_Stock":0,"Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"Tag":[],"$approval_state":"approved","Sales_End_Date":null,"Unit_Price":999,"Reorder_Level":0,"Taxable":true}],"info":{"per_page":200,"count":1,"page":1,"sort_by":"id","sort_order":"desc","more_records":false}}
+2025-08-11 17:15:42.256 -04:00  INF  Successfully retrieved products: Raven.Infraestructure.Model.ZOHO.ZohoProduct
+2025-08-11 17:15:46.825 -04:00  INF  Executed action method Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 21147.3146ms.
+2025-08-11 17:15:46.832 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoProduct, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-11 17:15:46.858 -04:00  INF  Executed action Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi) in 21304.632ms
+2025-08-11 17:15:46.858 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.ProductController.GetAllProductsAsync (Raven.WebApi)'
+2025-08-11 17:15:46.859 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Product/GetAllProductsAsync - 200 null application/json; charset=utf-8 21368.6292ms

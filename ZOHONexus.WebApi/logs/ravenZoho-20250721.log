@@ -1,0 +1,49 @@
+2025-07-21 09:37:24.166 -04:00  INF  iniciando ....
+2025-07-21 09:37:24.475 -04:00  INF  background service iniciando....
+2025-07-21 09:37:24.475 -04:00  INF  background service finalizado....
+2025-07-21 09:37:25.656 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-21 09:37:25.678 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-21 09:37:25.679 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-21 09:37:25.683 -04:00  INF  Consumer started successfully
+2025-07-21 09:37:25.856 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-21 09:37:25.857 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-21 09:37:25.924 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-21 09:37:25.924 -04:00  INF  Hosting environment: Development
+2025-07-21 09:37:25.924 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-21 09:37:26.290 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-21 09:37:26.543 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-21 09:37:26.543 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-21 09:37:26.547 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 263.3343ms
+2025-07-21 09:37:26.549 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.6042ms
+2025-07-21 09:37:26.590 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 47.6066ms
+2025-07-21 09:37:26.630 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-21 09:37:26.642 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.4069ms
+2025-07-21 09:56:57.092 -04:00  INF  iniciando ....
+2025-07-21 09:56:57.961 -04:00  INF  background service iniciando....
+2025-07-21 09:56:57.961 -04:00  INF  background service finalizado....
+2025-07-21 09:56:58.978 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-21 09:56:58.989 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-21 09:56:58.990 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-21 09:56:58.995 -04:00  INF  Consumer started successfully
+2025-07-21 09:56:59.250 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-21 09:56:59.251 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-21 09:56:59.328 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-21 09:56:59.328 -04:00  INF  Hosting environment: Development
+2025-07-21 09:56:59.328 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-21 09:56:59.806 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-21 09:57:00.181 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-21 09:57:00.181 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-21 09:57:00.202 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 400.8554ms
+2025-07-21 09:57:00.209 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 28.9363ms
+2025-07-21 09:57:00.254 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 73.3793ms
+2025-07-21 09:57:00.299 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-21 09:57:00.312 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.7005ms
+2025-07-21 10:01:08.849 -04:00  INF  Processing message: {"EventType":"BusinessPartnerCreated","BusinessPartner":{"CardType":"cCustomer","CardCode":"CR00012748","CardName":"Cliente Ejemplo 08","CardForeignName":"Cliente Ejemplo 08","GroupCode":100,"Series":1,"Currency":"BS","FederalTaxID":"3748858","Cellular":null,"EmailAddress":null,"Territory":null,"ContactPerson":null,"SalesPersonCode":16,"SubjectToWithholdingTax":"boYES","WTCode":"IT","U_Tipo_Documento":2,"U_COMPLEFE":null,"U_TIPDOC":null,"Empleado":null,"TipoDocumento":null,"ContactEmployees":[],"BPAddresses":[]},"Timestamp":"2025-07-21T14:01:08.5029346Z","Source":"SAP"}
+2025-07-21 10:01:08.979 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012748
+2025-07-21 10:01:10.064 -04:00  INF  Successfully obtained Zoho access token
+2025-07-21 10:01:11.175 -04:00  WRN  No account found in Zoho for BP: CR00012748
+2025-07-21 10:01:11.176 -04:00  INF  Creating business partner in Zoho: CR00012748
+2025-07-21 10:01:11.701 -04:00  INF  Account created successfully in Zoho: 6366508000001061001
+2025-07-21 10:01:11.701 -04:00  INF  Business partner created successfully: CR00012748
+2025-07-21 10:01:11.701 -04:00  INF  Business partner created successfully: CR00012748
+2025-07-21 10:01:11.702 -04:00  INF  Message processed successfully

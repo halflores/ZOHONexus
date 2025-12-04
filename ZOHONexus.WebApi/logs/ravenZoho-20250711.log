@@ -1,0 +1,1339 @@
+2025-07-11 10:08:05.286 -04:00  INF  iniciando ....
+2025-07-11 10:08:07.747 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-11 10:08:07.750 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-11 10:08:08.043 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-11 10:08:08.044 -04:00  INF  Hosting environment: Development
+2025-07-11 10:08:08.044 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-11 10:08:10.615 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger - null null
+2025-07-11 10:08:10.927 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger - 301 0 null 346.2914ms
+2025-07-11 10:08:10.934 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-11 10:08:11.201 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 266.8882ms
+2025-07-11 10:08:11.207 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - null null
+2025-07-11 10:08:11.208 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-11 10:08:11.208 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - null null
+2025-07-11 10:08:11.208 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - null null
+2025-07-11 10:08:11.216 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 8.5175ms
+2025-07-11 10:08:11.235 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-11 10:08:11.271 -04:00  INF  Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-07-11 10:08:11.271 -04:00  INF  Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-07-11 10:08:11.273 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 65.5328ms
+2025-07-11 10:08:11.273 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - 200 152034 text/css 66.1649ms
+2025-07-11 10:08:11.305 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 70.2305ms
+2025-07-11 10:08:11.327 -04:00  INF  Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-07-11 10:08:11.327 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 118.948ms
+2025-07-11 10:08:11.426 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-11 10:08:11.434 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.5177ms
+2025-07-11 10:08:15.073 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 10:08:15.080 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 10:08:15.115 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 10:08:15.696 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 10:08:16.700 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 10:08:17.943 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2239.7701ms.
+2025-07-11 10:08:17.949 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 10:08:17.960 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 2838.762ms
+2025-07-11 10:08:17.961 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 10:08:17.962 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 2889.7202ms
+2025-07-11 11:41:27.872 -04:00  INF  iniciando ....
+2025-07-11 11:41:29.378 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-11 11:41:29.380 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-11 11:41:29.443 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-11 11:41:29.443 -04:00  INF  Hosting environment: Development
+2025-07-11 11:41:29.443 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-11 11:41:31.518 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger - null null
+2025-07-11 11:41:32.170 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger - 301 0 null 687.5949ms
+2025-07-11 11:41:32.180 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-11 11:41:32.865 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 685.5851ms
+2025-07-11 11:41:32.897 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - null null
+2025-07-11 11:41:32.897 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - null null
+2025-07-11 11:41:32.897 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - null null
+2025-07-11 11:41:32.898 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-11 11:41:32.919 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-11 11:41:32.927 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 29.7251ms
+2025-07-11 11:41:33.105 -04:00  INF  Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-07-11 11:41:33.105 -04:00  INF  Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-07-11 11:41:33.107 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - 200 152034 text/css 210.5394ms
+2025-07-11 11:41:33.107 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 210.3626ms
+2025-07-11 11:41:33.117 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 197.6255ms
+2025-07-11 11:41:33.202 -04:00  INF  Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-07-11 11:41:33.202 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 305.2342ms
+2025-07-11 11:41:33.311 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-11 11:41:33.321 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.148ms
+2025-07-11 11:41:36.366 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 11:41:36.372 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 11:41:36.410 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 11:41:38.290 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 11:41:39.576 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 11:41:40.884 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2588.7851ms.
+2025-07-11 11:41:40.889 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 11:41:40.900 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 4483.7048ms
+2025-07-11 11:41:40.901 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 11:41:40.901 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 4535.841ms
+2025-07-11 13:28:41.426 -04:00  INF  iniciando ....
+2025-07-11 13:28:43.455 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-11 13:28:43.457 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-11 13:28:43.557 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-11 13:28:43.557 -04:00  INF  Hosting environment: Development
+2025-07-11 13:28:43.558 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-11 13:28:45.239 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-11 13:28:45.690 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 539.0537ms
+2025-07-11 13:28:45.697 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-11 13:28:45.704 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.7401ms
+2025-07-11 13:28:45.715 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-11 13:28:45.781 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 65.7381ms
+2025-07-11 13:28:45.829 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-11 13:28:45.841 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.9355ms
+2025-07-11 13:28:51.642 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 13:28:51.650 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 13:28:51.682 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 13:28:51.962 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 13:28:52.973 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 13:28:54.152 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2185.4675ms.
+2025-07-11 13:28:54.162 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 13:28:54.172 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 2484.9824ms
+2025-07-11 13:28:54.173 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 13:28:54.174 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 2531.4357ms
+2025-07-11 14:45:06.659 -04:00  INF  iniciando ....
+2025-07-11 14:45:08.004 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-11 14:45:08.005 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-11 14:45:08.069 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-11 14:45:08.070 -04:00  INF  Hosting environment: Development
+2025-07-11 14:45:08.070 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-11 14:45:09.365 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-11 14:45:09.812 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 460.2771ms
+2025-07-11 14:45:09.862 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-11 14:45:09.862 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-11 14:45:09.868 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.3731ms
+2025-07-11 14:45:09.920 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 58.8651ms
+2025-07-11 14:45:09.948 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-11 14:45:09.958 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.3205ms
+2025-07-11 14:45:14.590 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 14:45:14.600 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 14:45:14.635 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 14:45:14.935 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 14:45:15.863 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 14:45:16.927 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1987.2902ms.
+2025-07-11 14:45:16.938 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 14:45:16.948 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 2307.0286ms
+2025-07-11 14:45:16.948 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 14:45:16.949 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 2359.9081ms
+2025-07-11 14:55:02.966 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 14:55:03.007 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 14:55:03.030 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 14:55:03.063 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 14:55:03.758 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 14:55:04.584 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1519.5078ms.
+2025-07-11 14:55:04.586 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 14:55:04.589 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 1557.6829ms
+2025-07-11 14:55:04.589 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 14:55:04.589 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 1628.633ms
+2025-07-11 14:56:54.933 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 284
+2025-07-11 14:56:54.937 -04:00  INF  Executing endpoint '405 HTTP Method Not Supported'
+2025-07-11 14:56:54.939 -04:00  INF  Executed endpoint '405 HTTP Method Not Supported'
+2025-07-11 14:56:54.939 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 405 0 null 5.6933ms
+2025-07-11 14:57:50.479 -04:00  INF  iniciando ....
+2025-07-11 14:57:51.520 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-11 14:57:51.522 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-11 14:57:51.611 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-11 14:57:51.611 -04:00  INF  Hosting environment: Development
+2025-07-11 14:57:51.611 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-11 14:57:52.407 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-11 14:57:52.687 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 288.2191ms
+2025-07-11 14:57:52.722 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-11 14:57:52.727 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-11 14:57:52.728 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.6563ms
+2025-07-11 14:57:52.784 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 57.3255ms
+2025-07-11 14:57:52.808 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-11 14:57:52.818 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.2753ms
+2025-07-11 14:58:00.606 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 284
+2025-07-11 14:58:00.615 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-07-11 14:58:00.654 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 14:58:00.960 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 14:58:01.910 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 14:58:02.849 -04:00  ERR  CreateAccountAsync - Failed to create account in Zoho: <html><head><title>Zoho CRM - Error</title><link rel="SHORTCUT ICON" href="https&#x3a;&#x2f;&#x2f;static.zohocdn.com&#x2f;crm&#x2f;images&#x2f;favicon_cbfca4856ba4bfb37be615b152f95251_.ico" /><link href="https://static.zohocdn.com/crm/CRMClient/css/default_theme_3d0f7e4dc46b3ddc315e17ca5ef2afdd_.css" rel="stylesheet" type="text/css"/><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta http-equiv="Pragma" content="no-cache"><style>
+:root{
+--paragraphColor: #434D5F;
+--linkColor: #338cf0;
+--bg_white: #fff;
+--headingColor: #202123;
+--primaryColor: #fff;
+--primaryShadow: #0061CA;
+--primaryBackground: transparent linear-gradient(0deg, #0279FF 0%, #00A3F3 100%);
+--primaryBackgroundHover: transparent linear-gradient(0deg, #006BE4 0%, #02ACFF 100%);
+--primaryBackgroundActive: #2385EF;
+--primaryShadowActive: none; 
+--primaryBackgroundDisabled: #91CBFF;
+--primaryShadowDisabled: #6AAFEB;
+}
+/******new error page style******/
+.crmErrorPgCont {
+background-color: var(--bg_white);
+text-align: center;
+display: flex;
+align-items: center;
+flex-flow: column;
+justify-content: space-between;
+}
+.crmErrorHeight{
+min-height:100vh;
+}
+.crmErrorPgBody {
+background-color: var(--bg_white);
+padding: 50px 0;
+margin-top: 100px;
+margin-bottom: 100px;
+width: 700px;
+display: flex;
+align-items: center;
+flex-flow: column;
+}
+.crmErrorPgImgContr {
+max-width: 300px;
+height: 170px;
+margin-bottom:40px;
+margin-left:45px;
+}
+.crmErrorPgImg {
+max-width: 100%;
+display: block; 
+}
+.crmErrorInfoSection {
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.crmErrorPgErrText1 {
+color: var(--headingColor);
+font-size: var(--crm-large-font-size);
+font-family: var(--crm-font-bold);
+margin: 0 0 8px 0;
+}
+.crmErrorPgErrText2 {
+color: var(--paragraphColor);
+font-size: var(--crm-base-font-size);
+font-family: var(--crm-font-regular);
+margin: 0 0 40px 0;
+line-height: 22px;
+}
+.crmErrorUrl {
+font-size: var(--crm-base-font-size);
+font-family: var(--crm-font-bold);
+}
+.primarybtn{
+color: var(--primaryColor);
+border-radius: 6px;
+font-family: var(--crm-font-semibold);
+box-sizing: border-box;
+padding: 8px 20px;
+box-shadow: inset 0px -2px 0px var(--primaryShadow);
+background: var(--primaryBackground);
+font-size: var(--crm-base-font-size);
+position: relative;
+border: 0;
+outline: none;
+cursor: pointer;
+text-align: center;
+white-space: nowrap;
+}
+.primarybtn:hover{
+background: var(--primaryBackgroundHover);
+box-shadow: inset 0px -2px 0px var(--primaryShadow);
+border: 0;
+color: var(--primaryColor);
+outline: none;
+}
+.primarybtn:active {
+top: 1px;
+box-shadow: var(--primaryShadowActive);
+background: var(--primaryBackgroundActive);
+position: relative;
+}
+.primarybtn[disabled], .primarybtn.disabled{
+background: var(--primaryBackgroundDisabled);
+box-shadow: inset 0px -2px 0px var(--primaryShadowDisabled);
+border: 0;
+opacity: 1;
+cursor: not-allowed;
+pointer-events: none !important;
+top: 0px !important;
+color: var(--primaryColorDisabled);
+}
+.crmErrorPgfooter {
+margin-bottom: 30px;
+}
+.crmErrorPgfooterTxt {
+font-family: var(--crm-font-regular);
+font-size: var(--crm-base-font-size);
+color: var(--paragraphColor);
+font-style: normal;
+line-height: 22px;
+}
+.crmErrorPgfooterCont {
+height: 30px;
+margin-bottom: 5px;
+}
+.crmLogoImg {
+min-width: 20px;
+max-width: 100px;
+min-height: 20px;
+max-height: 25px;
+}
+/******new error page style End******/
+html{
+font-size:1.4rem;
+/* font-size: calc(.775rem - -.25 * (100vw - 20rem) / 100); */
+font-size: 62.5%;
+font-variant-ligatures: no-contextual;
+}
+</style></head><body leftmargin="0" topmargin="0" class="bodyBg" marginheight="0"
+marginwidth="0">
+<link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.woff2" rel="preload" as="font" type="font/woff" crossorigin><style type="text/css">
+:root{
+--crm-font-regular: Zoho_Puvi_Regular, sans-serif;
+--crm-font-regularlight: Zoho_Puvi_Regular, sans-serif;
+--crm-font-medium: Zoho_Puvi_Regular, sans-serif;
+--crm-font-mediumitalic: Zoho_Puvi_RegularItalic, sans-serif;
+--crm-font-semibold: Zoho_Puvi_Medium, sans-serif;
+--crm-font-semibolditalic: Zoho_Puvi_MediumItalic, sans-serif;
+--crm-font-bold: Zoho_Puvi_SemiBold, sans-serif;
+--crm-font-bolditalic: Zoho_Puvi_SemiBoldItalic, sans-serif;
+--crm-font-black: Zoho_Puvi_Bold, sans-serif;
+--crm-font-blackitalic: Zoho_Puvi_BoldItalic, sans-serif;
+--crm-font-light: Zoho_Puvi_Regular, sans-serif;
+--crm-font-italic: Zoho_Puvi_RegularItalic, sans-serif;
+--crm-font-thin: Zoho_Puvi_Regular, sans-serif;
+--crm-font-thinitalic: Zoho_Puvi_Regular, sans-serif;
+--crm-font-heavy: Zoho_Puvi_Bold, sans-serif;
+--crux-primary-font: Zoho_Puvi_Regular, sans-serif;
+--crux-bold-font: Zoho_Puvi_SemiBold, sans-serif;
+--crux-light-font: Zoho_Puvi_Regular, sans-serif;
+--crux-thin-font: Zoho_Puvi_Regular, sans-serif;
+}
+@font-face {
+font-family:"Zoho_Puvi_Thin";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_ThinItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.otf") format("opentype");
+}
+@font-face {    
+font-family:"Zoho_Puvi_Light";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_LightItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Regular";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_RegularItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Medium";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_MediumItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_SemiBold";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_SemiBoldItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Bold";
+font-weight:normal;
+font-style:normal;
+font-display:block;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_BoldItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Black";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Extrablack";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_BlackItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_ExtraBold";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_ExtraBoldItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.otf") format("opentype");
+}
+.fontbold {
+font-weight: bold;
+}
+.crm-font-regular,.CanvasFontRegular,select, input, form, textarea, pre{
+font-family: var(--crm-font-regular);
+}
+.crm-font-bold, .CanvasFontBold{
+font-family: var(--crm-font-bold);
+font-weight: var(--font-weight-bold);
+}
+.crm-font-xbold,.CanvasFontXbold {
+font-family: var(--crm-font-black);
+}
+.crm-font-regular-italic ,.CanvasFontRegularItalic{
+font-family: var(--crm-font-italic);
+}
+.crm-font-bold-italic,.CanvasFontBoldItalic{
+font-family:var(--crm-font-bolditalic);
+}
+.crm-font-xbold-italic,.CanvasFontXboldItalic {
+font-family: var(--crm-font-blackitalic);
+}
+.crm-font-thin,.CanvasFontThin{
+font-family: var(--crm-font-thin);
+}
+.crm-font-light,.CanvasFontLight{
+font-family: @lightFont;
+}
+.crm-font-medium{
+font-family:var(--crm-font-medium);
+}
+.crm-font-semibold , .CanvasFontSemibold{
+font-family: var(--crm-font-semibold);
+}
+.crm-font-thin-italic , .CanvasFontThinItalic{
+font-family: var(--crm-font-thinitalic);
+}
+.crm-font-light-italic , .CanvasFontLightItalic{
+font-family: var(--crm-font-lightitalic);
+}
+.crm-font-medium-italic{
+font-family: var(--crm-font-mediumitalic);
+}
+.crm-font-semibold-italic , .CanvasFontSemiboldItalic{
+font-family: var(--crm-font-semibolditalic);
+}
+:root{
+--crm-base-font-size: calc((14 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-medium-font-size: calc((15 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-extra-medium-font-size: calc((14 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-small-font-size: calc((13 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-extra-small-font-size: calc((11 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-medium-large-font-size: calc((18 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-large-font-size: calc((20 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm_baseFontSize: 16;
+--crm_baseFontUnit: 16px;
+--crm-medium-small-font-size: 1.2rem;
+}
+[data-size="small"]{
+--crm-base-font-size: 1.3rem;
+--crm-medium-font-size: 1.4rem;
+--crm-extra-medium-font-size: 1.3rem;
+--crm-small-font-size: 1.2rem;
+--crm-extra-small-font-size: 1.1rem;
+--crm-medium-large-font-size: 1.7rem;
+--crm-large-font-size: 1.9rem;
+}
+[data-size="large"]{
+--crm-base-font-size: 1.5rem;
+--crm-medium-font-size: 1.6rem;
+--crm-extra-medium-font-size: 1.5rem;
+--crm-small-font-size: 1.4rem;
+--crm-extra-small-font-size: 1.3rem;
+--crm-medium-large-font-size: 1.9rem;
+--crm-large-font-size: 2.1rem;
+}
+[data-size="largest"]{
+--crm-base-font-size: 1.6rem;
+--crm-medium-font-size: 1.7rem;
+--crm-extra-medium-font-size: 1.6rem;
+--crm-small-font-size: 1.5rem;
+--crm-extra-small-font-size: 1.4rem;
+--crm-medium-large-font-size: 2rem;
+--crm-large-font-size: 2.2rem;
+}
+[data-letterspacing="condensed"]{
+letter-spacing: -.5px;
+}
+[data-letterspacing="normal"]{
+letter-spacing: 0px;
+}
+[data-letterspacing="expanded"]{
+letter-spacing: .05px;	
+}
+[data-letterspacing="widen"]{
+letter-spacing: 1px;	
+}
+</style>
+<div class="crmErrorPgCont crmErrorHeight" data-zcqa="crm_error_page" data-errormessage="Sorry the page you have requested was not found"><div class="crmErrorPgBody"><div class="crmErrorPgImgContr"><!-- <span class="crmErrorPgImg"></span> -->
+<img class="crmErrorPgImg" data-image-mode='true' src='https://static.zohocdn.com/crm/images/crm-iam-errorPage_lightmode_2eb563c9ea6d989a69e2be6276245761_.png'/></div><div class="crmErrorInfoSection"><p class="crmErrorPgErrText1">Invalid URL</p> 
+<p class="crmErrorPgErrText2">Unable to process your request as the URL <span class='crmErrorUrl'>&#x2f;crm&#x2f;v2</span> is invalid.</p> <!-- No I18N -->
+<a class="crmErrorPgHomeLink" href="/crm/ShowHomePage.do">
+<button data-zcqa="home_errorPage" class = "primarybtn" >Go to Home page</button>
+</a></div></div><div class="crmErrorPgfooter"><div class="crmErrorPgfooterCont"><img src="https&#x3a;&#x2f;&#x2f;static.zohocdn.com&#x2f;crm&#x2f;CRMClient&#x2f;images&#x2f;crm_logo_04536e35e8162d631b95cf42593491cd_.svg"  alt="CRM" class="crmLogoImg"></div><span class="crmErrorPgfooterTxt">© 2025 Zoho Corp.All rights reserved.</span></div></div></body></html>Flurl.Http.FlurlHttpException: Call failed with status code 400 (): POST https://www.zohoapis.com/crm/v2
+   at Flurl.Http.FlurlClient.HandleExceptionAsync(FlurlCall call, Exception ex, CancellationToken token)
+   at Flurl.Http.FlurlClient.SendAsync(IFlurlRequest request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at Flurl.Http.FlurlClient.SendAsync(IFlurlRequest request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at Flurl.Http.ResponseExtensions.ReceiveJson[T](Task`1 response)
+   at Raven.Infraestructure.Repository.Implementation.AccountHandler.CreateAccountAsync(ZohoAccount account) in D:\HECTOR\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\AccountHandler.cs:line 96
+
+2025-07-11 14:58:02.939 -04:00  ERR  CreateAccountAsyncSystem.Exception: CreateAccountAsync - Failed to create account in Zoho: <html><head><title>Zoho CRM - Error</title><link rel="SHORTCUT ICON" href="https&#x3a;&#x2f;&#x2f;static.zohocdn.com&#x2f;crm&#x2f;images&#x2f;favicon_cbfca4856ba4bfb37be615b152f95251_.ico" /><link href="https://static.zohocdn.com/crm/CRMClient/css/default_theme_3d0f7e4dc46b3ddc315e17ca5ef2afdd_.css" rel="stylesheet" type="text/css"/><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta http-equiv="Pragma" content="no-cache"><style>
+:root{
+--paragraphColor: #434D5F;
+--linkColor: #338cf0;
+--bg_white: #fff;
+--headingColor: #202123;
+--primaryColor: #fff;
+--primaryShadow: #0061CA;
+--primaryBackground: transparent linear-gradient(0deg, #0279FF 0%, #00A3F3 100%);
+--primaryBackgroundHover: transparent linear-gradient(0deg, #006BE4 0%, #02ACFF 100%);
+--primaryBackgroundActive: #2385EF;
+--primaryShadowActive: none; 
+--primaryBackgroundDisabled: #91CBFF;
+--primaryShadowDisabled: #6AAFEB;
+}
+/******new error page style******/
+.crmErrorPgCont {
+background-color: var(--bg_white);
+text-align: center;
+display: flex;
+align-items: center;
+flex-flow: column;
+justify-content: space-between;
+}
+.crmErrorHeight{
+min-height:100vh;
+}
+.crmErrorPgBody {
+background-color: var(--bg_white);
+padding: 50px 0;
+margin-top: 100px;
+margin-bottom: 100px;
+width: 700px;
+display: flex;
+align-items: center;
+flex-flow: column;
+}
+.crmErrorPgImgContr {
+max-width: 300px;
+height: 170px;
+margin-bottom:40px;
+margin-left:45px;
+}
+.crmErrorPgImg {
+max-width: 100%;
+display: block; 
+}
+.crmErrorInfoSection {
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.crmErrorPgErrText1 {
+color: var(--headingColor);
+font-size: var(--crm-large-font-size);
+font-family: var(--crm-font-bold);
+margin: 0 0 8px 0;
+}
+.crmErrorPgErrText2 {
+color: var(--paragraphColor);
+font-size: var(--crm-base-font-size);
+font-family: var(--crm-font-regular);
+margin: 0 0 40px 0;
+line-height: 22px;
+}
+.crmErrorUrl {
+font-size: var(--crm-base-font-size);
+font-family: var(--crm-font-bold);
+}
+.primarybtn{
+color: var(--primaryColor);
+border-radius: 6px;
+font-family: var(--crm-font-semibold);
+box-sizing: border-box;
+padding: 8px 20px;
+box-shadow: inset 0px -2px 0px var(--primaryShadow);
+background: var(--primaryBackground);
+font-size: var(--crm-base-font-size);
+position: relative;
+border: 0;
+outline: none;
+cursor: pointer;
+text-align: center;
+white-space: nowrap;
+}
+.primarybtn:hover{
+background: var(--primaryBackgroundHover);
+box-shadow: inset 0px -2px 0px var(--primaryShadow);
+border: 0;
+color: var(--primaryColor);
+outline: none;
+}
+.primarybtn:active {
+top: 1px;
+box-shadow: var(--primaryShadowActive);
+background: var(--primaryBackgroundActive);
+position: relative;
+}
+.primarybtn[disabled], .primarybtn.disabled{
+background: var(--primaryBackgroundDisabled);
+box-shadow: inset 0px -2px 0px var(--primaryShadowDisabled);
+border: 0;
+opacity: 1;
+cursor: not-allowed;
+pointer-events: none !important;
+top: 0px !important;
+color: var(--primaryColorDisabled);
+}
+.crmErrorPgfooter {
+margin-bottom: 30px;
+}
+.crmErrorPgfooterTxt {
+font-family: var(--crm-font-regular);
+font-size: var(--crm-base-font-size);
+color: var(--paragraphColor);
+font-style: normal;
+line-height: 22px;
+}
+.crmErrorPgfooterCont {
+height: 30px;
+margin-bottom: 5px;
+}
+.crmLogoImg {
+min-width: 20px;
+max-width: 100px;
+min-height: 20px;
+max-height: 25px;
+}
+/******new error page style End******/
+html{
+font-size:1.4rem;
+/* font-size: calc(.775rem - -.25 * (100vw - 20rem) / 100); */
+font-size: 62.5%;
+font-variant-ligatures: no-contextual;
+}
+</style></head><body leftmargin="0" topmargin="0" class="bodyBg" marginheight="0"
+marginwidth="0">
+<link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.woff2" rel="preload" as="font" type="font/woff" crossorigin><style type="text/css">
+:root{
+--crm-font-regular: Zoho_Puvi_Regular, sans-serif;
+--crm-font-regularlight: Zoho_Puvi_Regular, sans-serif;
+--crm-font-medium: Zoho_Puvi_Regular, sans-serif;
+--crm-font-mediumitalic: Zoho_Puvi_RegularItalic, sans-serif;
+--crm-font-semibold: Zoho_Puvi_Medium, sans-serif;
+--crm-font-semibolditalic: Zoho_Puvi_MediumItalic, sans-serif;
+--crm-font-bold: Zoho_Puvi_SemiBold, sans-serif;
+--crm-font-bolditalic: Zoho_Puvi_SemiBoldItalic, sans-serif;
+--crm-font-black: Zoho_Puvi_Bold, sans-serif;
+--crm-font-blackitalic: Zoho_Puvi_BoldItalic, sans-serif;
+--crm-font-light: Zoho_Puvi_Regular, sans-serif;
+--crm-font-italic: Zoho_Puvi_RegularItalic, sans-serif;
+--crm-font-thin: Zoho_Puvi_Regular, sans-serif;
+--crm-font-thinitalic: Zoho_Puvi_Regular, sans-serif;
+--crm-font-heavy: Zoho_Puvi_Bold, sans-serif;
+--crux-primary-font: Zoho_Puvi_Regular, sans-serif;
+--crux-bold-font: Zoho_Puvi_SemiBold, sans-serif;
+--crux-light-font: Zoho_Puvi_Regular, sans-serif;
+--crux-thin-font: Zoho_Puvi_Regular, sans-serif;
+}
+@font-face {
+font-family:"Zoho_Puvi_Thin";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_ThinItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Thin.otf") format("opentype");
+}
+@font-face {    
+font-family:"Zoho_Puvi_Light";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_LightItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Light.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Regular";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_RegularItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Regular_Italic.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Medium";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_MediumItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Medium.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_SemiBold";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_SemiBoldItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Semibold_Italic.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Bold";
+font-weight:normal;
+font-style:normal;
+font-display:block;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_BoldItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Bold_Italic.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Black";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_Extrablack";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrablack.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_BlackItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Black.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_ExtraBold";
+font-weight:normal;
+font-style:normal;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.otf") format("opentype");
+}
+@font-face {
+font-family:"Zoho_Puvi_ExtraBoldItalic";
+font-weight:normal;
+font-style:italic;
+font-display:swap;
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot");
+src:url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.eot?#iefix") format("embedded-opentype"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.woff2") format("woff2"),
+url("//static.zohocdn.com/zohofonts/zohopuvi/4.0/Zoho_Puvi_Extrabold.otf") format("opentype");
+}
+.fontbold {
+font-weight: bold;
+}
+.crm-font-regular,.CanvasFontRegular,select, input, form, textarea, pre{
+font-family: var(--crm-font-regular);
+}
+.crm-font-bold, .CanvasFontBold{
+font-family: var(--crm-font-bold);
+font-weight: var(--font-weight-bold);
+}
+.crm-font-xbold,.CanvasFontXbold {
+font-family: var(--crm-font-black);
+}
+.crm-font-regular-italic ,.CanvasFontRegularItalic{
+font-family: var(--crm-font-italic);
+}
+.crm-font-bold-italic,.CanvasFontBoldItalic{
+font-family:var(--crm-font-bolditalic);
+}
+.crm-font-xbold-italic,.CanvasFontXboldItalic {
+font-family: var(--crm-font-blackitalic);
+}
+.crm-font-thin,.CanvasFontThin{
+font-family: var(--crm-font-thin);
+}
+.crm-font-light,.CanvasFontLight{
+font-family: @lightFont;
+}
+.crm-font-medium{
+font-family:var(--crm-font-medium);
+}
+.crm-font-semibold , .CanvasFontSemibold{
+font-family: var(--crm-font-semibold);
+}
+.crm-font-thin-italic , .CanvasFontThinItalic{
+font-family: var(--crm-font-thinitalic);
+}
+.crm-font-light-italic , .CanvasFontLightItalic{
+font-family: var(--crm-font-lightitalic);
+}
+.crm-font-medium-italic{
+font-family: var(--crm-font-mediumitalic);
+}
+.crm-font-semibold-italic , .CanvasFontSemiboldItalic{
+font-family: var(--crm-font-semibolditalic);
+}
+:root{
+--crm-base-font-size: calc((14 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-medium-font-size: calc((15 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-extra-medium-font-size: calc((14 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-small-font-size: calc((13 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-extra-small-font-size: calc((11 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-medium-large-font-size: calc((18 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm-large-font-size: calc((20 / var(--crm_baseFontSize)) * var(--crm_baseFontUnit));
+--crm_baseFontSize: 16;
+--crm_baseFontUnit: 16px;
+--crm-medium-small-font-size: 1.2rem;
+}
+[data-size="small"]{
+--crm-base-font-size: 1.3rem;
+--crm-medium-font-size: 1.4rem;
+--crm-extra-medium-font-size: 1.3rem;
+--crm-small-font-size: 1.2rem;
+--crm-extra-small-font-size: 1.1rem;
+--crm-medium-large-font-size: 1.7rem;
+--crm-large-font-size: 1.9rem;
+}
+[data-size="large"]{
+--crm-base-font-size: 1.5rem;
+--crm-medium-font-size: 1.6rem;
+--crm-extra-medium-font-size: 1.5rem;
+--crm-small-font-size: 1.4rem;
+--crm-extra-small-font-size: 1.3rem;
+--crm-medium-large-font-size: 1.9rem;
+--crm-large-font-size: 2.1rem;
+}
+[data-size="largest"]{
+--crm-base-font-size: 1.6rem;
+--crm-medium-font-size: 1.7rem;
+--crm-extra-medium-font-size: 1.6rem;
+--crm-small-font-size: 1.5rem;
+--crm-extra-small-font-size: 1.4rem;
+--crm-medium-large-font-size: 2rem;
+--crm-large-font-size: 2.2rem;
+}
+[data-letterspacing="condensed"]{
+letter-spacing: -.5px;
+}
+[data-letterspacing="normal"]{
+letter-spacing: 0px;
+}
+[data-letterspacing="expanded"]{
+letter-spacing: .05px;	
+}
+[data-letterspacing="widen"]{
+letter-spacing: 1px;	
+}
+</style>
+<div class="crmErrorPgCont crmErrorHeight" data-zcqa="crm_error_page" data-errormessage="Sorry the page you have requested was not found"><div class="crmErrorPgBody"><div class="crmErrorPgImgContr"><!-- <span class="crmErrorPgImg"></span> -->
+<img class="crmErrorPgImg" data-image-mode='true' src='https://static.zohocdn.com/crm/images/crm-iam-errorPage_lightmode_2eb563c9ea6d989a69e2be6276245761_.png'/></div><div class="crmErrorInfoSection"><p class="crmErrorPgErrText1">Invalid URL</p> 
+<p class="crmErrorPgErrText2">Unable to process your request as the URL <span class='crmErrorUrl'>&#x2f;crm&#x2f;v2</span> is invalid.</p> <!-- No I18N -->
+<a class="crmErrorPgHomeLink" href="/crm/ShowHomePage.do">
+<button data-zcqa="home_errorPage" class = "primarybtn" >Go to Home page</button>
+</a></div></div><div class="crmErrorPgfooter"><div class="crmErrorPgfooterCont"><img src="https&#x3a;&#x2f;&#x2f;static.zohocdn.com&#x2f;crm&#x2f;CRMClient&#x2f;images&#x2f;crm_logo_04536e35e8162d631b95cf42593491cd_.svg"  alt="CRM" class="crmLogoImg"></div><span class="crmErrorPgfooterTxt">© 2025 Zoho Corp.All rights reserved.</span></div></div></body></html>
+   at Raven.Infraestructure.Repository.Implementation.AccountHandler.CreateAccountAsync(ZohoAccount account) in D:\HECTOR\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\AccountHandler.cs:line 131
+   at Raven.WebApi.Controllers.AccountController.CreateAccountAsync(ZohoAccount zohoAccount) in D:\HECTOR\sixty\Raven\Raven\Raven.WebApi\Controllers\AccountController.cs:line 55
+
+2025-07-11 14:58:03.129 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 2469.746ms
+2025-07-11 14:58:03.188 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-07-11 14:58:03.358 -04:00  ERR  An unhandled exception has occurred while executing the request.System.Exception: —Bien, Houston, hemos tenido un problema aquí.
+   at Raven.WebApi.Controllers.AccountController.CreateAccountAsync(ZohoAccount zohoAccount) in D:\HECTOR\sixty\Raven\Raven\Raven.WebApi\Controllers\AccountController.cs:line 62
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+
+2025-07-11 14:58:03.363 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 500 null text/plain; charset=utf-8 2757.729ms
+2025-07-11 14:58:27.762 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 284
+2025-07-11 14:58:27.764 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-07-11 14:58:27.765 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 14:58:27.782 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 14:58:34.537 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 15:00:08.323 -04:00  INF  iniciando ....
+2025-07-11 15:00:09.704 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-11 15:00:09.706 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-11 15:00:09.851 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-11 15:00:09.852 -04:00  INF  Hosting environment: Development
+2025-07-11 15:00:09.852 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-11 15:00:10.694 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 284
+2025-07-11 15:00:10.694 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-11 15:00:10.744 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-07-11 15:00:10.788 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 15:00:11.576 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 891.5564ms
+2025-07-11 15:00:11.583 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-11 15:00:11.592 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 10.043ms
+2025-07-11 15:00:11.608 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-11 15:00:11.667 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 59.4841ms
+2025-07-11 15:00:11.693 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-11 15:00:11.704 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.3838ms
+2025-07-11 15:00:11.821 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 15:00:14.938 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 15:00:16.182 -04:00  INF  Account created successfully in Zoho: 6366508000001019002
+2025-07-11 15:00:16.188 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 4361.4779ms.
+2025-07-11 15:00:16.196 -04:00  INF  Executing OkObjectResult, writing value of type 'System.String'.
+2025-07-11 15:00:16.203 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 5409.316ms
+2025-07-11 15:00:16.203 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-07-11 15:00:16.206 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null text/plain; charset=utf-8 5526.0632ms
+2025-07-11 15:01:14.812 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 15:01:14.814 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 15:01:14.819 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 15:01:14.840 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 15:01:15.451 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 15:01:16.660 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1819.4558ms.
+2025-07-11 15:01:16.660 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 15:01:16.691 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 1872.3427ms
+2025-07-11 15:01:16.692 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 15:01:16.692 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 1880.415ms
+2025-07-11 15:17:37.164 -04:00  INF  iniciando ....
+2025-07-11 15:17:38.584 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-11 15:17:38.588 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-11 15:17:38.846 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-11 15:17:38.851 -04:00  INF  Hosting environment: Development
+2025-07-11 15:17:38.851 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-11 15:17:39.826 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-11 15:17:40.252 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 440.2428ms
+2025-07-11 15:17:40.335 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-11 15:17:40.335 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-11 15:17:40.349 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 13.7953ms
+2025-07-11 15:17:40.404 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 68.9608ms
+2025-07-11 15:17:40.428 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-11 15:17:40.439 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.9817ms
+2025-07-11 15:19:46.279 -04:00  INF  Request starting HTTP/2 PATCH https://localhost:7219/api/Account/UpdateAccountAsync - application/json 311
+2025-07-11 15:19:46.290 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi)'
+2025-07-11 15:19:46.329 -04:00  INF  Route matched with {action = "UpdateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 15:19:46.666 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 15:19:47.652 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 15:19:48.718 -04:00  INF  Account updated successfully in Zoho: 6366508000001019002
+2025-07-11 15:19:48.724 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2052.5815ms.
+2025-07-11 15:19:48.733 -04:00  INF  Executing OkObjectResult, writing value of type 'System.String'.
+2025-07-11 15:19:48.740 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi) in 2404.4574ms
+2025-07-11 15:19:48.740 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi)'
+2025-07-11 15:19:48.741 -04:00  INF  Request finished HTTP/2 PATCH https://localhost:7219/api/Account/UpdateAccountAsync - 200 null text/plain; charset=utf-8 2461.8031ms
+2025-07-11 15:19:56.264 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 15:19:56.266 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 15:19:56.271 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 15:19:56.284 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 15:19:56.521 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 15:19:56.844 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 559.7955ms.
+2025-07-11 15:19:56.845 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 15:19:56.848 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 576.7825ms
+2025-07-11 15:19:56.848 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 15:19:56.848 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 584.6557ms
+2025-07-11 15:21:46.218 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-11 15:21:46.247 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 29.4077ms
+2025-07-11 15:21:46.269 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-11 15:21:46.271 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-11 15:21:46.272 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 2.7958ms
+2025-07-11 15:21:46.285 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 16.3364ms
+2025-07-11 15:21:46.305 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-11 15:21:46.309 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - null null
+2025-07-11 15:21:46.310 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 4.8972ms
+2025-07-11 15:21:46.346 -04:00  INF  Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-07-11 15:21:46.346 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - 200 628 image/png 37.7596ms
+2025-07-11 15:48:02.386 -04:00  INF  iniciando ....
+2025-07-11 15:48:04.545 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-11 15:48:04.548 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-11 15:48:04.792 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-11 15:48:04.792 -04:00  INF  Hosting environment: Development
+2025-07-11 15:48:04.792 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-11 15:48:05.680 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-11 15:48:06.303 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 641.7758ms
+2025-07-11 15:48:06.393 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-11 15:48:06.393 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-11 15:48:06.399 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.4094ms
+2025-07-11 15:48:06.452 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 58.956ms
+2025-07-11 15:48:06.479 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-11 15:48:06.492 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.5718ms
+2025-07-11 15:48:22.096 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 15:48:22.107 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 15:48:22.143 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 15:48:22.512 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 15:48:23.583 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 15:48:24.714 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2196.8296ms.
+2025-07-11 15:48:24.724 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 15:48:24.747 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 2598.7882ms
+2025-07-11 15:48:24.747 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 15:48:24.748 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 2651.8903ms
+2025-07-11 15:50:23.332 -04:00  INF  iniciando ....
+2025-07-11 15:50:24.272 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-11 15:50:24.274 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-11 15:50:24.331 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-11 15:50:24.331 -04:00  INF  Hosting environment: Development
+2025-07-11 15:50:24.331 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-11 15:50:25.336 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-11 15:50:25.599 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 269.4126ms
+2025-07-11 15:50:25.603 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-11 15:50:25.606 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 3.0873ms
+2025-07-11 15:50:25.664 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-11 15:50:25.698 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.4278ms
+2025-07-11 15:50:25.734 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-11 15:50:25.746 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.537ms
+2025-07-11 15:50:33.924 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 15:50:33.935 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 15:50:33.970 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 15:50:34.214 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 15:50:35.110 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 15:50:36.158 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1939.0834ms.
+2025-07-11 15:50:36.168 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 15:50:36.192 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 2217.4358ms
+2025-07-11 15:50:36.193 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 15:50:36.193 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 2269.3633ms
+2025-07-11 15:55:49.604 -04:00  INF  iniciando ....
+2025-07-11 15:55:52.220 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-11 15:55:52.225 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-11 15:55:52.367 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-11 15:55:52.367 -04:00  INF  Hosting environment: Development
+2025-07-11 15:55:52.368 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-11 15:55:53.560 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-11 15:55:54.111 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 624.9333ms
+2025-07-11 15:55:54.211 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-11 15:55:54.219 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 8.2887ms
+2025-07-11 15:55:54.221 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-11 15:55:54.270 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 49.5756ms
+2025-07-11 15:55:54.328 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-11 15:55:54.341 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.1589ms
+2025-07-11 15:55:59.741 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 15:55:59.751 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 15:55:59.784 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 15:56:00.016 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 15:56:00.947 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 15:56:01.993 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1970.4629ms.
+2025-07-11 15:56:02.003 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 15:56:02.023 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 2234.9981ms
+2025-07-11 15:56:02.024 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 15:56:02.024 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 2283.3928ms
+2025-07-11 16:00:27.593 -04:00  INF  iniciando ....
+2025-07-11 16:00:29.670 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-11 16:00:29.671 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-11 16:00:29.742 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-11 16:00:29.743 -04:00  INF  Hosting environment: Development
+2025-07-11 16:00:29.743 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-11 16:00:30.765 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-11 16:00:31.076 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 321.2619ms
+2025-07-11 16:00:31.165 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-11 16:00:31.165 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-11 16:00:31.172 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.6733ms
+2025-07-11 16:00:31.213 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 47.9142ms
+2025-07-11 16:00:31.239 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-11 16:00:31.252 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.6961ms
+2025-07-11 16:00:36.841 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 16:00:36.852 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 16:00:36.889 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 16:00:37.161 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 16:00:38.284 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 16:00:39.381 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2214.0701ms.
+2025-07-11 16:00:39.390 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 16:00:39.417 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 2522.7806ms
+2025-07-11 16:00:39.418 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 16:00:39.419 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 2577.8832ms
+2025-07-11 16:27:29.526 -04:00  INF  iniciando ....
+2025-07-11 16:27:31.844 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-11 16:27:31.847 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-11 16:27:32.250 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-11 16:27:32.251 -04:00  INF  Hosting environment: Development
+2025-07-11 16:27:32.251 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-11 16:27:32.875 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-11 16:27:33.460 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 598.776ms
+2025-07-11 16:27:33.527 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-11 16:27:33.527 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-11 16:27:33.533 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.8589ms
+2025-07-11 16:27:33.580 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 53.101ms
+2025-07-11 16:27:33.604 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-11 16:27:33.618 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.3765ms
+2025-07-11 16:27:37.393 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 16:27:37.403 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 16:27:37.437 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 16:27:37.812 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 16:27:38.767 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 16:27:39.848 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2031.0342ms.
+2025-07-11 16:27:39.857 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 16:27:39.887 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 2445.6119ms
+2025-07-11 16:27:39.888 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 16:27:39.889 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 2495.7828ms
+2025-07-11 16:56:39.148 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 16:56:39.182 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 16:56:39.208 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 16:56:39.314 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 16:56:39.949 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 16:56:40.799 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1485.202ms.
+2025-07-11 16:56:40.801 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 16:56:40.805 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 1596.0858ms
+2025-07-11 16:56:40.805 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 16:56:40.806 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 1665.7406ms
+2025-07-11 16:58:01.648 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 16:58:01.655 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 16:58:01.655 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 16:58:01.690 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 16:58:02.674 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 16:58:03.492 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1802.0787ms.
+2025-07-11 16:58:03.492 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 16:58:03.494 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 1838.4774ms
+2025-07-11 16:58:03.494 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 16:58:03.494 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 1845.7284ms
+2025-07-11 16:58:27.899 -04:00  INF  Request starting HTTP/2 PATCH https://localhost:7219/api/Account/UpdateAccountAsync - application/json 318
+2025-07-11 16:58:27.903 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi)'
+2025-07-11 16:58:27.962 -04:00  INF  Route matched with {action = "UpdateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 16:58:28.049 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 16:58:28.268 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 16:58:28.930 -04:00  INF  Account updated successfully in Zoho: 6366508000001019002
+2025-07-11 16:58:28.931 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 881.4456ms.
+2025-07-11 16:58:28.931 -04:00  INF  Executing OkObjectResult, writing value of type 'System.String'.
+2025-07-11 16:58:28.931 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi) in 968.684ms
+2025-07-11 16:58:28.931 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi)'
+2025-07-11 16:58:28.931 -04:00  INF  Request finished HTTP/2 PATCH https://localhost:7219/api/Account/UpdateAccountAsync - 200 null text/plain; charset=utf-8 1032.9039ms
+2025-07-11 16:58:41.736 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 16:58:41.736 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 16:58:41.736 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 16:58:41.750 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 16:58:41.992 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 16:58:42.590 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 839.3295ms.
+2025-07-11 16:58:42.590 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 16:58:42.591 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 854.3234ms
+2025-07-11 16:58:42.591 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 16:58:42.591 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 855.1632ms
+2025-07-11 17:26:46.805 -04:00  INF  iniciando ....
+2025-07-11 17:26:47.781 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-11 17:26:47.783 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-11 17:26:47.857 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-11 17:26:47.857 -04:00  INF  Hosting environment: Development
+2025-07-11 17:26:47.857 -04:00  INF  Content root path: D:\HECTOR\sixty\Raven\Raven\Raven.WebApi
+2025-07-11 17:26:48.854 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-11 17:26:49.336 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 494.884ms
+2025-07-11 17:26:49.384 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-11 17:26:49.384 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-11 17:26:49.390 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.8278ms
+2025-07-11 17:26:49.443 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 59.2982ms
+2025-07-11 17:26:49.470 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-11 17:26:49.487 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.6028ms
+2025-07-11 17:26:59.984 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 17:26:59.995 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 17:27:00.031 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 17:27:00.310 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 17:27:01.323 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 17:27:02.529 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2214.1052ms.
+2025-07-11 17:27:02.539 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 17:27:02.570 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 2533.8367ms
+2025-07-11 17:27:02.571 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 17:27:02.572 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 2587.585ms
+2025-07-11 17:27:46.286 -04:00  INF  Request starting HTTP/2 PATCH https://localhost:7219/api/Account/UpdateAccountAsync - application/json 362
+2025-07-11 17:27:46.288 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi)'
+2025-07-11 17:27:46.299 -04:00  INF  Route matched with {action = "UpdateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 17:27:46.379 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 17:27:46.937 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 17:27:47.809 -04:00  INF  Account updated successfully in Zoho: 6366508000001019002
+2025-07-11 17:27:47.810 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1430.7427ms.
+2025-07-11 17:27:47.810 -04:00  INF  Executing OkObjectResult, writing value of type 'System.String'.
+2025-07-11 17:27:47.810 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi) in 1510.6408ms
+2025-07-11 17:27:47.810 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi)'
+2025-07-11 17:27:47.810 -04:00  INF  Request finished HTTP/2 PATCH https://localhost:7219/api/Account/UpdateAccountAsync - 200 null text/plain; charset=utf-8 1523.9494ms
+2025-07-11 17:27:53.787 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-11 17:27:53.789 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 17:27:53.789 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-11 17:27:53.800 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-11 17:27:54.024 -04:00  INF  Successfully obtained Zoho access token
+2025-07-11 17:27:54.444 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 643.2592ms.
+2025-07-11 17:27:54.444 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-11 17:27:54.445 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 656.4194ms
+2025-07-11 17:27:54.446 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-11 17:27:54.446 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 658.2974ms

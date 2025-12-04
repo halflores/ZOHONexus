@@ -1,0 +1,174 @@
+2025-07-31 13:29:42.688 -04:00  INF  iniciando ....
+2025-07-31 13:29:42.812 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-07-31 13:29:43.091 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-31 13:29:43.305 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-07-31 13:29:43.411 -04:00  INF  User profile not available. Using 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\ASP.NET\4.0.30319.0\AutoGenKeys\S-1-5-82-967968146-3531665148-4172002995-185253006-177911690\DataProtection' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-31 13:29:43.453 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-31 13:29:43.453 -04:00  INF  Hosting environment: Production
+2025-07-31 13:29:43.453 -04:00  INF  Content root path: C:\inetpub\wwwroot\ACEHARDWARE\RAVEN_API
+2025-07-31 13:29:43.472 -04:00  INF  Request starting HTTP/2 GET https://ace.maestro.com.bo/ - null null
+2025-07-31 13:29:43.501 -04:00  INF  Request finished HTTP/2 GET https://ace.maestro.com.bo/ - 404 null null 31.3794ms
+2025-07-31 13:29:43.504 -04:00  INF  Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://ace.maestro.com.bo/, Response status code: 404
+2025-07-31 13:29:43.585 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-07-31 13:29:48.224 -04:00  INF  Request starting HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - null null
+2025-07-31 13:29:48.225 -04:00  INF  Request finished HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - 404 null null 1.0438ms
+2025-07-31 13:29:48.225 -04:00  INF  Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://ace.maestro.com.bo/swagger/index.html, Response status code: 404
+2025-07-31 13:29:51.251 -04:00  INF  Request starting HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - null null
+2025-07-31 13:29:51.252 -04:00  INF  Request finished HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - 404 null null 1.2457ms
+2025-07-31 13:29:51.252 -04:00  INF  Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://ace.maestro.com.bo/swagger/index.html, Response status code: 404
+2025-07-31 13:31:37.192 -04:00  INF  Request starting HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - null null
+2025-07-31 13:31:37.192 -04:00  INF  Request finished HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - 404 null null 0.5636ms
+2025-07-31 13:31:37.192 -04:00  INF  Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://ace.maestro.com.bo/swagger/index.html, Response status code: 404
+2025-07-31 13:33:46.906 -04:00  INF  Request starting HTTP/2 GET https://ace.maestro.com.bo/ - null null
+2025-07-31 13:33:46.907 -04:00  INF  Request finished HTTP/2 GET https://ace.maestro.com.bo/ - 404 null null 0.4414ms
+2025-07-31 13:33:46.907 -04:00  INF  Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://ace.maestro.com.bo/, Response status code: 404
+2025-07-31 13:33:49.842 -04:00  INF  Request starting HTTP/2 GET https://ace.maestro.com.bo/ - null null
+2025-07-31 13:33:49.843 -04:00  INF  Request finished HTTP/2 GET https://ace.maestro.com.bo/ - 404 null null 0.5798ms
+2025-07-31 13:33:49.843 -04:00  INF  Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://ace.maestro.com.bo/, Response status code: 404
+2025-07-31 13:33:55.129 -04:00  INF  Request starting HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - null null
+2025-07-31 13:33:55.129 -04:00  INF  Request finished HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - 404 null null 0.4751ms
+2025-07-31 13:33:55.129 -04:00  INF  Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://ace.maestro.com.bo/swagger/index.html, Response status code: 404
+2025-07-31 13:34:36.152 -04:00  INF  Application is shutting down...
+2025-07-31 13:34:36.208 -04:00  INF  Bus stopped: "rabbitmq://localhost/"
+2025-07-31 13:36:01.857 -04:00  INF  iniciando ....
+2025-07-31 13:36:01.974 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-07-31 13:36:02.268 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-31 13:36:02.485 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-07-31 13:36:02.587 -04:00  INF  User profile not available. Using 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\ASP.NET\4.0.30319.0\AutoGenKeys\S-1-5-82-967968146-3531665148-4172002995-185253006-177911690\DataProtection' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-31 13:36:02.629 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-31 13:36:02.629 -04:00  INF  Hosting environment: Production
+2025-07-31 13:36:02.629 -04:00  INF  Content root path: C:\inetpub\wwwroot\ACEHARDWARE\RAVEN_API
+2025-07-31 13:36:02.649 -04:00  INF  Request starting HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - null null
+2025-07-31 13:36:02.681 -04:00  INF  Request finished HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - 404 null null 35.533ms
+2025-07-31 13:36:02.685 -04:00  INF  Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://ace.maestro.com.bo/swagger/index.html, Response status code: 404
+2025-07-31 13:36:02.743 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-07-31 13:41:02.807 -04:00  INF  Usage Telemetry: {"id":"dc810000-8314-290d-84d3-08ddd058b84f","created":"2025-07-31T13:36:02.4397851-04:00","host":{"framework_version":"8.0.13","mass_transit_version":"8.5.1.0","operating_system_version":"Microsoft Windows NT 10.0.17763.0","time_zone_info":"(UTC-04:00) Georgetown, La Paz, Manaos, San Juan","commit_hash":"6a2f4c07dfe21c14ed78299d6d4b4f4cf57bb86c"},"bus":[{"created":"2025-07-31T13:36:02.4421228-04:00","configured":"2025-07-31T13:36:02.5636604-04:00","started":"2025-07-31T13:36:02.7422377-04:00","name":"IBus","endpoints":[{"name":"BusinessPartnerEvent","type":"RabbitMQ","prefetch_count":1,"concurrent_message_limit":1,"consumer_count":1,"message_count":1},{"name":"_bus_","type":"RabbitMQ","prefetch_count":16}]}]}
+2025-07-31 13:57:01.241 -04:00  INF  Application is shutting down...
+2025-07-31 13:57:01.310 -04:00  INF  Bus stopped: "rabbitmq://localhost/"
+2025-07-31 14:23:02.202 -04:00  INF  iniciando ....
+2025-07-31 14:23:02.341 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-07-31 14:23:02.623 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-31 14:23:02.832 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-07-31 14:23:02.942 -04:00  INF  User profile not available. Using 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\ASP.NET\4.0.30319.0\AutoGenKeys\S-1-5-82-967968146-3531665148-4172002995-185253006-177911690\DataProtection' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-31 14:23:02.983 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-31 14:23:02.983 -04:00  INF  Hosting environment: Production
+2025-07-31 14:23:02.983 -04:00  INF  Content root path: C:\inetpub\wwwroot\ACEHARDWARE\RAVEN_API
+2025-07-31 14:23:03.000 -04:00  INF  Request starting HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - null null
+2025-07-31 14:23:03.031 -04:00  INF  Request finished HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - 404 null null 34.4805ms
+2025-07-31 14:23:03.035 -04:00  INF  Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://ace.maestro.com.bo/swagger/index.html, Response status code: 404
+2025-07-31 14:23:03.101 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-07-31 14:26:53.770 -04:00  INF  Request starting HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - null null
+2025-07-31 14:26:53.771 -04:00  INF  Request finished HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - 404 null null 1.5398ms
+2025-07-31 14:26:53.771 -04:00  INF  Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://ace.maestro.com.bo/swagger/index.html, Response status code: 404
+2025-07-31 14:27:57.927 -04:00  INF  Request starting HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - null null
+2025-07-31 14:27:57.928 -04:00  INF  Request finished HTTP/2 GET https://ace.maestro.com.bo/swagger/index.html - 404 null null 1.4109ms
+2025-07-31 14:27:57.928 -04:00  INF  Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://ace.maestro.com.bo/swagger/index.html, Response status code: 404
+2025-07-31 14:28:03.150 -04:00  INF  Usage Telemetry: {"id":"d03d0000-8314-290d-0ef9-08ddd05f495e","created":"2025-07-31T14:23:02.7850918-04:00","host":{"framework_version":"8.0.13","mass_transit_version":"8.5.1.0","operating_system_version":"Microsoft Windows NT 10.0.17763.0","time_zone_info":"(UTC-04:00) Georgetown, La Paz, Manaos, San Juan","commit_hash":"6a2f4c07dfe21c14ed78299d6d4b4f4cf57bb86c"},"bus":[{"created":"2025-07-31T14:23:02.7871187-04:00","configured":"2025-07-31T14:23:02.9157406-04:00","started":"2025-07-31T14:23:03.1006432-04:00","name":"IBus","endpoints":[{"name":"BusinessPartnerEvent","type":"RabbitMQ","prefetch_count":1,"concurrent_message_limit":1,"consumer_count":1,"message_count":1},{"name":"_bus_","type":"RabbitMQ","prefetch_count":16}]}]}
+2025-07-31 14:31:44.316 -04:00  INF  Request starting HTTP/2 GET https://ace.maestro.com.bo/ - null null
+2025-07-31 14:31:44.316 -04:00  INF  Request finished HTTP/2 GET https://ace.maestro.com.bo/ - 404 null null 0.4423ms
+2025-07-31 14:31:44.316 -04:00  INF  Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://ace.maestro.com.bo/, Response status code: 404
+2025-07-31 14:34:32.977 -04:00  INF  Application is shutting down...
+2025-07-31 14:34:33.028 -04:00  INF  Bus stopped: "rabbitmq://localhost/"
+2025-07-31 15:39:55.570 -04:00  INF  iniciando ....
+2025-07-31 15:39:56.066 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-07-31 15:39:56.703 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-31 15:39:56.984 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-07-31 15:39:57.110 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-31 15:39:57.455 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-31 15:39:57.456 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-31 15:39:57.457 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-07-31 15:39:57.530 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-31 15:39:57.530 -04:00  INF  Hosting environment: Development
+2025-07-31 15:39:57.530 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-31 15:39:57.681 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-31 15:39:57.963 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-31 15:39:57.963 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-31 15:39:57.966 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 294.5627ms
+2025-07-31 15:39:57.970 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.7586ms
+2025-07-31 15:39:58.028 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 64.2274ms
+2025-07-31 15:39:58.062 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-31 15:39:58.075 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.9283ms
+2025-07-31 15:40:03.101 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountOnSAP - null 0
+2025-07-31 15:40:03.116 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountOnSAP (Raven.WebApi)'
+2025-07-31 15:40:03.146 -04:00  INF  Route matched with {action = "CreateAccountOnSAP", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountOnSAP() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-31 15:40:03.156 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountOnSAP (Raven.WebApi) in 6.4482ms
+2025-07-31 15:40:03.157 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountOnSAP (Raven.WebApi)'
+2025-07-31 15:40:03.160 -04:00  ERR  An unhandled exception has occurred while executing the request.System.InvalidOperationException: Unable to resolve service for type 'Raven.Transit.Publishers.Interface.IAccountEventPublisher' while attempting to activate 'Raven.WebApi.Controllers.AccountController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method9(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+
+2025-07-31 15:40:03.178 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountOnSAP - 500 null text/plain; charset=utf-8 77.4669ms
+2025-07-31 15:42:03.910 -04:00  INF  iniciando ....
+2025-07-31 15:42:04.502 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-07-31 15:42:05.231 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-31 15:42:05.594 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-07-31 15:42:05.745 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-31 15:42:06.124 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-31 15:42:06.125 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-31 15:42:06.127 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-07-31 15:42:06.204 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-31 15:42:06.204 -04:00  INF  Hosting environment: Development
+2025-07-31 15:42:06.204 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-31 15:42:06.556 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-31 15:42:06.879 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 332.2574ms
+2025-07-31 15:42:06.879 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-31 15:42:06.879 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-31 15:42:06.886 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 8.6046ms
+2025-07-31 15:42:06.942 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 64.2474ms
+2025-07-31 15:42:06.981 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-31 15:42:06.998 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.6009ms
+2025-07-31 15:42:16.145 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountOnSAP - null 0
+2025-07-31 15:42:16.158 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountOnSAP (Raven.WebApi)'
+2025-07-31 15:42:16.191 -04:00  INF  Route matched with {action = "CreateAccountOnSAP", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountOnSAP() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-31 15:42:16.305 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountOnSAP (Raven.WebApi) - Validation state: "Valid"
+2025-07-31 15:42:21.262 -04:00  INF  === ZOHO WEBHOOK RECEIVED ===
+2025-07-31 15:42:21.262 -04:00  INF  Content-Type: null
+2025-07-31 15:42:21.263 -04:00  INF  Final Module: null
+2025-07-31 15:42:21.263 -04:00  INF  Final Operation: null
+2025-07-31 15:42:21.376 -04:00  INF  Final Payload: {}
+2025-07-31 15:42:21.380 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountOnSAP (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 5070.907ms.
+2025-07-31 15:42:21.387 -04:00  INF  Executing OkObjectResult, writing value of type '<>f__AnonymousType0`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-31 15:42:21.410 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountOnSAP (Raven.WebApi) in 5213.6957ms
+2025-07-31 15:42:21.410 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountOnSAP (Raven.WebApi)'
+2025-07-31 15:42:21.410 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountOnSAP - 200 null application/json; charset=utf-8 5266.0919ms
+2025-07-31 18:02:30.284 -04:00  INF  iniciando ....
+2025-07-31 18:02:30.719 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-07-31 18:02:31.298 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-31 18:02:31.580 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-07-31 18:02:31.584 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-07-31 18:03:08.669 -04:00  INF  iniciando ....
+2025-07-31 18:03:09.107 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-07-31 18:03:09.679 -04:00  INF  configuraciones iniciales asignadas...
+2025-07-31 18:03:09.920 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-07-31 18:03:10.042 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-31 18:03:10.337 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-31 18:03:10.338 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-31 18:03:10.341 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-07-31 18:03:10.401 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-31 18:03:10.401 -04:00  INF  Hosting environment: Development
+2025-07-31 18:03:10.401 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-31 18:03:10.750 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-31 18:03:11.039 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 295.9951ms
+2025-07-31 18:03:11.045 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-31 18:03:11.045 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-31 18:03:11.066 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 7.9165ms
+2025-07-31 18:03:11.095 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 50.0535ms
+2025-07-31 18:03:11.130 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-31 18:03:11.146 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.8161ms

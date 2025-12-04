@@ -1,0 +1,215 @@
+2025-08-02 12:16:23.301 -04:00  INF  iniciando ....
+2025-08-02 12:16:24.156 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-02 12:16:24.842 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-02 12:16:25.151 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-02 12:16:25.303 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-02 12:16:25.641 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-02 12:16:25.665 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-02 12:16:25.665 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-02 12:16:25.742 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-02 12:16:25.742 -04:00  INF  Hosting environment: Development
+2025-08-02 12:16:25.742 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-02 12:16:26.286 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-02 12:16:26.582 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 304.2111ms
+2025-08-02 12:16:26.589 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-02 12:16:26.589 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-02 12:16:26.595 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.0296ms
+2025-08-02 12:16:26.643 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 55.0429ms
+2025-08-02 12:16:26.697 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-02 12:16:26.713 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.8559ms
+2025-08-02 12:16:46.037 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-02 12:16:46.105 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 68.5835ms
+2025-08-02 12:16:46.117 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - null null
+2025-08-02 12:16:46.120 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - null null
+2025-08-02 12:16:46.120 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - null null
+2025-08-02 12:16:46.121 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-02 12:16:46.121 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-02 12:16:46.122 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 2.0194ms
+2025-08-02 12:16:46.179 -04:00  INF  Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-08-02 12:16:46.179 -04:00  INF  Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-08-02 12:16:46.179 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 59.3026ms
+2025-08-02 12:16:46.180 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - 200 152034 text/css 62.3666ms
+2025-08-02 12:16:46.186 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 66.0075ms
+2025-08-02 12:16:46.195 -04:00  INF  Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-08-02 12:16:46.196 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 75.6583ms
+2025-08-02 12:16:46.273 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-02 12:16:46.274 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - null null
+2025-08-02 12:16:46.274 -04:00  INF  Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-08-02 12:16:46.275 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - 200 628 image/png 1.4292ms
+2025-08-02 12:16:46.287 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.6047ms
+2025-08-02 12:16:51.228 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-02 12:16:51.292 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 65.3097ms
+2025-08-02 12:16:51.304 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - null null
+2025-08-02 12:16:51.304 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - null null
+2025-08-02 12:16:51.304 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-02 12:16:51.305 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-02 12:16:51.305 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - null null
+2025-08-02 12:16:51.309 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.0058ms
+2025-08-02 12:16:51.323 -04:00  INF  Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-08-02 12:16:51.323 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - 200 152034 text/css 19.1216ms
+2025-08-02 12:16:51.327 -04:00  INF  Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-08-02 12:16:51.328 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 23.9567ms
+2025-08-02 12:16:51.350 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 45.3503ms
+2025-08-02 12:16:51.354 -04:00  INF  Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-08-02 12:16:51.354 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 50.3348ms
+2025-08-02 12:16:51.433 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - null null
+2025-08-02 12:16:51.433 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-02 12:16:51.434 -04:00  INF  Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-08-02 12:16:51.434 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - 200 628 image/png 1.2859ms
+2025-08-02 12:16:51.441 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.5229ms
+2025-08-02 12:16:52.115 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-02 12:16:52.173 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 57.9442ms
+2025-08-02 12:16:52.185 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-02 12:16:52.185 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-02 12:16:52.188 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 2.3804ms
+2025-08-02 12:16:52.211 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 26.6123ms
+2025-08-02 12:16:52.255 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-02 12:16:52.261 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.6566ms
+2025-08-02 12:16:52.706 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-02 12:16:52.751 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 45.2448ms
+2025-08-02 12:16:52.763 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - null null
+2025-08-02 12:16:52.765 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - null null
+2025-08-02 12:16:52.766 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - null null
+2025-08-02 12:16:52.766 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-02 12:16:52.767 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-02 12:16:52.768 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 2.2211ms
+2025-08-02 12:16:52.769 -04:00  INF  Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-08-02 12:16:52.769 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - 200 152034 text/css 6.8882ms
+2025-08-02 12:16:52.796 -04:00  INF  Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-08-02 12:16:52.798 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 32.3579ms
+2025-08-02 12:16:52.815 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 49.1215ms
+2025-08-02 12:16:52.818 -04:00  INF  Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-08-02 12:16:52.819 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 53.2953ms
+2025-08-02 12:16:52.895 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-02 12:16:52.899 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - null null
+2025-08-02 12:16:52.901 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 5.8301ms
+2025-08-02 12:16:52.901 -04:00  INF  Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-08-02 12:16:52.901 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - 200 628 image/png 2.4021ms
+2025-08-02 12:16:53.266 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-02 12:16:53.306 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 40.6733ms
+2025-08-02 12:16:53.321 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - null null
+2025-08-02 12:16:53.321 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - null null
+2025-08-02 12:16:53.321 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - null null
+2025-08-02 12:16:53.321 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-02 12:16:53.321 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-02 12:16:53.327 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.5265ms
+2025-08-02 12:16:53.335 -04:00  INF  Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-08-02 12:16:53.336 -04:00  INF  Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-08-02 12:16:53.336 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - 200 152034 text/css 15.5614ms
+2025-08-02 12:16:53.336 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 15.7288ms
+2025-08-02 12:16:53.353 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 32.3571ms
+2025-08-02 12:16:53.358 -04:00  INF  Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-08-02 12:16:53.358 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 38.3146ms
+2025-08-02 12:16:53.417 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-02 12:16:53.417 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - null null
+2025-08-02 12:16:53.417 -04:00  INF  Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-08-02 12:16:53.417 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - 200 628 image/png 1.0214ms
+2025-08-02 12:16:53.422 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 5.5359ms
+2025-08-02 13:25:47.084 -04:00  INF  iniciando ....
+2025-08-02 13:25:47.739 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-02 13:25:48.319 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-02 13:25:48.572 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-02 13:25:48.701 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-02 13:25:49.001 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-02 13:25:49.001 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-02 13:25:49.026 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-02 13:25:49.071 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-02 13:25:49.071 -04:00  INF  Hosting environment: Development
+2025-08-02 13:25:49.071 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-02 13:25:49.389 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-02 13:25:49.678 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 294.7812ms
+2025-08-02 13:25:49.680 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-02 13:25:49.682 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-02 13:25:49.687 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.8894ms
+2025-08-02 13:25:49.737 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 55.0092ms
+2025-08-02 13:25:49.862 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-02 13:25:49.873 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.0397ms
+2025-08-02 13:28:34.197 -04:00  INF  iniciando ....
+2025-08-02 13:28:34.739 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-02 13:28:35.351 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-02 13:28:35.624 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-02 13:28:35.751 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-02 13:28:36.079 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-02 13:28:36.080 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-02 13:28:36.105 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-02 13:28:36.147 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-02 13:28:36.147 -04:00  INF  Hosting environment: Development
+2025-08-02 13:28:36.147 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-02 13:28:36.469 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-02 13:28:36.727 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 263.3419ms
+2025-08-02 13:28:36.727 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-02 13:28:36.727 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-02 13:28:36.732 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 4.5894ms
+2025-08-02 13:28:36.761 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.1821ms
+2025-08-02 13:28:36.810 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-02 13:28:36.824 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.1384ms
+2025-08-02 13:28:54.793 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAccountAsync(6366508000001224091) - null null
+2025-08-02 13:28:54.802 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAccountAsync (Raven.WebApi)'
+2025-08-02 13:28:54.830 -04:00  INF  Route matched with {action = "GetAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAccountAsync(System.String) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-02 13:28:54.939 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-02 13:28:54.940 -04:00  INF  Received Zoho accountId: 6366508000001224091
+2025-08-02 13:28:56.005 -04:00  INF  Successfully obtained Zoho access token
+2025-08-02 13:28:57.018 -04:00  INF  GetAccountAsync - Successfully retrieved account: {"id":null,"Account_Type":null,"SIC_Code":null,"Last_Activity_Time":null,"Industry":null,"Account_Site":null,"State":null,"Account_Name":null,"Phone":null,"Website":null,"Billing_Street":null,"Billing_City":null,"Billing_State":null,"Billing_Code":null,"Billing_Country":null,"Shipping_Street":null,"Shipping_City":null,"Shipping_State":null,"Shipping_Code":null,"Shipping_Country":null,"Description":null,"Owner":null,"Approval":null,"SAP_Business_Partner_Code":null}
+2025-08-02 13:28:57.022 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2080.172ms.
+2025-08-02 13:28:57.029 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-02 13:28:57.039 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAccountAsync (Raven.WebApi) in 2204.7564ms
+2025-08-02 13:28:57.040 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAccountAsync (Raven.WebApi)'
+2025-08-02 13:28:57.040 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAccountAsync(6366508000001224091) - 200 null application/json; charset=utf-8 2247.1671ms
+2025-08-02 13:29:24.910 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAccountAsync(6366508000001224091) - null null
+2025-08-02 13:29:24.929 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAccountAsync (Raven.WebApi)'
+2025-08-02 13:29:24.930 -04:00  INF  Route matched with {action = "GetAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAccountAsync(System.String) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-02 13:29:24.955 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-02 13:29:24.955 -04:00  INF  Received Zoho accountId: 6366508000001224091
+2025-08-02 13:29:47.722 -04:00  INF  Successfully obtained Zoho access token
+2025-08-02 13:30:35.642 -04:00  INF  iniciando ....
+2025-08-02 13:30:36.279 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-02 13:30:36.885 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-02 13:30:37.142 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-02 13:30:37.268 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-02 13:30:37.573 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-02 13:30:37.573 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-02 13:30:37.587 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-02 13:30:37.643 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-02 13:30:37.643 -04:00  INF  Hosting environment: Development
+2025-08-02 13:30:37.643 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-02 13:30:38.245 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-02 13:30:38.556 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 320.9727ms
+2025-08-02 13:30:38.560 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-02 13:30:38.560 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-02 13:30:38.566 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.9211ms
+2025-08-02 13:30:38.625 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 64.6012ms
+2025-08-02 13:30:38.688 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-02 13:30:38.703 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.1046ms
+2025-08-02 13:30:55.707 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAccountAsync(6366508000001224091) - null null
+2025-08-02 13:30:55.718 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAccountAsync (Raven.WebApi)'
+2025-08-02 13:30:55.752 -04:00  INF  Route matched with {action = "GetAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAccountAsync(System.String) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-02 13:30:55.860 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-02 13:30:55.862 -04:00  INF  Received Zoho accountId: 6366508000001224091
+2025-08-02 13:31:06.176 -04:00  INF  Successfully obtained Zoho access token
+2025-08-02 13:38:55.424 -04:00  INF  iniciando ....
+2025-08-02 13:38:56.021 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-02 13:38:56.617 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-02 13:38:56.862 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-02 13:38:56.982 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-02 13:38:57.277 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-02 13:38:57.277 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-02 13:38:57.283 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-02 13:38:57.342 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-02 13:38:57.342 -04:00  INF  Hosting environment: Development
+2025-08-02 13:38:57.342 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-02 13:38:57.648 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-02 13:38:57.906 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 265.3414ms
+2025-08-02 13:38:57.960 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-02 13:38:57.960 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-02 13:38:57.966 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.4025ms
+2025-08-02 13:38:58.004 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.3695ms
+2025-08-02 13:38:58.058 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-02 13:38:58.070 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.3081ms
+2025-08-02 13:39:12.146 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAccountAsync(6366508000001224091) - null null
+2025-08-02 13:39:12.158 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAccountAsync (Raven.WebApi)'
+2025-08-02 13:39:12.193 -04:00  INF  Route matched with {action = "GetAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAccountAsync(System.String) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-02 13:39:12.311 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-02 13:39:12.312 -04:00  INF  Received Zoho accountId: 6366508000001224091
+2025-08-02 13:39:19.175 -04:00  INF  Successfully obtained Zoho access token
+2025-08-02 13:39:35.293 -04:00  INF  GetAccountAsyncRaw Response: {"data":[{"Owner":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$currency_symbol":"$","$field_states":null,"Account_Type":"Investor","SIC_Code":null,"Last_Activity_Time":null,"Industry":"ManagementISV","Account_Site":null,"$state":"save","$process_flow":false,"Billing_Country":null,"$locked_for_me":false,"id":"6366508000001224091","$approved":true,"$approval":{"delegate":false,"takeover":false,"approve":false,"reject":false,"resubmit":false},"Billing_Street":null,"Created_Time":"2025-08-02T13:22:39-04:00","$editable":true,"Billing_Code":null,"SAP_Business_Partner_Code":null,"Shipping_City":null,"Shipping_Country":null,"Shipping_Code":null,"Billing_City":null,"Created_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$zia_owner_assignment":"owner_recommendation_unavailable","Annual_Revenue":null,"$is_duplicate":false,"Shipping_Street":null,"Ownership":null,"Description":null,"Rating":null,"Shipping_State":null,"$review_process":{"approve":false,"reject":false,"resubmit":false},"Website":null,"Employees":null,"$layout_id":{"display_label":"Standard","name":"Standard","id":"6366508000000091029"},"Record_Image":null,"Modified_By":{"name":"HECTOR FLORES","id":"6366508000000475001","email":"hal.flores@gmail.com"},"$review":null,"Phone":null,"Account_Name":"INNOVA TECH SMARTHING S.R.L.","Account_Number":"0","Ticker_Symbol":null,"Modified_Time":"2025-08-02T13:22:39-04:00","$orchestration":false,"Parent_Account":null,"$in_merge":false,"Locked__s":false,"Billing_State":null,"Tag":[],"Fax":null,"$approval_state":"approved"}]}
+2025-08-02 13:40:02.270 -04:00  INF  Successfully retrieved account: 6366508000001224091

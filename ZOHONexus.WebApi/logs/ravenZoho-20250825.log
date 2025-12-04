@@ -1,0 +1,19 @@
+2025-08-25 07:37:44.625 -04:00  INF  iniciando ....
+2025-08-25 07:37:45.291 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-25 07:37:46.042 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-25 07:37:46.301 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-25 07:37:46.446 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-25 07:37:46.810 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-25 07:37:46.838 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-25 07:37:46.839 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-25 07:37:46.916 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-25 07:37:46.916 -04:00  INF  Hosting environment: Development
+2025-08-25 07:37:46.916 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-25 07:37:47.812 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-25 07:37:48.121 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 317.8171ms
+2025-08-25 07:37:48.127 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-25 07:37:48.127 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-25 07:37:48.132 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 4.8938ms
+2025-08-25 07:37:48.177 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 50.2675ms
+2025-08-25 07:37:48.220 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-25 07:37:48.237 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.4628ms

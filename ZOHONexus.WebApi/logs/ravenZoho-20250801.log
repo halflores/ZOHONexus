@@ -1,0 +1,613 @@
+2025-08-01 07:39:31.645 -04:00  INF  iniciando ....
+2025-08-01 07:39:32.207 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 07:39:32.777 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 07:39:33.021 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 07:39:33.135 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 07:39:33.441 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 07:39:33.450 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 07:39:33.450 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 07:39:33.510 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 07:39:33.510 -04:00  INF  Hosting environment: Development
+2025-08-01 07:39:33.511 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 07:39:33.934 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 07:39:34.177 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 07:39:34.178 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 07:39:34.183 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 247.5459ms
+2025-08-01 07:39:34.183 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 11.6624ms
+2025-08-01 07:39:34.227 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 52.2536ms
+2025-08-01 07:39:34.256 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 07:39:34.268 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.1147ms
+2025-08-01 08:21:32.570 -04:00  INF  iniciando ....
+2025-08-01 08:21:33.118 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 08:21:33.647 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 08:21:33.874 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 08:21:33.984 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 08:21:34.272 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 08:21:34.275 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 08:21:34.276 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 08:21:34.345 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 08:21:34.345 -04:00  INF  Hosting environment: Development
+2025-08-01 08:21:34.345 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 08:21:34.788 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 08:21:35.026 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 244.9555ms
+2025-08-01 08:21:35.034 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 08:21:35.035 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 08:21:35.038 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 4.1293ms
+2025-08-01 08:21:35.083 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 48.1852ms
+2025-08-01 08:21:35.114 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 08:21:35.128 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.018ms
+2025-08-01 08:22:16.668 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 46
+2025-08-01 08:22:16.688 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 08:22:16.714 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 08:22:16.832 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 08:22:16.833 -04:00  INF  Account created successfully: Prueba
+2025-08-01 08:22:32.061 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 08:22:32.723 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 08:22:35.044 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 08:22:43.482 -04:00 2a92f657-4f8f-444c-b020-77d06d848e4c INF  ✅ Account event published successfully. CorrelationId: "2a92f657-4f8f-444c-b020-77d06d848e4c" 011
+2025-08-01 08:22:48.406 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 31570.1725ms.
+2025-08-01 08:22:48.412 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-01 08:22:48.420 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 31703.3286ms
+2025-08-01 08:22:48.422 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 08:22:48.422 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null application/json; charset=utf-8 31754.2859ms
+2025-08-01 08:27:12.471 -04:00  INF  iniciando ....
+2025-08-01 08:27:12.901 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 08:27:13.448 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 08:27:13.682 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 08:27:13.800 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 08:27:14.073 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 08:27:14.074 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 08:27:14.084 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 08:27:14.133 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 08:27:14.133 -04:00  INF  Hosting environment: Development
+2025-08-01 08:27:14.133 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 08:27:14.379 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 08:27:14.624 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 251.7763ms
+2025-08-01 08:27:14.632 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 08:27:14.633 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 08:27:14.637 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 4.3594ms
+2025-08-01 08:27:14.687 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 54.2387ms
+2025-08-01 08:27:14.715 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 08:27:14.733 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.1493ms
+2025-08-01 08:28:22.242 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 71
+2025-08-01 08:28:22.265 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 08:28:22.292 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 08:28:22.408 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 08:28:22.409 -04:00  INF  Account created successfully: SOFTWARE ENTER INC
+2025-08-01 08:28:30.609 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 08:28:30.609 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 08:28:30.609 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 08:28:44.619 -04:00 4cdf5a10-f22d-4d9b-b0b1-d7115e42b6d3 INF  ✅ Account event published successfully. CorrelationId: "4cdf5a10-f22d-4d9b-b0b1-d7115e42b6d3" 6366508000001019002
+2025-08-01 08:30:32.267 -04:00  INF  iniciando ....
+2025-08-01 08:30:32.742 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 08:30:33.452 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 08:30:33.693 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 08:30:33.816 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 08:30:34.106 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 08:30:34.106 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 08:30:34.115 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 08:30:34.180 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 08:30:34.180 -04:00  INF  Hosting environment: Development
+2025-08-01 08:30:34.180 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 08:30:34.737 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 08:30:34.977 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 246.9119ms
+2025-08-01 08:30:34.984 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 08:30:34.985 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 08:30:34.989 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 4.3207ms
+2025-08-01 08:30:35.027 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.612ms
+2025-08-01 08:30:35.057 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 08:30:35.073 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.6912ms
+2025-08-01 08:31:10.858 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 72
+2025-08-01 08:31:10.882 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 08:31:10.908 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 08:31:10.947 -04:00  INF  Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-08-01 08:31:10.966 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 54.3228ms
+2025-08-01 08:31:10.966 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 08:31:10.966 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 400 null application/problem+json; charset=utf-8 108.3799ms
+2025-08-01 08:31:25.318 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 71
+2025-08-01 08:31:25.321 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 08:31:25.322 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 08:31:25.428 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 08:31:25.430 -04:00  INF  Account created successfully: SOFTWARE ENTER INC
+2025-08-01 08:31:28.018 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 08:31:28.018 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 08:31:28.018 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 08:32:32.926 -04:00 cdd21947-4bc1-40ef-8c04-93fa60ffbc2f INF  ✅ Account event published successfully. CorrelationId: "cdd21947-4bc1-40ef-8c04-93fa60ffbc2f" 6366508000001019002
+2025-08-01 08:32:34.831 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 69399.143ms.
+2025-08-01 08:32:34.832 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-01 08:32:34.837 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 69514.6698ms
+2025-08-01 08:32:34.837 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 08:32:34.838 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null application/json; charset=utf-8 69519.7852ms
+2025-08-01 08:33:24.465 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 71
+2025-08-01 08:33:24.485 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 08:33:24.488 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 08:33:24.515 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 08:33:24.515 -04:00  INF  Account created successfully: SOFTWARE ENTER INC
+2025-08-01 08:33:26.638 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 08:33:26.638 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 08:33:26.638 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 08:33:27.666 -04:00 c7122416-d163-43e5-b0e9-bb9952296f2c INF  ✅ Account event published successfully. CorrelationId: "c7122416-d163-43e5-b0e9-bb9952296f2c" 6366508000001019002
+2025-08-01 08:33:27.666 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 3151.3353ms.
+2025-08-01 08:33:27.666 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-01 08:33:27.667 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 3178.8017ms
+2025-08-01 08:33:27.667 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 08:33:27.668 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null application/json; charset=utf-8 3203.2771ms
+2025-08-01 08:55:10.947 -04:00  INF  iniciando ....
+2025-08-01 08:55:11.399 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 08:55:11.979 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 08:55:12.349 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 08:55:12.473 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 08:55:12.777 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 08:55:12.778 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 08:55:12.782 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 08:55:12.845 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 08:55:12.845 -04:00  INF  Hosting environment: Development
+2025-08-01 08:55:12.845 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 08:55:13.485 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 08:55:13.735 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 250.7636ms
+2025-08-01 08:55:13.738 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 08:55:13.738 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 08:55:13.744 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.8203ms
+2025-08-01 08:55:13.784 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 45.4058ms
+2025-08-01 08:55:13.821 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 08:55:13.837 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.9916ms
+2025-08-01 08:56:36.640 -04:00  INF  iniciando ....
+2025-08-01 08:56:37.091 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 08:56:37.722 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 08:56:37.963 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 08:56:38.088 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 08:56:38.394 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 08:56:38.394 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 08:56:38.399 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 08:56:38.453 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 08:56:38.453 -04:00  INF  Hosting environment: Development
+2025-08-01 08:56:38.453 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 08:56:38.858 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 08:56:39.099 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 08:56:39.099 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 08:56:39.100 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 242.9811ms
+2025-08-01 08:56:39.106 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.6146ms
+2025-08-01 08:56:39.146 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 46.8395ms
+2025-08-01 08:56:39.185 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 08:56:39.197 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.9499ms
+2025-08-01 08:57:16.317 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 71
+2025-08-01 08:57:16.341 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 08:57:16.368 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 08:57:16.482 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 08:57:16.484 -04:00  INF  Account created successfully: SOFTWARE ENTER INC
+2025-08-01 08:57:18.575 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 08:57:18.575 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 08:57:18.575 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 08:57:20.720 -04:00 a7c9d8ba-0a4e-41b1-8f45-e69198ec575a INF  ✅ Account event published successfully. CorrelationId: "a7c9d8ba-0a4e-41b1-8f45-e69198ec575a" 6366508000001019002
+2025-08-01 08:57:20.724 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 4238.5252ms.
+2025-08-01 08:57:20.731 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-01 08:57:20.739 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 4368.1049ms
+2025-08-01 08:57:20.740 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 08:57:20.741 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null application/json; charset=utf-8 4424.0718ms
+2025-08-01 09:00:12.250 -04:00  INF  iniciando ....
+2025-08-01 09:00:12.697 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 09:00:13.268 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 09:00:13.511 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 09:00:13.628 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 09:00:13.916 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 09:00:13.916 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 09:00:13.958 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 09:00:14.003 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 09:00:14.003 -04:00  INF  Hosting environment: Development
+2025-08-01 09:00:14.003 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 09:00:14.212 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 09:00:14.460 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 248.9267ms
+2025-08-01 09:00:14.460 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 09:00:14.460 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 09:00:14.466 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.8788ms
+2025-08-01 09:00:14.495 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.9811ms
+2025-08-01 09:00:14.523 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 09:00:14.536 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.2901ms
+2025-08-01 09:01:20.625 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 74
+2025-08-01 09:01:20.647 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 09:01:20.671 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 09:01:20.799 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 09:01:20.801 -04:00  INF  Account created successfully: SOFTWARE ENTER INC
+2025-08-01 09:01:22.833 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 09:01:22.833 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 09:01:22.833 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 09:01:25.058 -04:00 bf5938a9-b414-4d92-b86d-ace0e827b0ab INF  ✅ Account event published successfully. CorrelationId: "bf5938a9-b414-4d92-b86d-ace0e827b0ab" 6366508000001019002
+2025-08-01 09:01:25.063 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 4260.2288ms.
+2025-08-01 09:01:25.073 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-01 09:01:25.084 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 4409.1136ms
+2025-08-01 09:01:25.085 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 09:01:25.086 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null application/json; charset=utf-8 4461.0668ms
+2025-08-01 09:43:52.103 -04:00  INF  iniciando ....
+2025-08-01 09:43:52.675 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 09:43:53.326 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 09:43:53.591 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 09:43:53.837 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 09:43:54.115 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 09:43:54.115 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 09:43:54.140 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 09:43:54.197 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 09:43:54.197 -04:00  INF  Hosting environment: Development
+2025-08-01 09:43:54.197 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 09:43:54.619 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 09:43:54.880 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 09:43:54.883 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 09:43:54.891 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 274.744ms
+2025-08-01 09:43:54.897 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 17.2464ms
+2025-08-01 09:43:54.924 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.6884ms
+2025-08-01 09:43:54.966 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 09:43:54.978 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.3615ms
+2025-08-01 09:44:16.042 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 75
+2025-08-01 09:44:16.069 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 09:44:16.103 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 09:44:16.251 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 09:44:16.253 -04:00  INF  Account created successfully: SOFTWARE ENTER INC
+2025-08-01 09:44:18.743 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 09:44:18.744 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 09:44:18.744 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 09:44:21.184 -04:00 82339840-9c6e-49ec-9e1f-ed2bc4299902 INF  ✅ Account event published successfully. CorrelationId: "82339840-9c6e-49ec-9e1f-ed2bc4299902" 6366508000001019002
+2025-08-01 09:44:21.189 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 4934.6683ms.
+2025-08-01 09:44:21.196 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-01 09:44:21.208 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 5100.4559ms
+2025-08-01 09:44:21.209 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 09:44:21.209 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null application/json; charset=utf-8 5167.5101ms
+2025-08-01 10:11:04.759 -04:00  INF  iniciando ....
+2025-08-01 10:11:05.278 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 10:11:05.944 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 10:11:06.311 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 10:11:06.507 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 10:11:06.864 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 10:11:06.865 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 10:11:06.881 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 10:11:06.954 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 10:11:06.954 -04:00  INF  Hosting environment: Development
+2025-08-01 10:11:06.954 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 10:11:07.408 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 10:11:07.726 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 10:11:07.730 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 328.9747ms
+2025-08-01 10:11:07.732 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 11.1368ms
+2025-08-01 10:11:07.733 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 10:11:07.791 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 65.4082ms
+2025-08-01 10:11:07.827 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 10:11:07.841 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.0559ms
+2025-08-01 10:11:38.198 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 75
+2025-08-01 10:11:38.209 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 10:11:38.247 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 10:11:38.410 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 10:11:38.412 -04:00  INF  Account created successfully: SOFTWARE ENTER INC
+2025-08-01 10:11:40.992 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 10:11:40.993 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 10:11:40.993 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 10:11:42.603 -04:00 b69475d1-1916-4018-99c9-fdb9bc12ad17 INF  ✅ Account event published successfully. CorrelationId: "b69475d1-1916-4018-99c9-fdb9bc12ad17" 6366508000001019002
+2025-08-01 10:11:42.609 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 4194.5518ms.
+2025-08-01 10:11:42.618 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-01 10:11:42.631 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 4379.4078ms
+2025-08-01 10:11:42.632 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 10:11:42.633 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null application/json; charset=utf-8 4434.4074ms
+2025-08-01 10:24:31.683 -04:00  INF  iniciando ....
+2025-08-01 10:24:32.099 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 10:24:32.639 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 10:24:32.877 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 10:24:33.000 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 10:24:33.294 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 10:24:33.294 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 10:24:33.305 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 10:24:33.369 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 10:24:33.369 -04:00  INF  Hosting environment: Development
+2025-08-01 10:24:33.369 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 10:24:33.873 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 10:24:34.151 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 285.5358ms
+2025-08-01 10:24:34.161 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 10:24:34.164 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 10:24:34.184 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 19.5226ms
+2025-08-01 10:24:34.217 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 56.014ms
+2025-08-01 10:24:34.249 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 10:24:34.262 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.9576ms
+2025-08-01 10:24:53.453 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 84
+2025-08-01 10:24:53.463 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 10:24:53.499 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 10:24:53.633 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 10:24:53.634 -04:00  INF  Account created successfully: PRUEBITA SOFTWARE ENTER INC
+2025-08-01 10:24:56.706 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 10:24:56.706 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 10:24:56.706 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 10:24:57.896 -04:00 14e4f78d-673a-4fba-9930-232580eca300 INF  ✅ Account event published successfully. CorrelationId: "14e4f78d-673a-4fba-9930-232580eca300" 6366508000001019002
+2025-08-01 10:24:57.900 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 4264.0444ms.
+2025-08-01 10:24:57.909 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-01 10:24:57.919 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 4416.073ms
+2025-08-01 10:24:57.919 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 10:24:57.920 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null application/json; charset=utf-8 4466.6318ms
+2025-08-01 10:32:05.822 -04:00  INF  iniciando ....
+2025-08-01 10:32:06.374 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 10:32:06.966 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 10:32:07.210 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 10:32:07.332 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 10:32:07.713 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 10:32:07.713 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 10:32:07.756 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 10:32:07.787 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 10:32:07.788 -04:00  INF  Hosting environment: Development
+2025-08-01 10:32:07.788 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 10:32:08.377 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 10:32:08.621 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 245.4364ms
+2025-08-01 10:32:08.625 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 10:32:08.627 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 10:32:08.643 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 16.4642ms
+2025-08-01 10:32:08.672 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 46.6871ms
+2025-08-01 10:32:08.703 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 10:32:08.724 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 22.0367ms
+2025-08-01 10:32:35.933 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 82
+2025-08-01 10:32:35.944 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 10:32:35.973 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 10:32:36.094 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 10:32:36.095 -04:00  INF  Account created successfully: TESTING SOFTWARE ENTER INC
+2025-08-01 10:32:38.183 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 10:32:38.183 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 10:32:38.183 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 10:32:39.509 -04:00 b65881f8-c7f7-4f00-aa6e-472c9780dbd5 INF  ✅ Account event published successfully. CorrelationId: "b65881f8-c7f7-4f00-aa6e-472c9780dbd5" 6366508000001019055
+2025-08-01 10:32:39.513 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 3416.4553ms.
+2025-08-01 10:32:39.519 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-01 10:32:39.530 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 3553.133ms
+2025-08-01 10:32:39.531 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 10:32:39.531 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null application/json; charset=utf-8 3599.4223ms
+2025-08-01 10:39:21.754 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 86
+2025-08-01 10:39:21.770 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 10:39:21.770 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 10:39:21.795 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 10:39:21.795 -04:00  INF  Account created successfully: Mr. Testing SOFTWARE ENTER INC
+2025-08-01 10:39:23.644 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 10:39:23.644 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 10:39:23.644 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 10:39:25.731 -04:00 0f7b72dc-7be5-4499-bad5-28eba6a39617 INF  ✅ Account event published successfully. CorrelationId: "0f7b72dc-7be5-4499-bad5-28eba6a39617" 6366508000001019077
+2025-08-01 10:39:25.731 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 3935.9315ms.
+2025-08-01 10:39:25.732 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-01 10:39:25.732 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 3961.5223ms
+2025-08-01 10:39:25.732 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 10:39:25.732 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null application/json; charset=utf-8 3978.8152ms
+2025-08-01 10:57:27.393 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 83
+2025-08-01 10:57:27.395 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 10:57:27.404 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 10:57:27.433 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 10:57:27.434 -04:00  INF  Account created successfully: Mr. TEST SOFTWARE ENTER INC
+2025-08-01 10:57:29.254 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 10:57:29.254 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 10:57:29.254 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 10:57:30.378 -04:00 bdf21724-160a-4ee7-94d5-13968f2d0bc5 INF  ✅ Account event published successfully. CorrelationId: "bdf21724-160a-4ee7-94d5-13968f2d0bc5" 6366508000001019099
+2025-08-01 10:57:30.381 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2947.4572ms.
+2025-08-01 10:57:30.382 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-01 10:57:30.382 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 2977.8172ms
+2025-08-01 10:57:30.382 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 10:57:30.383 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null application/json; charset=utf-8 2989.7421ms
+2025-08-01 11:12:08.287 -04:00  INF  iniciando ....
+2025-08-01 11:12:08.726 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 11:12:09.304 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 11:12:09.569 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 11:12:09.711 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 11:12:10.062 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 11:12:10.062 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 11:12:10.068 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 11:12:10.133 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 11:12:10.133 -04:00  INF  Hosting environment: Development
+2025-08-01 11:12:10.133 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 11:12:10.530 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 11:12:10.783 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 259.6715ms
+2025-08-01 11:12:10.791 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 11:12:10.791 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 11:12:10.796 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 4.7633ms
+2025-08-01 11:12:10.835 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.155ms
+2025-08-01 11:12:10.870 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 11:12:10.884 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.3424ms
+2025-08-01 11:14:38.894 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 80
+2025-08-01 11:14:38.902 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 11:14:38.928 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 11:14:39.043 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 11:14:39.044 -04:00  INF  Account created successfully: SR. LATIN TEST ENTER INC
+2025-08-01 11:14:42.268 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 11:14:42.269 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 11:14:42.269 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 11:14:44.232 -04:00 2f00328e-a0af-42ec-982d-003f808618cf INF  ✅ Account event published successfully. CorrelationId: "2f00328e-a0af-42ec-982d-003f808618cf" 6366508000001019777
+2025-08-01 11:14:44.236 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 5190.1019ms.
+2025-08-01 11:14:44.243 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-01 11:14:44.255 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 5323.0018ms
+2025-08-01 11:14:44.257 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 11:14:44.257 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null application/json; charset=utf-8 5366.4221ms
+2025-08-01 11:17:13.946 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 80
+2025-08-01 11:17:13.964 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 11:17:13.965 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 11:17:14.005 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 11:17:14.005 -04:00  INF  Account created successfully: SR. GLOBAL TEST ENTER INC
+2025-08-01 11:17:15.632 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 11:17:15.632 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 11:17:15.632 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 11:17:16.626 -04:00 c59bf971-5a26-4e63-8eb6-1da4d1e0450f INF  ✅ Account event published successfully. CorrelationId: "c59bf971-5a26-4e63-8eb6-1da4d1e0450f" 636650800000101999
+2025-08-01 11:17:16.626 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2620.9324ms.
+2025-08-01 11:17:16.626 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-01 11:17:16.627 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 2662.4857ms
+2025-08-01 11:17:16.628 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 11:17:16.628 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null application/json; charset=utf-8 2683.457ms
+2025-08-01 11:26:02.799 -04:00  INF  iniciando ....
+2025-08-01 11:26:03.405 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 11:26:04.343 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 11:26:04.734 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 11:26:04.868 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 11:26:05.155 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 11:26:05.155 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 11:26:05.169 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 11:26:05.232 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 11:26:05.233 -04:00  INF  Hosting environment: Development
+2025-08-01 11:26:05.233 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 11:26:05.740 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 11:26:06.004 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 271.8324ms
+2025-08-01 11:26:06.010 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 11:26:06.010 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 11:26:06.019 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 9.0023ms
+2025-08-01 11:26:06.057 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 46.6185ms
+2025-08-01 11:26:06.095 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 11:26:06.112 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.5766ms
+2025-08-01 11:26:15.198 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 11:26:15.254 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 56.8904ms
+2025-08-01 11:26:15.269 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - null null
+2025-08-01 11:26:15.269 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - null null
+2025-08-01 11:26:15.269 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - null null
+2025-08-01 11:26:15.269 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 11:26:15.269 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 11:26:15.272 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 2.4626ms
+2025-08-01 11:26:15.326 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 57.3912ms
+2025-08-01 11:26:15.327 -04:00  INF  Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-08-01 11:26:15.327 -04:00  INF  Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-08-01 11:26:15.328 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 59.6628ms
+2025-08-01 11:26:15.329 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui.css - 200 152034 text/css 59.8785ms
+2025-08-01 11:26:15.338 -04:00  INF  Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-08-01 11:26:15.338 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 69.7715ms
+2025-08-01 11:26:15.414 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 11:26:15.422 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.3649ms
+2025-08-01 11:26:15.433 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - null null
+2025-08-01 11:26:15.434 -04:00  INF  Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-08-01 11:26:15.434 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - 200 628 image/png 2.4624ms
+2025-08-01 11:28:51.348 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-08-01 11:28:51.349 -04:00  INF  MessageId: "f43a0000-8314-290d-a42c-08ddd1101e03"
+2025-08-01 11:28:51.349 -04:00 6c35dcc1-3ddd-4d50-84f6-a38468d67b8d INF  CorrelationId: "6c35dcc1-3ddd-4d50-84f6-a38468d67b8d"
+2025-08-01 11:28:51.350 -04:00  INF  ConversationId: "f43a0000-8314-290d-42c0-08ddd1101e07"
+2025-08-01 11:28:51.350 -04:00  INF  InitiatorId: null
+2025-08-01 11:28:51.350 -04:00  INF  RequestId: null
+2025-08-01 11:28:51.350 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-08-01 11:28:51.351 -04:00  INF  SourceAddress: "rabbitmq://localhost/MCOS3WINT535_ElevenWebApi_bus_6o7yyyrdnowo5twibdq7nd75fd?temporary=true"
+2025-08-01 11:28:51.351 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-08-01 11:28:51.356 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":1,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag--9tVIO2jcqeBck9REJrwbw","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":1,"$type":"KeyValuePair`2"}]
+2025-08-01 11:28:51.357 -04:00  INF  === END DEBUG INFO ===
+2025-08-01 11:28:51.358 -04:00  INF  Processing BusinessPartner event. MessageId: f43a0000-8314-290d-a42c-08ddd1101e03, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00028255
+2025-08-01 11:28:51.358 -04:00  INF  Processing message: Transit.Contracts.Events.BusinessPartnerEvent
+2025-08-01 11:28:51.359 -04:00  INF  Handling BusinessPartnerCreated event for: CR00028255
+2025-08-01 11:28:52.524 -04:00  INF  Successfully obtained Zoho access token
+2025-08-01 11:28:53.485 -04:00  WRN  No account found in Zoho for BP: CR00028255
+2025-08-01 11:28:53.487 -04:00  INF  Creating business partner in Zoho: CR00028255
+2025-08-01 11:28:54.269 -04:00  INF  Account created successfully in Zoho: 6366508000001197001
+2025-08-01 11:28:54.269 -04:00  INF  Business partner created successfully: CR00028255
+2025-08-01 11:28:54.269 -04:00  INF  Business partner created successfully: CR00028255
+2025-08-01 11:28:54.270 -04:00  INF  BusinessPartner event processed successfully. MessageId: f43a0000-8314-290d-a42c-08ddd1101e03
+2025-08-01 16:16:37.134 -04:00  INF  iniciando ....
+2025-08-01 16:16:37.795 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 16:16:38.452 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 16:16:38.737 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 16:16:38.886 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 16:16:39.230 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 16:16:39.231 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 16:16:39.236 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 16:16:39.309 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 16:16:39.309 -04:00  INF  Hosting environment: Development
+2025-08-01 16:16:39.309 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 16:16:39.731 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 16:16:40.015 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 16:16:40.015 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 16:16:40.016 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 292.2623ms
+2025-08-01 16:16:40.021 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.3458ms
+2025-08-01 16:16:40.065 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 50.6811ms
+2025-08-01 16:16:40.223 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 16:16:40.239 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.0288ms
+2025-08-01 16:18:17.935 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - application/json 63
+2025-08-01 16:18:17.945 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 16:18:17.974 -04:00  INF  Route matched with {action = "CreateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 16:18:18.093 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 16:18:18.095 -04:00  INF  Account created successfully: Hector A. Flores G.
+2025-08-01 16:18:20.498 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 16:18:20.498 -04:00  INF  🔍 Conectando a RabbitMQ Host: null
+2025-08-01 16:18:20.499 -04:00  INF  📡 Publicando evento a RabbitMQ...
+2025-08-01 16:18:22.531 -04:00 aada0916-ef58-496b-b478-556227de1ca8 INF  ✅ Account event published successfully. CorrelationId: "aada0916-ef58-496b-b478-556227de1ca8" 90100007
+2025-08-01 16:18:22.536 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 4439.1635ms.
+2025-08-01 16:18:22.542 -04:00  INF  Executing OkObjectResult, writing value of type 'Raven.Infraestructure.Model.ZOHO.ZohoAccount'.
+2025-08-01 16:18:22.550 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi) in 4573.9982ms
+2025-08-01 16:18:22.551 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.CreateAccountAsync (Raven.WebApi)'
+2025-08-01 16:18:22.552 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Account/CreateAccountAsync - 200 null application/json; charset=utf-8 4617.1105ms
+2025-08-01 16:20:45.700 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-08-01 16:20:45.701 -04:00  INF  MessageId: "8c9f0000-8314-290d-a4b1-08ddd138e591"
+2025-08-01 16:20:45.702 -04:00 7af01a82-926e-453e-a819-1854369f9c61 INF  CorrelationId: "7af01a82-926e-453e-a819-1854369f9c61"
+2025-08-01 16:20:45.702 -04:00  INF  ConversationId: "8c9f0000-8314-290d-8dad-08ddd138e597"
+2025-08-01 16:20:45.703 -04:00  INF  InitiatorId: null
+2025-08-01 16:20:45.703 -04:00  INF  RequestId: null
+2025-08-01 16:20:45.703 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-08-01 16:20:45.704 -04:00  INF  SourceAddress: "rabbitmq://localhost/MCOS3WINT535_ElevenWebApi_bus_t1xoyyrdnowo4jrkbdq7nqnkfg?temporary=true"
+2025-08-01 16:20:45.704 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-08-01 16:20:45.713 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":2,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag-qeLr-uKhVMtbbvIDKqfDSg","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":1,"$type":"KeyValuePair`2"}]
+2025-08-01 16:20:45.715 -04:00  INF  === END DEBUG INFO ===
+2025-08-01 16:20:45.716 -04:00  INF  Processing BusinessPartner event. MessageId: 8c9f0000-8314-290d-a4b1-08ddd138e591, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00028267
+2025-08-01 16:20:45.716 -04:00  INF  Processing message: Transit.Contracts.Events.BusinessPartnerEvent
+2025-08-01 16:20:45.718 -04:00  INF  Handling BusinessPartnerCreated event for: CR00028267
+2025-08-01 16:20:46.862 -04:00  INF  Successfully obtained Zoho access token
+2025-08-01 16:20:47.846 -04:00  WRN  No account found in Zoho for BP: CR00028267
+2025-08-01 16:20:47.847 -04:00  INF  Creating account in Zoho: CR00028267
+2025-08-01 16:20:48.561 -04:00  INF  Account created successfully in Zoho: 6366508000001208001
+2025-08-01 16:20:48.561 -04:00  INF  Business partner created successfully: CR00028267
+2025-08-01 16:20:48.561 -04:00  INF  Account created in ZOHO: 6366508000001208001
+2025-08-01 16:20:48.565 -04:00  INF  Sent confirmation event to ZOHO. Success: true
+2025-08-01 16:20:48.566 -04:00  INF  BusinessPartner event processed successfully. MessageId: 8c9f0000-8314-290d-a4b1-08ddd138e591
+2025-08-01 16:20:48.607 -04:00 7af01a82-926e-453e-a819-1854369f9c61 INF  Processing confirmation from SAP. CorrelationId: 7af01a82-926e-453e-a819-1854369f9c61, Success: true
+2025-08-01 16:20:48.608 -04:00  INF  Updating Zoho with BP cardCode : CR00028267
+2025-08-01 16:20:48.869 -04:00  INF  Successfully obtained Zoho access token
+2025-08-01 16:20:49.163 -04:00  ERR  UpdateAccountAsync - Failed to update account in Zoho: {"code":"INVALID_URL_PATTERN","details":{},"message":"Please check if the URL trying to access is a correct one","status":"error"}
+Flurl.Http.FlurlHttpException: Call failed with status code 404 (): PUT https://www.zohoapis.com/crm/v2/Accounts/
+   at Flurl.Http.FlurlClient.HandleExceptionAsync(FlurlCall call, Exception ex, CancellationToken token)
+   at Flurl.Http.FlurlClient.SendAsync(IFlurlRequest request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at Flurl.Http.FlurlClient.SendAsync(IFlurlRequest request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at Flurl.Http.ResponseExtensions.ReceiveJson[T](Task`1 response)
+   at Raven.Infraestructure.Repository.Implementation.AccountHandler.UpdateAccountAsync(String accountId, ZohoAccount account) in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\AccountHandler.cs:line 143
+
+2025-08-01 16:20:49.288 -04:00  ERR  Error updating business partner: CR00028267System.Exception: UpdateAccountAsync - Failed to update account in Zoho: {"code":"INVALID_URL_PATTERN","details":{},"message":"Please check if the URL trying to access is a correct one","status":"error"}
+
+   at Raven.Infraestructure.Repository.Implementation.AccountHandler.UpdateAccountAsync(String accountId, ZohoAccount account) in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.Infraestructure\Repository\Implementation\AccountHandler.cs:line 177
+   at Raven.Transit.Repository.Implementation.BusinessPartnerToZohoHandler.UpdateZohoAccountWithSapCardCodeAsync(String accountId, String cardCode) in C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.Transit\Repository\Implementation\BusinessPartnerToZohoHandler.cs:line 90
+
+2025-08-01 16:20:49.296 -04:00  ERR  Failed to update ZOHO Account with SAP CardCode
+2025-08-01 17:09:23.034 -04:00  INF  iniciando ....
+2025-08-01 17:09:23.594 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 17:09:24.176 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 17:09:24.423 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 17:09:24.555 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 17:09:24.861 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 17:09:24.861 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 17:09:24.881 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 17:09:24.932 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 17:09:24.932 -04:00  INF  Hosting environment: Development
+2025-08-01 17:09:24.932 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 17:09:25.404 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 17:09:25.664 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 17:09:25.664 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 17:09:25.667 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 269.1023ms
+2025-08-01 17:09:25.670 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.9059ms
+2025-08-01 17:09:25.712 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 48.6623ms
+2025-08-01 17:09:25.760 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 17:09:25.774 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.9832ms
+2025-08-01 17:19:07.242 -04:00  INF  Request starting HTTP/2 PATCH https://localhost:7219/api/Account/UpdateAccountAsync - application/json 80
+2025-08-01 17:19:07.267 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi)'
+2025-08-01 17:19:07.304 -04:00  INF  Route matched with {action = "UpdateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 17:19:07.445 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 17:19:21.598 -04:00  INF  Successfully obtained Zoho access token
+2025-08-01 17:26:35.736 -04:00  INF  Account updated successfully in Zoho: 6366508000001191093
+2025-08-01 19:09:00.579 -04:00  INF  iniciando ....
+2025-08-01 19:09:01.034 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent
+2025-08-01 19:09:01.694 -04:00  INF  configuraciones iniciales asignadas...
+2025-08-01 19:09:01.949 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-08-01 19:09:02.082 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-01 19:09:02.393 -04:00  INF  Now listening on: https://localhost:7219
+2025-08-01 19:09:02.394 -04:00  INF  Now listening on: http://localhost:5175
+2025-08-01 19:09:02.402 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-08-01 19:09:02.466 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-08-01 19:09:02.466 -04:00  INF  Hosting environment: Development
+2025-08-01 19:09:02.466 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-08-01 19:09:03.030 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-08-01 19:09:03.285 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 262.0534ms
+2025-08-01 19:09:03.288 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-08-01 19:09:03.288 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-01 19:09:03.294 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 5.6896ms
+2025-08-01 19:09:03.324 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.4479ms
+2025-08-01 19:09:03.366 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-08-01 19:09:03.382 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.2572ms
+2025-08-01 19:11:53.540 -04:00  INF  Request starting HTTP/2 PATCH https://localhost:7219/api/Account/UpdateAccountAsync - application/json 110
+2025-08-01 19:11:53.562 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi)'
+2025-08-01 19:11:53.588 -04:00  INF  Route matched with {action = "UpdateAccount", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateAccountAsync(Raven.Infraestructure.Model.ZOHO.ZohoAccount) on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-08-01 19:11:53.708 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi) - Validation state: "Valid"
+2025-08-01 19:12:01.675 -04:00  INF  Successfully obtained Zoho access token
+2025-08-01 19:12:09.992 -04:00  INF  Account updated successfully in Zoho: 6366508000001191105
+2025-08-01 19:12:12.574 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 18862.0016ms.
+2025-08-01 19:12:12.580 -04:00  INF  Executing OkObjectResult, writing value of type 'System.String'.
+2025-08-01 19:12:12.585 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi) in 18994.3122ms
+2025-08-01 19:12:12.585 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.UpdateAccountAsync (Raven.WebApi)'
+2025-08-01 19:12:12.586 -04:00  INF  Request finished HTTP/2 PATCH https://localhost:7219/api/Account/UpdateAccountAsync - 200 null text/plain; charset=utf-8 19045.9563ms

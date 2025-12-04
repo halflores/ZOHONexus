@@ -1,0 +1,89 @@
+2025-07-17 12:45:12.025 -04:00  INF  iniciando ....
+2025-07-17 12:45:12.417 -04:00  INF  background service iniciando....
+2025-07-17 12:45:12.417 -04:00  INF  background service finalizado....
+2025-07-17 12:45:13.450 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-17 12:45:13.459 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-17 12:45:13.460 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-17 12:45:13.464 -04:00  INF  Consumer started successfully
+2025-07-17 12:45:13.515 -04:00  INF  Processing message: {"EventType":"BusinessPartnerCreated","BusinessPartner":{"CardType":"cCustomer","CardCode":"CR00012749","CardName":"CLIENTE H EXITOSO","PrimerNombre":null,"SegundoNombre":null,"ApellidoPaterno":null,"ApellidoMaterno":null,"ApellidoCasada":null,"NombreCompleto":"CLIENTE H EXITOSO","GrupoCliente":100,"SerieCliente":1,"Currency":"BS","MovilNro":null,"Correo":null,"Territory":null,"ContactPerson":null,"SalesPersonCode":16,"SubjectToWithholdingTax":"boYES","WTCode":"IT","TipoDocumentoID":0,"NroDocumento":"3748349","Complemento":null,"U_COMPLEFE":null,"U_TIPDOC":null,"FullName":"","Empleado":null,"TipoDocumento":null,"ContactEmployees":[],"BPAddresses":[]},"Timestamp":"2025-07-17T16:40:44.7590204Z","Source":"SAP"}
+2025-07-17 12:45:13.692 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012749
+2025-07-17 12:45:13.747 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-17 12:45:13.747 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-17 12:45:13.946 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-17 12:45:13.946 -04:00  INF  Hosting environment: Development
+2025-07-17 12:45:13.946 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-17 12:45:14.217 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-17 12:45:14.416 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 206.5203ms
+2025-07-17 12:45:14.420 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-17 12:45:14.420 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-17 12:45:14.425 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 6.1925ms
+2025-07-17 12:45:14.468 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 48.2503ms
+2025-07-17 12:45:14.521 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-17 12:45:14.538 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.7406ms
+2025-07-17 12:45:14.813 -04:00  INF  Successfully obtained Zoho access token
+2025-07-17 12:45:15.860 -04:00  WRN  No account found in Zoho for BP: CR00012749
+2025-07-17 12:45:15.861 -04:00  INF  Creating business partner in Zoho: CR00012749
+2025-07-17 12:45:16.381 -04:00  INF  Account created successfully in Zoho: 6366508000001048001
+2025-07-17 12:45:16.381 -04:00  INF  Business partner created successfully: CR00012749
+2025-07-17 12:45:16.381 -04:00  INF  Business partner created successfully: CR00012749
+2025-07-17 12:45:16.382 -04:00  INF  Message processed successfully
+2025-07-17 12:45:16.383 -04:00  INF  Processing message: {"EventType":"BusinessPartnerCreated","BusinessPartner":{"CardType":"cCustomer","CardCode":"CR00012751","CardName":"CLIENTE JUANCHO H EXITOSO","PrimerNombre":null,"SegundoNombre":null,"ApellidoPaterno":null,"ApellidoMaterno":null,"ApellidoCasada":null,"NombreCompleto":"CLIENTE JUANCHO H EXITOSO","GrupoCliente":100,"SerieCliente":1,"Currency":"BS","MovilNro":null,"Correo":null,"Territory":null,"ContactPerson":null,"SalesPersonCode":16,"SubjectToWithholdingTax":"boYES","WTCode":"IT","TipoDocumentoID":0,"NroDocumento":"3748351","Complemento":null,"U_COMPLEFE":null,"U_TIPDOC":null,"FullName":"","Empleado":null,"TipoDocumento":null,"ContactEmployees":[],"BPAddresses":[]},"Timestamp":"2025-07-17T16:41:21.8780213Z","Source":"SAP"}
+2025-07-17 12:45:16.383 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012751
+2025-07-17 12:45:16.766 -04:00  WRN  No account found in Zoho for BP: CR00012751
+2025-07-17 12:45:16.766 -04:00  INF  Creating business partner in Zoho: CR00012751
+2025-07-17 12:45:17.256 -04:00  INF  Account created successfully in Zoho: 6366508000001049001
+2025-07-17 12:45:17.256 -04:00  INF  Business partner created successfully: CR00012751
+2025-07-17 12:45:17.256 -04:00  INF  Business partner created successfully: CR00012751
+2025-07-17 12:45:17.256 -04:00  INF  Message processed successfully
+2025-07-17 12:45:17.257 -04:00  INF  Processing message: {"EventType":"BusinessPartnerCreated","BusinessPartner":{"CardType":"cCustomer","CardCode":"CR00012757","CardName":"CLIENTE JUANCHO H EXITOSO","PrimerNombre":null,"SegundoNombre":null,"ApellidoPaterno":null,"ApellidoMaterno":null,"ApellidoCasada":null,"NombreCompleto":"CLIENTE JUANCHO H EXITOSO","GrupoCliente":100,"SerieCliente":1,"Currency":"BS","MovilNro":null,"Correo":null,"Territory":null,"ContactPerson":null,"SalesPersonCode":16,"SubjectToWithholdingTax":"boYES","WTCode":"IT","TipoDocumentoID":0,"NroDocumento":"3748357","Complemento":null,"U_COMPLEFE":null,"U_TIPDOC":null,"FullName":"","Empleado":null,"TipoDocumento":null,"ContactEmployees":[],"BPAddresses":[]},"Timestamp":"2025-07-17T16:42:44.6571824Z","Source":"SAP"}
+2025-07-17 12:45:17.257 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012757
+2025-07-17 12:45:17.656 -04:00  WRN  No account found in Zoho for BP: CR00012757
+2025-07-17 12:45:17.656 -04:00  INF  Creating business partner in Zoho: CR00012757
+2025-07-17 12:45:18.181 -04:00  INF  Account created successfully in Zoho: 6366508000001050001
+2025-07-17 12:45:18.181 -04:00  INF  Business partner created successfully: CR00012757
+2025-07-17 12:45:18.181 -04:00  INF  Business partner created successfully: CR00012757
+2025-07-17 12:45:18.181 -04:00  INF  Message processed successfully
+2025-07-17 12:45:18.182 -04:00  INF  Processing message: {"EventType":"BusinessPartnerCreated","BusinessPartner":{"CardType":"cCustomer","CardCode":"CR000127589","CardName":"CLIENTE JUANCHO H EXITOSO","PrimerNombre":null,"SegundoNombre":null,"ApellidoPaterno":null,"ApellidoMaterno":null,"ApellidoCasada":null,"NombreCompleto":"CLIENTE JUANCHO H EXITOSO","GrupoCliente":100,"SerieCliente":1,"Currency":"BS","MovilNro":null,"Correo":null,"Territory":null,"ContactPerson":null,"SalesPersonCode":16,"SubjectToWithholdingTax":"boYES","WTCode":"IT","TipoDocumentoID":0,"NroDocumento":"3748359","Complemento":null,"U_COMPLEFE":null,"U_TIPDOC":null,"FullName":"","Empleado":null,"TipoDocumento":null,"ContactEmployees":[],"BPAddresses":[]},"Timestamp":"2025-07-17T16:43:49.8733113Z","Source":"SAP"}
+2025-07-17 12:45:18.182 -04:00  INF  Handling BusinessPartnerCreated event for: CR000127589
+2025-07-17 12:45:18.555 -04:00  WRN  No account found in Zoho for BP: CR000127589
+2025-07-17 12:45:18.555 -04:00  INF  Creating business partner in Zoho: CR000127589
+2025-07-17 12:45:18.847 -04:00  INF  Account created successfully in Zoho: 6366508000001049006
+2025-07-17 12:45:18.847 -04:00  INF  Business partner created successfully: CR000127589
+2025-07-17 12:45:18.847 -04:00  INF  Business partner created successfully: CR000127589
+2025-07-17 12:45:18.847 -04:00  INF  Message processed successfully
+2025-07-17 12:45:28.195 -04:00  INF  Processing message: {"EventType":"BusinessPartnerCreated","BusinessPartner":{"CardType":"cCustomer","CardCode":"CR000127599","CardName":"CLIENTE JUANCHO H EXITOSO","PrimerNombre":null,"SegundoNombre":null,"ApellidoPaterno":null,"ApellidoMaterno":null,"ApellidoCasada":null,"NombreCompleto":"CLIENTE JUANCHO H EXITOSO","GrupoCliente":100,"SerieCliente":1,"Currency":"BS","MovilNro":null,"Correo":null,"Territory":null,"ContactPerson":null,"SalesPersonCode":16,"SubjectToWithholdingTax":"boYES","WTCode":"IT","TipoDocumentoID":0,"NroDocumento":"3748399","Complemento":null,"U_COMPLEFE":null,"U_TIPDOC":null,"FullName":"","Empleado":null,"TipoDocumento":null,"ContactEmployees":[],"BPAddresses":[]},"Timestamp":"2025-07-17T16:45:28.1921775Z","Source":"SAP"}
+2025-07-17 12:45:28.196 -04:00  INF  Handling BusinessPartnerCreated event for: CR000127599
+2025-07-17 12:45:28.595 -04:00  WRN  No account found in Zoho for BP: CR000127599
+2025-07-17 12:45:28.596 -04:00  INF  Creating business partner in Zoho: CR000127599
+2025-07-17 12:45:29.123 -04:00  INF  Account created successfully in Zoho: 6366508000001051001
+2025-07-17 12:45:29.124 -04:00  INF  Business partner created successfully: CR000127599
+2025-07-17 12:45:29.124 -04:00  INF  Business partner created successfully: CR000127599
+2025-07-17 12:45:29.124 -04:00  INF  Message processed successfully
+2025-07-17 12:46:41.271 -04:00  INF  Processing message: {"EventType":"BusinessPartnerCreated","BusinessPartner":{"CardType":"cCustomer","CardCode":"CR00012855","CardName":"FERNNADO MAESTRO H EXITOSO","PrimerNombre":null,"SegundoNombre":null,"ApellidoPaterno":null,"ApellidoMaterno":null,"ApellidoCasada":null,"NombreCompleto":"FERNNADO MAESTRO H EXITOSO","GrupoCliente":100,"SerieCliente":1,"Currency":"BS","MovilNro":null,"Correo":null,"Territory":null,"ContactPerson":null,"SalesPersonCode":16,"SubjectToWithholdingTax":"boYES","WTCode":"IT","TipoDocumentoID":0,"NroDocumento":"3748855","Complemento":null,"U_COMPLEFE":null,"U_TIPDOC":null,"FullName":"","Empleado":null,"TipoDocumento":null,"ContactEmployees":[],"BPAddresses":[]},"Timestamp":"2025-07-17T16:46:41.2666059Z","Source":"SAP"}
+2025-07-17 12:46:41.271 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012855
+2025-07-17 12:46:42.224 -04:00  WRN  No account found in Zoho for BP: CR00012855
+2025-07-17 12:46:42.224 -04:00  INF  Creating business partner in Zoho: CR00012855
+2025-07-17 12:46:42.749 -04:00  INF  Account created successfully in Zoho: 6366508000001052001
+2025-07-17 12:46:42.750 -04:00  INF  Business partner created successfully: CR00012855
+2025-07-17 12:46:42.750 -04:00  INF  Business partner created successfully: CR00012855
+2025-07-17 12:46:42.750 -04:00  INF  Message processed successfully
+2025-07-17 13:15:04.135 -04:00  INF  iniciando ....
+2025-07-17 13:15:04.442 -04:00  INF  background service iniciando....
+2025-07-17 13:15:04.443 -04:00  INF  background service finalizado....
+2025-07-17 13:15:05.278 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-17 13:15:05.287 -04:00  INF  BusinessPartner Consumer Background Service started
+2025-07-17 13:15:05.288 -04:00  INF  Starting BusinessPartner event consumer
+2025-07-17 13:15:05.291 -04:00  INF  Consumer started successfully
+2025-07-17 13:15:05.482 -04:00  INF  Now listening on: https://localhost:7219
+2025-07-17 13:15:05.482 -04:00  INF  Now listening on: http://localhost:5175
+2025-07-17 13:15:05.550 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-07-17 13:15:05.550 -04:00  INF  Hosting environment: Development
+2025-07-17 13:15:05.550 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-07-17 13:15:05.874 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-07-17 13:15:06.126 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 260.4112ms
+2025-07-17 13:15:06.130 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-17 13:15:06.130 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-07-17 13:15:06.135 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 4.6981ms
+2025-07-17 13:15:06.169 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 38.2597ms
+2025-07-17 13:15:06.218 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-07-17 13:15:06.233 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.5444ms

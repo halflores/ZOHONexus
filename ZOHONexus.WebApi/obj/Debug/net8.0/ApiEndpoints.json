@@ -1,0 +1,261 @@
+[
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.AccountController",
+    "Method": "CreateAccountOnSAP",
+    "RelativePath": "api/Account/CreateAccountOnSAP",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.AccountController",
+    "Method": "GetAccountAsync",
+    "RelativePath": "api/Account/GetAccountAsync({accountId})",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.AccountController",
+    "Method": "GetAccountByBusinessPartnerCodeAsync",
+    "RelativePath": "api/Account/GetAccountByBusinessPartnerCodeAsync",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "zohoAccount",
+        "Type": "ZOHONexus.Infraestructure.Model.ZOHO.ZohoAccount",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.AccountController",
+    "Method": "GetAllAccountsAsync",
+    "RelativePath": "api/Account/GetAllAccountsAsync",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.AccountController",
+    "Method": "UpdateAccountAsync",
+    "RelativePath": "api/Account/UpdateAccountAsync",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "zohoAccount",
+        "Type": "ZOHONexus.Infraestructure.Model.ZOHO.ZohoAccount",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.ContactController",
+    "Method": "GetAllContactsAsync",
+    "RelativePath": "api/Contact/GetAllContactsAsync",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.ContactController",
+    "Method": "GetContactAsync",
+    "RelativePath": "api/Contact/GetContactAsync({contactId})",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "contactId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.HealthController",
+    "Method": "Check",
+    "RelativePath": "api/Health",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.HealthController",
+    "Method": "Check",
+    "RelativePath": "api/Health/check",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.HealthController",
+    "Method": "Ready",
+    "RelativePath": "api/Health/ready",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.HealthController",
+    "Method": "Wake",
+    "RelativePath": "api/Health/wake",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.ProductController",
+    "Method": "CreateProductAsync",
+    "RelativePath": "api/Product/CreateProductAsync",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.ProductController",
+    "Method": "GetAllProductsAsync",
+    "RelativePath": "api/Product/GetAllProductsAsync",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.ProductController",
+    "Method": "GetProductByItemCodeAsync",
+    "RelativePath": "api/Product/GetProductByItemCodeAsync({productCode})sapUomCode({sap_UomCode})",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productCode",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "sap_UomCode",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.QuotesController",
+    "Method": "CreateQuotesOnSAP",
+    "RelativePath": "api/Quotes/CreateQuotesOnSAP",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.QuotesController",
+    "Method": "GetQuotedAsync",
+    "RelativePath": "api/Quotes/GetQuotedAsync({quotedId})",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "quotedId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.QuotesController",
+    "Method": "GetQuotedByQuoteNumberAsync",
+    "RelativePath": "api/Quotes/GetQuotedByQuoteNumberAsync({quoteNumber})",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "quoteNumber",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.SalesOrdersController",
+    "Method": "CreateSalesOrdersOnSAP",
+    "RelativePath": "api/SalesOrders/CreateSalesOrdersOnSAP",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.SalesOrdersController",
+    "Method": "GetSalesOrderAsync",
+    "RelativePath": "api/SalesOrders/GetSalesOrderAsync({orderId})",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZOHONexus.WebApi.Controllers.SalesOrdersController",
+    "Method": "GetSalesOrderByQuoteNumberAsync",
+    "RelativePath": "api/SalesOrders/GetSalesOrderByQuoteNumberAsync({quoteNumber})",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "quoteNumber",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

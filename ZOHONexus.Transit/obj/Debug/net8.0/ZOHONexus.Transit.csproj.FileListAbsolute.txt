@@ -1,0 +1,17 @@
+E:\GITHUB\Raven\ZOHONexus.Transit\bin\Debug\net8.0\ZOHONexus.Transit.deps.json
+E:\GITHUB\Raven\ZOHONexus.Transit\bin\Debug\net8.0\ZOHONexus.Transit.dll
+E:\GITHUB\Raven\ZOHONexus.Transit\bin\Debug\net8.0\ZOHONexus.Transit.pdb
+E:\GITHUB\Raven\ZOHONexus.Transit\bin\Debug\net8.0\Utils.Helper.dll
+E:\GITHUB\Raven\ZOHONexus.Transit\bin\Debug\net8.0\ZOHONexus.Infraestructure.dll
+E:\GITHUB\Raven\ZOHONexus.Transit\bin\Debug\net8.0\ZOHONexus.Infraestructure.pdb
+E:\GITHUB\Raven\ZOHONexus.Transit\bin\Debug\net8.0\Utils.Helper.pdb
+E:\GITHUB\Raven\ZOHONexus.Transit\obj\Debug\net8.0\ZOHONexus.Transit.csproj.AssemblyReference.cache
+E:\GITHUB\Raven\ZOHONexus.Transit\obj\Debug\net8.0\ZOHONexus.Transit.GeneratedMSBuildEditorConfig.editorconfig
+E:\GITHUB\Raven\ZOHONexus.Transit\obj\Debug\net8.0\ZOHONexus.Transit.AssemblyInfoInputs.cache
+E:\GITHUB\Raven\ZOHONexus.Transit\obj\Debug\net8.0\ZOHONexus.Transit.AssemblyInfo.cs
+E:\GITHUB\Raven\ZOHONexus.Transit\obj\Debug\net8.0\ZOHONexus.Transit.csproj.CoreCompileInputs.cache
+E:\GITHUB\Raven\ZOHONexus.Transit\obj\Debug\net8.0\ZOHONexu.A845F555.Up2Date
+E:\GITHUB\Raven\ZOHONexus.Transit\obj\Debug\net8.0\ZOHONexus.Transit.dll
+E:\GITHUB\Raven\ZOHONexus.Transit\obj\Debug\net8.0\refint\ZOHONexus.Transit.dll
+E:\GITHUB\Raven\ZOHONexus.Transit\obj\Debug\net8.0\ZOHONexus.Transit.pdb
+E:\GITHUB\Raven\ZOHONexus.Transit\obj\Debug\net8.0\ref\ZOHONexus.Transit.dll

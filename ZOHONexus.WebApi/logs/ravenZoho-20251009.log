@@ -1,0 +1,21 @@
+2025-10-09 11:08:53.781 -04:00  INF  iniciando ....
+2025-10-09 11:08:54.421 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent, ItemEvent
+2025-10-09 11:08:55.163 -04:00  INF  configuraciones iniciales asignadas...
+2025-10-09 11:08:55.419 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-10-09 11:08:55.422 -04:00  INF  📩 Configurando receive endpoint: ItemEvent
+2025-10-09 11:08:55.424 -04:00  INF  Configured endpoint ItemEvent, Consumer: Raven.Transit.Consumers.ItemEventConsumer
+2025-10-09 11:08:55.584 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-09 11:08:55.906 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-10-09 11:08:55.915 -04:00  INF  Now listening on: https://localhost:7219
+2025-10-09 11:08:55.915 -04:00  INF  Now listening on: http://localhost:5175
+2025-10-09 11:08:55.977 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-10-09 11:08:55.978 -04:00  INF  Hosting environment: Development
+2025-10-09 11:08:55.978 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-10-09 11:08:56.253 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-10-09 11:08:56.491 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 244.2597ms
+2025-10-09 11:08:56.494 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-09 11:08:56.494 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-10-09 11:08:56.501 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 7.0266ms
+2025-10-09 11:08:56.527 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 32.6536ms
+2025-10-09 11:08:56.578 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-10-09 11:08:56.596 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 18.0833ms

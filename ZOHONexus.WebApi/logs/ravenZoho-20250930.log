@@ -1,0 +1,52 @@
+2025-09-30 08:01:44.890 -04:00  INF  iniciando ....
+2025-09-30 08:01:45.623 -04:00  INF  🎯 MassTransit configured for queue: BusinessPartnerEvent, ItemEvent
+2025-09-30 08:01:46.356 -04:00  INF  configuraciones iniciales asignadas...
+2025-09-30 08:01:46.623 -04:00  INF  Configured endpoint BusinessPartnerEvent, Consumer: Raven.Transit.Consumers.BusinessPartnerEventConsumer
+2025-09-30 08:01:46.626 -04:00  INF  📩 Configurando receive endpoint: ItemEvent
+2025-09-30 08:01:46.628 -04:00  INF  Configured endpoint ItemEvent, Consumer: Raven.Transit.Consumers.ItemEventConsumer
+2025-09-30 08:01:46.773 -04:00  INF  User profile is available. Using 'C:\Users\hflores\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-30 08:01:47.131 -04:00  INF  Bus started: "rabbitmq://localhost/"
+2025-09-30 08:01:47.153 -04:00  INF  Now listening on: https://localhost:7219
+2025-09-30 08:01:47.154 -04:00  INF  Now listening on: http://localhost:5175
+2025-09-30 08:01:47.227 -04:00  INF  Application started. Press Ctrl+C to shut down.
+2025-09-30 08:01:47.227 -04:00  INF  Hosting environment: Development
+2025-09-30 08:01:47.227 -04:00  INF  Content root path: C:\HECTOR\DEV_MAESTRO\sixty\Raven\Raven\Raven.WebApi
+2025-09-30 08:01:47.561 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/index.html - null null
+2025-09-30 08:01:47.835 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/index.html - 200 null text/html;charset=utf-8 282.3774ms
+2025-09-30 08:01:47.837 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-30 08:01:47.837 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/_vs/browserLink - null null
+2025-09-30 08:01:47.846 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 9.227ms
+2025-09-30 08:01:47.893 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/_vs/browserLink - 200 null text/javascript; charset=UTF-8 56.4031ms
+2025-09-30 08:01:47.934 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - null null
+2025-09-30 08:01:47.945 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - null null
+2025-09-30 08:01:47.952 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.2015ms
+2025-09-30 08:01:47.957 -04:00  INF  The file /favicon-32x32.png was not modified
+2025-09-30 08:01:47.958 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/swagger/favicon-32x32.png - 304 null image/png 13.4887ms
+2025-09-30 08:01:54.705 -04:00  INF  Request starting HTTP/2 POST https://localhost:7219/api/Quotes/CreateQuotesOnSAP - null 0
+2025-09-30 08:01:54.711 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.QuotesController.CreateQuotesOnSAP (Raven.WebApi)'
+2025-09-30 08:01:54.734 -04:00  INF  Route matched with {action = "CreateQuotesOnSAP", controller = "Quotes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateQuotesOnSAP() on controller Raven.WebApi.Controllers.QuotesController (Raven.WebApi).
+2025-09-30 08:01:54.986 -04:00  INF  Executing action method Raven.WebApi.Controllers.QuotesController.CreateQuotesOnSAP (Raven.WebApi) - Validation state: "Valid"
+2025-09-30 08:01:55.044 -04:00  INF  === ZOHO QUOTES WEBHOOK RECEIVED ===
+2025-09-30 08:01:55.045 -04:00  INF  Content-Type: null
+2025-09-30 08:01:55.045 -04:00  INF  === HTTP HEADERS ===
+2025-09-30 08:01:55.045 -04:00  INF  Header: Accept = */*
+2025-09-30 08:01:55.045 -04:00  INF  Header: Host = localhost:7219
+2025-09-30 08:01:55.046 -04:00  INF  Header: User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+2025-09-30 08:01:55.046 -04:00  INF  Header: Accept-Encoding = gzip, deflate, br, zstd
+2025-09-30 08:01:55.046 -04:00  INF  Header: Accept-Language = es-ES,es;q=0.9
+2025-09-30 08:01:55.046 -04:00  INF  Header: Origin = https://localhost:7219
+2025-09-30 08:01:55.046 -04:00  INF  Header: Referer = https://localhost:7219/swagger/index.html
+2025-09-30 08:01:55.046 -04:00  INF  Header: Content-Length = 0
+2025-09-30 08:01:55.046 -04:00  INF  Header: sec-ch-ua-platform = "Windows"
+2025-09-30 08:01:55.046 -04:00  INF  Header: sec-ch-ua = "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+2025-09-30 08:01:55.046 -04:00  INF  Header: sec-ch-ua-mobile = ?0
+2025-09-30 08:01:55.046 -04:00  INF  Header: sec-fetch-site = same-origin
+2025-09-30 08:01:55.046 -04:00  INF  Header: sec-fetch-mode = cors
+2025-09-30 08:01:55.046 -04:00  INF  Header: sec-fetch-dest = empty
+2025-09-30 08:01:55.046 -04:00  INF  Header: priority = u=1, i
+2025-09-30 08:01:55.047 -04:00  INF  Invalid content type. Expected form data.
+2025-09-30 08:01:55.051 -04:00  INF  Executed action method Raven.WebApi.Controllers.QuotesController.CreateQuotesOnSAP (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.BadRequestObjectResult in 60.8944ms.
+2025-09-30 08:01:55.057 -04:00  INF  Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-09-30 08:01:55.069 -04:00  INF  Executed action Raven.WebApi.Controllers.QuotesController.CreateQuotesOnSAP (Raven.WebApi) in 329.6986ms
+2025-09-30 08:01:55.069 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.QuotesController.CreateQuotesOnSAP (Raven.WebApi)'
+2025-09-30 08:01:55.069 -04:00  INF  Request finished HTTP/2 POST https://localhost:7219/api/Quotes/CreateQuotesOnSAP - 400 null application/json; charset=utf-8 365.1591ms

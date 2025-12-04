@@ -1,0 +1,52 @@
+2025-07-29 15:36:58.362 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-07-29 15:36:58.366 -04:00  INF  MessageId: "a07f0000-8314-290d-2d01-08ddced74847"
+2025-07-29 15:36:58.366 -04:00 025ccef5-ba85-4898-819a-2a93d07680e7 INF  CorrelationId: "025ccef5-ba85-4898-819a-2a93d07680e7"
+2025-07-29 15:36:58.367 -04:00  INF  ConversationId: null
+2025-07-29 15:36:58.367 -04:00  INF  InitiatorId: null
+2025-07-29 15:36:58.368 -04:00  INF  RequestId: null
+2025-07-29 15:36:58.368 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-29 15:36:58.368 -04:00  INF  SourceAddress: null
+2025-07-29 15:36:58.368 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-29 15:36:58.400 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":9,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag-XJdR2aLhkQ9oc0O2ORlpjQ","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":1,"$type":"KeyValuePair`2"}]
+2025-07-29 15:36:58.400 -04:00  INF  === END DEBUG INFO ===
+2025-07-29 15:36:58.400 -04:00  INF  Processing BusinessPartner event. MessageId: a07f0000-8314-290d-2d01-08ddced74847, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00012566
+2025-07-29 15:36:58.400 -04:00  INF  Processing message: Raven.Transit.Contracts.Events.BusinessPartnerEvent
+2025-07-29 15:36:58.400 -04:00  INF  Handling BusinessPartnerCreated event for: CR00012566
+2025-07-29 15:36:59.183 -04:00  INF  Successfully obtained Zoho access token
+2025-07-29 15:37:00.166 -04:00  WRN  No account found in Zoho for BP: CR00012566
+2025-07-29 15:37:00.166 -04:00  INF  Creating business partner in Zoho: CR00012566
+2025-07-29 15:37:00.823 -04:00  INF  Account created successfully in Zoho: 6366508000001172001
+2025-07-29 15:37:00.823 -04:00  INF  Business partner created successfully: CR00012566
+2025-07-29 15:37:00.823 -04:00  INF  Business partner created successfully: CR00012566
+2025-07-29 15:37:00.823 -04:00  INF  BusinessPartner event processed successfully. MessageId: a07f0000-8314-290d-2d01-08ddced74847
+2025-07-29 18:12:17.094 -04:00  INF  Request starting HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - null null
+2025-07-29 18:12:17.122 -04:00  INF  Executing endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-29 18:12:17.146 -04:00  INF  Route matched with {action = "GetAllAccounts", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountsAsync() on controller Raven.WebApi.Controllers.AccountController (Raven.WebApi).
+2025-07-29 18:12:17.270 -04:00  INF  Executing action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) - Validation state: "Valid"
+2025-07-29 18:12:18.076 -04:00  INF  Successfully obtained Zoho access token
+2025-07-29 18:12:19.049 -04:00  INF  Executed action method Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1775.9188ms.
+2025-07-29 18:12:19.055 -04:00  INF  Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Raven.Infraestructure.Model.ZOHO.ZohoAccount, Raven.Infraestructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-29 18:12:19.075 -04:00  INF  Executed action Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi) in 1925.4109ms
+2025-07-29 18:12:19.076 -04:00  INF  Executed endpoint 'Raven.WebApi.Controllers.AccountController.GetAllAccountsAsync (Raven.WebApi)'
+2025-07-29 18:12:19.077 -04:00  INF  Request finished HTTP/2 GET https://localhost:7219/api/Account/GetAllAccountsAsync - 200 null application/json; charset=utf-8 2008.9218ms
+2025-07-29 18:56:49.330 -04:00  INF  === CONSUMER DEBUG INFO ===
+2025-07-29 18:56:49.330 -04:00  INF  MessageId: "846d0000-8314-290d-ab0c-08ddcef33375"
+2025-07-29 18:56:49.330 -04:00 a268cacc-d48d-43b8-9d94-fd7d0e1a13f5 INF  CorrelationId: "a268cacc-d48d-43b8-9d94-fd7d0e1a13f5"
+2025-07-29 18:56:49.330 -04:00  INF  ConversationId: null
+2025-07-29 18:56:49.331 -04:00  INF  InitiatorId: null
+2025-07-29 18:56:49.331 -04:00  INF  RequestId: null
+2025-07-29 18:56:49.331 -04:00  INF  ReceiveContext.InputAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-29 18:56:49.331 -04:00  INF  SourceAddress: null
+2025-07-29 18:56:49.331 -04:00  INF  DestinationAddress: "rabbitmq://localhost/BusinessPartnerEvent"
+2025-07-29 18:56:49.331 -04:00  INF  Headers: [{"Key":"RabbitMQ-ExchangeName","Value":"BusinessPartnerEvent","$type":"KeyValuePair`2"},{"Key":"RabbitMQ-DeliveryTag","Value":10,"$type":"KeyValuePair`2"},{"Key":"RabbitMQ-ConsumerTag","Value":"amq.ctag-XJdR2aLhkQ9oc0O2ORlpjQ","$type":"KeyValuePair`2"},{"Key":"x-dotnet-pub-seq-no","Value":1,"$type":"KeyValuePair`2"}]
+2025-07-29 18:56:49.331 -04:00  INF  === END DEBUG INFO ===
+2025-07-29 18:56:49.331 -04:00  INF  Processing BusinessPartner event. MessageId: 846d0000-8314-290d-ab0c-08ddcef33375, Action: BusinessPartnerCreated, BusinessPartnerCode: CR00002009
+2025-07-29 18:56:49.331 -04:00  INF  Processing message: Raven.Transit.Contracts.Events.BusinessPartnerEvent
+2025-07-29 18:56:49.331 -04:00  INF  Handling BusinessPartnerCreated event for: CR00002009
+2025-07-29 18:56:49.974 -04:00  INF  Successfully obtained Zoho access token
+2025-07-29 18:56:51.086 -04:00  WRN  No account found in Zoho for BP: CR00002009
+2025-07-29 18:56:51.086 -04:00  INF  Creating business partner in Zoho: CR00002009
+2025-07-29 18:56:51.677 -04:00  INF  Account created successfully in Zoho: 6366508000001184002
+2025-07-29 18:56:51.677 -04:00  INF  Business partner created successfully: CR00002009
+2025-07-29 18:56:51.677 -04:00  INF  Business partner created successfully: CR00002009
+2025-07-29 18:56:51.677 -04:00  INF  BusinessPartner event processed successfully. MessageId: 846d0000-8314-290d-ab0c-08ddcef33375
